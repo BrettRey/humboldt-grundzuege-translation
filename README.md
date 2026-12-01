@@ -5,6 +5,8 @@ The [developing web edition](https://brettreynolds.ca/humboldt/) presents the re
 
 The [first complete edition](docs/edition-2026-12-01.md) is a fixed, citable snapshot of the surviving 1906 main text, passages 1–149 with 62a and 62b. The developing website uses the same passage identifiers for citation.
 
+The name, language and subject indexes link to passages and notes in the bilingual reader. [Browse the indexes](https://brettreynolds.ca/humboldt/indexes/) · [Repository copy](indexes/README.md)
+
 The complete [Combination into discourse reading](translations/discourse/reading.md) covers passages 127–149 and brings the provisional translation to the end of the surviving 1906 text. The [comparison and audit record](translations/discourse/comparison.md) links the three independent drafts, two full audits and 79 dispositions. Passage 147 now has a translation in context and a separately preserved pilot. Brett approved the English and annotations in Roughdraft. [Review record](translations/discourse/review.json)
 
 The complete Vocabulary reading, passages 72–126, includes the printed heading, ten historical notes, six translator’s notes and a local terminology guide. Brett approved the English and annotations in Roughdraft. [Vocabulary reading](translations/vocabulary/reading.md) · [Review record](translations/vocabulary/review.json) · [Comparison and audit record](translations/vocabulary/comparison.md)

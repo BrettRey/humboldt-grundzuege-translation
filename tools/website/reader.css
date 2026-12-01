@@ -28,6 +28,12 @@ body.humboldt { max-width: 48rem; padding-top: 1.25rem; }
 .humboldt .contents { padding-left: 1.3rem; margin: 1rem 0; }
 .humboldt .contents a[aria-current] { font-weight: 600; }
 .humboldt .contents .meta { display: inline; margin-left: .4rem; }
+.humboldt .reader-index { max-width: var(--measure); margin: 0 auto; }
+.humboldt .reader-index ul { list-style: none; padding-inline-start: 0; }
+.humboldt .reader-index ul ul { padding-inline-start: 1.25rem; margin-block: .25rem .65rem; }
+.humboldt .reader-index li { margin-block: .25rem; }
+.humboldt .reader-index a[id] { scroll-margin-top: 1rem; }
+.humboldt .reader-index li:has(> a:target) { border-inline-start: 2px solid var(--link); padding-inline-start: .55rem; }
 .humboldt .passage-index { margin: 1rem 0; }
 .humboldt .passage-index > div { display: flex; flex-wrap: wrap; gap: .25rem .4rem; margin-top: .4rem; }
 .humboldt .passage-index a { min-width: 1.8rem; padding: .15rem .3rem; text-align: center; border: 1px solid var(--rule); border-radius: 2px; }

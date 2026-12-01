@@ -54,8 +54,8 @@ def check_anchor(note, version, unit):
 
 
 @lru_cache(maxsize=None)
-def markdown(text):
-    result = subprocess.run(['pandoc', '--from=markdown-smart', '--to=html5', '--wrap=none'], input=text,
+def markdown(text, flavor='markdown'):
+    result = subprocess.run(['pandoc', '--from=' + flavor + '-smart', '--to=html5', '--wrap=none'], input=text,
                             text=True, capture_output=True, check=True).stdout.strip()
     # Repository-relative scholarly links resolve to the exact public source tree.
     def link(match):
@@ -216,7 +216,8 @@ def navigation(sections, current=None):
     for s in sections:
         selected = 'aria-current="page"' if s['slug'] == current else ''
         links.append(f'<li><a {selected} href="/humboldt/{s["slug"]}/">{escape(s["title"])} <span class="meta">{escape(s["range"])}</span></a></li>')
-    return '<nav aria-label="Translation contents"><ol class="contents">' + ''.join(links) + '</ol></nav>'
+    return ('<nav aria-label="Translation contents"><ol class="contents">' + ''.join(links)
+            + '</ol><a href="/humboldt/indexes/">Name, language and subject indexes</a></nav>')
 
 
 def search_form():
@@ -311,7 +312,7 @@ def home_page(sections):
 <p>Read Humboldt’s account of language, with the German available alongside the English, explanatory notes and a record of consequential translation choices.</p>
 <p class="meta">Complete surviving text: passages 1–149, including 62a and 62b.</p><a class="start-reading" href="introduction/">Begin with the Introduction →</a><a class="resume-reading" hidden>Resume reading →</a></div>
 <section class="edition-contents"><h2>Read the translation</h2><ol>{rows}</ol><p class="sample-link">The <a href="{sample['slug']}/">earlier translation pilot for passage 147</a> has its own reading and notes.</p></section>
-<section><h2>Find a passage or term</h2>{search_form()}</section>
+<section><h2>Find a passage or term</h2><p><a href="/humboldt/indexes/">Browse the name, language and subject indexes</a></p>{search_form()}</section>
 <section id="about"><h2>About this developing edition</h2>
 <p>The base text is Albert Leitzmann’s 1906 edition, <cite>Gesammelte Schriften</cite>, volume V, pages 364–473. This is a provisional research translation, not a critical edition. The 2017 critical edition has not been acquired, and the manuscript has not been collated.</p>
 <p>The translation uses independent model candidates, source-based synthesis, fresh model audits and an explicit record of the resulting decisions. English-reading review concerns clarity and editorial usefulness; it is not specialist certification of German fidelity. Each section shows its own review status.</p>
@@ -321,6 +322,15 @@ def home_page(sections):
 <p>Your reading position and choice of English or parallel text are remembered on this device.</p>
 <p>Suggestions are welcome through the correction link on each passage, or by <a href="mailto:brett.reynolds@humber.ca?subject=Humboldt%20translation">email</a>. Please include the passage number and, where relevant, the German wording.</p></section></main>'''
     return shell('Developing translation', text)
+
+
+def index_page():
+    source = (ROOT / 'indexes' / 'README.md').read_text(encoding='utf-8')
+    source = source.replace('](../', f']({REPO}/blob/{SOURCE_COMMIT}/')
+    content = markdown(source, 'gfm').replace(f'href="{BASE}', 'href="/humboldt/')
+    content = re.sub(r'<a name="(index-[^"]+)"></a>', r'<a id="\1"></a>', content)
+    return shell('Indexes', f'<main id="main" class="reader-index">{content}</main>', 'indexes/',
+                 'Name, language and subject indexes to the English translation of Humboldt’s Grundzüge.')
 
 
 def download(section):
@@ -381,6 +391,9 @@ def export(output):
         for g in section['guides']:
             search.append(dict(title=g['term'] + ' · ' + section['title'], href='/humboldt/' + section['slug'] + '/#term-' + g['id'], kind='Terminology', text=', '.join(g['German']) + ' ' + search_text(g['text'])))
     (output / 'index.html').write_text(home_page(sections))
+    index_dir = output / 'indexes'
+    index_dir.mkdir(exist_ok=True)
+    (index_dir / 'index.html').write_text(index_page(), encoding='utf-8')
     (output / 'search-index.json').write_text(json.dumps(search, ensure_ascii=False, separators=(',', ':')) + '\n')
     for asset in ['reader.css', 'reader.js']:
         shutil.copyfile(ASSETS / asset, output / asset)

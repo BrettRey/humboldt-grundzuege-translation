@@ -353,3 +353,7 @@ Brett authorized the whole-book check and a citable snapshot. The edition versio
 The completed Roughdraft review on 1 December 2026 returned “approved without change”. The [audit](translations/complete-edition-2026-12-01/audit.md) checked the active reading versions across the printed divisions. It identifies the places where English terminology obscured a connection and records the contextual differences that are retained.
 
 The approved revision explains *period* at its first use, restores *discourse* in three passages about the parts of connected discourse, standardizes *form of language* and *grammatical view* in the argument in passages 136–146, and connects *presentation* with the earlier *representation* in the vocabulary guide. The [record](translations/complete-edition-2026-12-01/record.json) links the exact review return, accepted proposals, earlier versions and new sentence, phrase and note targets. The German text remains on the provisional 1906 printed basis.
+
+## D049 — Reader index refinements
+
+At Brett’s request, the editorial revision gives language relatedness and descent distinct entries and uses *cognacy* for word comparisons. It gives *form of language*, *form of thought* and *grammatical view* their own entries and replaces broad subject locators with more specific routes to the argument. The digital *See* and *See also* references link to their headings. The LangSci marks use the same [entry data](indexes/entries.tsv). Print proofing follows final pagination. [Reader indexes](indexes/README.md)
