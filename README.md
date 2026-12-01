@@ -41,7 +41,7 @@ The source is *Gesammelte Schriften*, volume V, edited by Albert Leitzmann (Berl
 
 The main text occupies printed pages 364–473 (PDF pages 374–483), followed by contents on printed pages 474–475 (PDF pages 484–485). Small-print editorial notes are distinct from Humboldt’s text. [The source manifest](sources/manifest.json) records download URLs, edition details, file sizes, hashes, and verification limits.
 
-[Decision D001](DECISIONS.md) retains the opening as printed in 1906. **Provisional source status:** Drechsel (2024:155) reports cancellation of the first seven paragraphs; the manuscript marks, extent and editorial meaning remain unverified. The existing §1 pilot follows the printed base text and remains an unvalidated draft. Every subsequent draft or export of the opening must carry this source-status note.
+[Decision D001](DECISIONS.md) retains the opening as printed in 1906. **Source status:** Humboldt struck through the first seven paragraphs in the manuscript (Lindorfer and Trabant 2017: 2, 98–99; first reported here from Drechsel 2024:155). The 2017 critical edition was acquired on 1 December 2026, and collation against it is under way under [D050](DECISIONS.md) and D051. The existing §1 pilot follows the printed base text and remains an unvalidated draft. Every subsequent draft or export of the opening must carry this source-status note.
 
 ## Files
 

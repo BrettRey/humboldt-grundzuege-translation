@@ -1,5 +1,5 @@
 # Project decisions
-<!-- SUMMARY: D001 selects the 1906 printed text as provisional base, with the reported cancellation labelled · status: active editorial policy · updated: 2026-11-14 -->
+<!-- SUMMARY: D001 selects the 1906 printed text as provisional base; D050–D051 govern use of the 2017 critical edition and confirm the §§1–7 deletion · status: active editorial policy · updated: 2026-12-01 -->
 
 ## D001 — Printed base for the provisional translation (14 November 2026)
 
@@ -357,3 +357,17 @@ The approved revision explains *period* at its first use, restores *discourse* i
 ## D049 — Reader index refinements
 
 At Brett’s request, the editorial revision gives language relatedness and descent distinct entries and uses *cognacy* for word comparisons. It gives *form of language*, *form of thought* and *grammatical view* their own entries and replaces broad subject locators with more specific routes to the argument. The digital *See* and *See also* references link to their headings. The LangSci marks use the same [entry data](indexes/entries.tsv). Print proofing follows final pagination. [Reader indexes](indexes/README.md)
+
+## D050 — Use of the 2017 critical edition
+
+The Lindorfer and Trabant edition (2017) was acquired on 1 December 2026 under the University of Toronto’s licence ([corpus status](docs/CORPUS-STATUS.md)). Brett approved these working rules on 1 December 2026:
+
+- The collation against the 2017 edition is a private working step. Its text is not loaded into the edition database or this repository.
+- Leitzmann 1906 remains the public German base. Where a 2017 reading changes the sense, it is adopted in that passage as a cited correction.
+- Facts about the manuscript are reported with a citation, for example Humboldt’s deletion of §§1–7.
+- The 2017 readings are evidence, not authority. Each difference is weighed against the other witnesses to the manuscript: Leitzmann 1906, Techmer 1884 for §§72–126, Steinthal’s excerpts and any available facsimiles. A decision against a 2017 reading records its reason.
+- A reading, translation or interpretation that departs from every edition, including one a model proposes, can be adopted on its merits. It must carry a stated argument from the German, Humboldt’s parallels or the witnesses, and a label showing its status. A textual reading that no witness supports is marked as a conjecture. An interpretation that departs from the scholarship is marked as the edition’s own, with the reason.
+
+## D051 — The deletion of §§1–7 confirmed
+
+The 2017 critical edition reports that Humboldt struck through the first seven paragraphs in the manuscript (Lindorfer and Trabant 2017: 2, 98–99). The edition prints the deletion. It also notes that Humboldt reused §§1–3, slightly modified, in the “Einleitung zu den Buchstaben” (Humboldt 2016: 149–170). This cited fact replaces D001’s qualification that the cancellation was reported but unverified. The change is made in the README and the website exporter. The annotated-reading renderer is left unchanged: `translations/annotated/record.json` pins its hash as a preserved input, so the annotated selection keeps its earlier note until a new version is made. Passages 1–7 stay in the main reading as printed in 1906 until Brett decides where they belong. Brett authorized this step on 1 December 2026 (“proceed”). The live website changes only at the next approved export.

@@ -6,7 +6,7 @@ The current preparation provides a source-grounded basis for further provisional
 ## Start here
 
 - [Difficult §147 pilot](../../translations/difficult-147/revised.md) and [assessment](../../translations/difficult-147/comparison.md): one complete representative comparison/audit/revision cycle; English review pending.
-- [Textual-basis options](textual-basis-options.md): useful alternatives and their limits while the 2017 critical edition remains unacquired.
+- [Textual-basis options](textual-basis-options.md): alternatives considered while the 2017 critical edition was unavailable (acquired 1 December 2026; see the note's update).
 - [Individual termbase](termbase.md): alphabetical access to 1,048 headwords, conditional English choices, local interpretation, source quotations and relations.
 - [Coverage and accuracy report](v2/coverage-report.md): all 110 main-text pages, all 3,515 discovery candidates, 119 earlier labels, evidence roles, selection limits and source issues.
 - [Independent audit dispositions](v2/audit-dispositions.md): twelve findings, accepted corrections, qualified conclusions and rejected inferences.

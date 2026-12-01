@@ -2662,6 +2662,298 @@
       "pdf_file_count": 31,
       "total_pdf_pages": 366,
       "canonical_pdf_file_count": 30
+    },
+    {
+      "title": "Grundzüge des allgemeinen Sprachtypus [section b.β Wortvorrath, §§72–126, with Humboldt's Disposition]",
+      "author": "Wilhelm von Humboldt",
+      "editor": "F. Techmer",
+      "container": "Internationale Zeitschrift für allgemeine Sprachwissenschaft 1 (Leipzig, 1884)",
+      "printed_pages": "383–411",
+      "url": "https://archive.org/details/india.history.resource.92802",
+      "downloaded_at": "2026-12-01T22:15:00+00:00",
+      "source": "Internet Archive scan of vol. 1 (1884). Excerpt cut from full-volume PDF pages 413–441 (printed 383–411); PDF page 428 (printed 398) is Techmer's reduced facsimile of manuscript folio 84.",
+      "editorial_basis_as_printed": "Techmer's note (p. 383) says he prints from Steinthal's MS H¹, Königliche Bibliothek Berlin, Coll. ling. fol. 146, Heft No. 7 (141 pp. and 9 leaves of supplement), 'einen treuen Abdruck bis auf all die Eigenheiten der Orthographie und Interpunktion'. He describes the MS as wholly in Humboldt's hand, carefully written, pages written only on the right half and almost without corrections; the Disposition for pp. 51–124 is in a scribe's hand.",
+      "project_assets": [
+        {
+          "path": "sources/raw/references/techmer-1884-humboldt-grundzuege-wortvorrath-383-411.pdf",
+          "bytes": 1997422,
+          "sha256": "85a9f1e45f487305b56a07cde97ae26cc28393401a86060128d80e1f7bd0a5fa"
+        },
+        {
+          "path": "sources/raw/references/techmer-1884-humboldt-grundzuege-wortvorrath-383-411.md",
+          "bytes": 94544,
+          "sha256": "da3b10d9a1db95e1d6458aa401e820dfae8b741a34c53dc589eec302221ab029"
+        },
+        {
+          "path": "sources/raw/references/techmer-1884-humboldt-grundzuege-wortvorrath-383-411-archive-ocr.txt",
+          "bytes": 95822,
+          "sha256": "2a9d8310ea2d36d0587cbe82a8ee17df02ebde2e1a73f56322a2975d43a7c9c0"
+        },
+        {
+          "path": "sources/raw/references/techmer-1884-internationale-zeitschrift-vol1.pdf",
+          "bytes": 33341701,
+          "sha256": "9dd861d85db63bab26a1bb5b31d4696fdaf0e96491a745d390b682922f5c9fb2"
+        },
+        {
+          "path": "sources/raw/references/techmer-1884-internationale-zeitschrift-vol1.md",
+          "bytes": 1763919,
+          "sha256": "6e7b2366a422b1fc99b0243ce3e95092350635c6e99f6fe2d2f52c1fe8b44a40"
+        },
+        {
+          "path": "sources/raw/references/techmer-1884-internationale-zeitschrift-vol1-archive-ocr.txt",
+          "bytes": 1734397,
+          "sha256": "79ddaa823076f4afeef083dbb0ba2e1e17c519e195e927420d310ba09b3778d5"
+        }
+      ],
+      "acquisition_status": "downloaded; PDF/Markdown inbox handoff verified; project copies hashed",
+      "reading_status": "editorial note (pp. 383–384) read in archive OCR; text not collated against Leitzmann 1906",
+      "inbox_pdf": "/Users/brettreynolds/pdf-inbox/techmer-1884-humboldt-grundzuege-wortvorrath-383-411.pdf",
+      "use": "independent nineteenth-century printed witness for the Vocabulary division (passages 72–126); candidate collation against the 1906 base",
+      "text_quality": "The inbox Markdown comes from the PDF's embedded text layer and loses umlauts and letter spacing; the archive djvu OCR excerpt (-archive-ocr.txt) is cleaner. Both are uncorrected.",
+      "verification": "Editorial note (printed p. 383) and facsimile page (printed p. 398, folio 84) checked against page images on 2026-12-01: shelfmark, 141 S. u. 9 Bll. Beilage, and description confirmed."
+    },
+    {
+      "title": "Die sprachphilosophischen Werke Wilhelm's von Humboldt",
+      "editor": "H. Steinthal",
+      "imprint": "Berlin: Ferd. Dümmlers Verlagsbuchhandlung, 1883 (title page of this scan)",
+      "url": "https://archive.org/download/diesprachphilos00humbgoog/diesprachphilos00humbgoog_text.pdf",
+      "downloaded_at": "2026-12-01T22:15:00+00:00",
+      "source": "Internet Archive (Google scan), text-layer PDF variant (_text.pdf); the image-only PDF first downloaded was replaced. Archive djvu OCR retained.",
+      "relevance": "Describes the manuscripts (pp. ~8–10 of the introduction): MS I, 'Darstellung der Amerikanischen Sprachen': 'Nur die Einleitung dazu ist ausgeführt, aber nicht vollendet', 141 folio pages, wholly in Humboldt's hand; the Einleitung bears the heading 'Grundzüge des allgemeinen Sprachtypus', §§127–149 'unvollendet', 'das älteste und wichtigste' (siglum H¹); H³ section 2 is described as a reworking of the corresponding part of H¹. Prints Grundzüge excerpts from H¹/H² in the commentary (e.g., from §16, around printed p. 272).",
+      "project_assets": [
+        {
+          "path": "sources/raw/references/steinthal-1883-sprachphilosophische-werke-humboldt.pdf",
+          "bytes": 53766342,
+          "sha256": "770584fae290b22cf1a31decc4a61777347e5a377ae09ee2834a4e63ee6361b2"
+        },
+        {
+          "path": "sources/raw/references/steinthal-1883-sprachphilosophische-werke-humboldt-archive-ocr.txt",
+          "bytes": 2115839,
+          "sha256": "86d8c23407e6da59ea1cb36bb5250aa19b14e9c0a0b0588ccfe07c36e861fd63"
+        }
+      ],
+      "acquisition_status": "downloaded; project copies hashed; Markdown conversion pending in inbox sweep (text-layer PDF)",
+      "reading_status": "manuscript description (archive OCR lines ~596–660) and one excerpt located; not collated",
+      "inbox_pdf": "/Users/brettreynolds/pdf-inbox/steinthal-1883-sprachphilosophische-werke-humboldt.pdf"
+    },
+    {
+      "title": "Wilhelm von Humboldt, linguist",
+      "author": "Jürgen Trabant",
+      "container": "Historiographia Linguistica 52(2): 304–321 (2025), review article",
+      "doi": "10.1075/hl.00183.tra",
+      "url": "https://www.jbe-platform.com/content/journals/10.1075/hl.00183.tra",
+      "downloaded_at": "2026-12-01T22:15:00+00:00",
+      "source": "Open access (OA badge on publisher page); downloaded through the browser after the publisher refused a scripted request (HTTP 403).",
+      "relevance": "Situates the 2017 Lindorfer/Trabant volume (Essai + Grundzüge, 'first intended as introductions to the book on American languages'); manuscripts in Berlin and Kraków (Mueller-Vollmer 1993); English reception and translations (Joseph 2017; Heath 1988).",
+      "project_assets": [
+        {
+          "path": "sources/raw/references/trabant-2025-wilhelm-von-humboldt-linguist-hl-52-2.pdf",
+          "bytes": 244586,
+          "sha256": "8317d4db8c17841cb44d669a328d5c1b81da2ed2320e63a32dd1650a87fbda6b"
+        },
+        {
+          "path": "sources/raw/references/trabant-2025-wilhelm-von-humboldt-linguist-hl-52-2.md",
+          "bytes": 52294,
+          "sha256": "f428e9cbe390fb98139d9fddd7fd5a7b5d9c9998cf39a02a6c586c12ae8f20dd"
+        }
+      ],
+      "acquisition_status": "downloaded; PDF/Markdown inbox handoff verified; project copies hashed",
+      "reading_status": "passages on translations and the Schriften zur Sprachwissenschaft read; not fully read",
+      "inbox_pdf": "/Users/brettreynolds/pdf-inbox/trabant-2025-wilhelm-von-humboldt-linguist-hl-52-2.pdf"
+    },
+    {
+      "title": "Wilhelm von Humboldts linguistisches System: Seine Position in der Geschichte der Sprachwissenschaft",
+      "author": "Georg Reutter",
+      "container": "Dissertation, Universität Hamburg (title page: Berlin, Mai 2006)",
+      "url": "https://ediss.sub.uni-hamburg.de/bitstream/ediss/1595/1/Reutter_Humboldts_linguistisches_System_Stabi_Hamburg_31.12.2006.pdf",
+      "downloaded_at": "2026-12-01T22:15:00+00:00",
+      "source": "Open-access repository PDF, 433 pages.",
+      "relevance": "Reconstruction of Humboldt's linguistic system; contents include 'Der dunkle Humboldt' (reception of his obscurity).",
+      "project_assets": [
+        {
+          "path": "sources/raw/references/reutter-2006-humboldts-linguistisches-system.pdf",
+          "bytes": 3202683,
+          "sha256": "a249337ccb35ce26c5c18364ad364023205fa4e66b36d8c24c143e5f0f50a024"
+        },
+        {
+          "path": "sources/raw/references/reutter-2006-humboldts-linguistisches-system.md",
+          "bytes": 1423915,
+          "sha256": "08dbaaab967a32bd3c9f2f7b808b966ae0c3d16ef66d8eaeb38123236cd5e645"
+        }
+      ],
+      "acquisition_status": "downloaded; PDF/Markdown inbox handoff verified; project copies hashed",
+      "reading_status": "title page and contents only",
+      "inbox_pdf": "/Users/brettreynolds/pdf-inbox/reutter-2006-humboldts-linguistisches-system.pdf"
+    },
+    {
+      "title": "Von den Sprachen Amerikas zum allgemeinen Typus der Sprache",
+      "author": "Wilhelm von Humboldt",
+      "editors": [
+        "Jürgen Trabant",
+        "Bettina Lindorfer"
+      ],
+      "series": "Schriften zur Sprachwissenschaft, Abteilung IV: Allgemeine Sprachkunde, vol. 1 (Brill page: 'Humboldt IV. Allgemeine Sprachkunde, Volume: 1')",
+      "year": 2017,
+      "doi": "10.30965/9783657787678",
+      "url": "https://brill.com/edcollbook/title/52943",
+      "downloaded_at": "2026-12-01T22:40:00+00:00",
+      "source": "Whole-book PDF (310 pages) via U of T proxy after Brett's institutional sign-in on 2026-12-01; Brill showed 'Full Access'. The 14 Nov access check had found it restricted.",
+      "licence": "Licensed through University of Toronto Libraries (Brill, proxied); for private research use. Keep only in gitignored sources/raw and private folders; do not redistribute or commit.",
+      "relevance": "Modern critical edition of the Grundzüge from the manuscript (Coll. ling. fol. 146, Mappe 7, Bl. 255r–336r; text Bl. 256–326). Preface reports that Humboldt struck through §§1–7 in the manuscript and that the edition prints the deletion. Manuscript description reports multilayer revision in §§19–83 and §147, and heavy correction of §§101–102 (Bl. 297v).",
+      "project_assets": [
+        {
+          "path": "sources/raw/references/humboldt-2017-von-den-sprachen-amerikas-lindorfer-trabant.pdf",
+          "bytes": 13769046,
+          "sha256": "9ba3d3112231f42503c675dfa4f6d91acc2733ab0a4a1ec2ac04d78e201cb93d"
+        },
+        {
+          "path": "sources/raw/references/humboldt-2017-von-den-sprachen-amerikas-lindorfer-trabant.md",
+          "bytes": 913422,
+          "sha256": "00a31bcbdf3884ca033a0f72e5d4b5acccdf62b5e7288c5022e7d7390df46e0b"
+        }
+      ],
+      "acquisition_status": "downloaded; PDF/Markdown inbox handoff verified; project copies hashed",
+      "reading_status": "preface and manuscript description read in extracted text; edition text not collated against the 1906 base"
+    },
+    {
+      "title": "Geht Humboldts Sprachphilosophie auch im Fragment „Grundzüge des allgemeinen Sprachtypus“ aus der Sprachbeschreibung hervor?",
+      "author": "Bettina Lindorfer",
+      "container": "Wilhelm von Humboldt: Sprache, Dichtung und Geschichte (2018), pp. 151–162",
+      "doi": "10.30965/9783846763445_011",
+      "downloaded_at": "2026-12-01T22:40:00+00:00",
+      "source": "Chapter PDF (12 pages) via U of T proxy, Brill 'Full Access'.",
+      "licence": "Licensed through University of Toronto Libraries (Brill, proxied); for private research use. Keep only in gitignored sources/raw and private folders; do not redistribute or commit.",
+      "project_assets": [
+        {
+          "path": "sources/raw/references/lindorfer-2018-grundzuege-fragment-sprachbeschreibung.pdf",
+          "bytes": 589108,
+          "sha256": "5050a0a82df76d41f2cb3024cf6c1db1282e5c704d10b47d84653f0914cdcf3a"
+        },
+        {
+          "path": "sources/raw/references/lindorfer-2018-grundzuege-fragment-sprachbeschreibung.md",
+          "bytes": 35383,
+          "sha256": "40f48c540c1979885a12447d0f976c1d9b7400302e696df04b161221e6e2b459"
+        }
+      ],
+      "acquisition_status": "downloaded; inbox handoff verified; project copies hashed",
+      "reading_status": "not read"
+    },
+    {
+      "title": "Sprachsinn: Studien zu einem Begriff Wilhelm von Humboldts [partial: chapters 1.1, 2.0, 2.1, 2.2, 2.3]",
+      "author": "Rainhard Roscher",
+      "container": "Dissertation, Freie Universität Berlin, 2004",
+      "doi": "10.17169/refubium-14681",
+      "url": "https://refubium.fu-berlin.de/handle/fub188/10483",
+      "downloaded_at": "2026-12-01T22:40:00+00:00",
+      "source": "Open access; downloaded manually by Brett because the repository answers scripted requests with a bot check. Chapters 1.1 (edition history, style), 2.0, 2.1, 2.2 (Grundzüge) and 2.3 (imagination) held.",
+      "project_assets": [
+        {
+          "path": "sources/raw/references/roscher-2004-ch1-1-editionslage-stil.pdf",
+          "bytes": 43701,
+          "sha256": "23ce9191f927a8039ccc3a83a9add3f89805d41e502219d029028986160973fd"
+        },
+        {
+          "path": "sources/raw/references/roscher-2004-ch1-1-editionslage-stil.md",
+          "bytes": 20271,
+          "sha256": "ba705b3e751f4af545524a42887ecfab58338ea0a37e0e17c84449bd08ae1840"
+        },
+        {
+          "path": "sources/raw/references/roscher-2004-ch2-3-einbildungskraft.pdf",
+          "bytes": 93004,
+          "sha256": "8cd380a6d25d958c824259a3ca8527a961168ea92dbe01d9a73bdd9a67193bba"
+        },
+        {
+          "path": "sources/raw/references/roscher-2004-ch2-3-einbildungskraft.md",
+          "bytes": 54718,
+          "sha256": "89e2db93c4a96482775b773afafe74178e223a9c8ca1b61acda9a7952138c354"
+        },
+        {
+          "path": "sources/raw/references/roscher-2004-ch2-0-einleitung-teil2.pdf",
+          "bytes": 20588,
+          "sha256": "444c446404431a42df0188d7e484ef531f57daa4a82fa90894621af2f514fd81"
+        },
+        {
+          "path": "sources/raw/references/roscher-2004-ch2-0-einleitung-teil2.md",
+          "bytes": 5355,
+          "sha256": "bd4b1fa2efcb3ec76b805b5ee5edcd38fa00296fa0ec8d771bf2daf314666950"
+        },
+        {
+          "path": "sources/raw/references/roscher-2004-ch2-1-typus-begriffsgeschichte.pdf",
+          "bytes": 69883,
+          "sha256": "ecf3e0c1fca476c83e825657fe0b9bca017fe3d7ce27cb1d42e80653190b980b"
+        },
+        {
+          "path": "sources/raw/references/roscher-2004-ch2-1-typus-begriffsgeschichte.md",
+          "bytes": 27022,
+          "sha256": "7f220306463a5d3b5438a9d3afea3a818c035e676228496b22a9b57e98f486bc"
+        },
+        {
+          "path": "sources/raw/references/roscher-2004-ch2-2-grundzuege-inhalt.pdf",
+          "bytes": 98455,
+          "sha256": "b618f8dd6a250ada458bd9cdafc5323c36293b272b7aedfe5304a287262685e2"
+        },
+        {
+          "path": "sources/raw/references/roscher-2004-ch2-2-grundzuege-inhalt.md",
+          "bytes": 50035,
+          "sha256": "9827a98e85d43446e6013d9e2ed97c85a3fd565c6d1de537376eefc888a18ae1"
+        }
+      ],
+      "acquisition_status": "partial; the chapters needed for the Grundzüge are held",
+      "reading_status": "ch. 2.0 read; Sprachsinn passages in 2.2 and 2.3 located and read in context"
+    },
+    {
+      "title": "Die innere Form der Sprache. Betrachtungen zu einem Mythos der Humboldt-Hermeneutik",
+      "author": "Tilman Borsche",
+      "container": "Wilhelm von Humboldts Sprachdenken (Hobbing, 1986), per the hosting filename",
+      "url": "https://www.uni-hildesheim.de/media/fb2/philosophie/Mitarbeiter_innen/Borsche/Borsche_Aufsaetze/Die_innere_Form_der_Sprache._Betrachtungen_zu_einem_Mythos_der_Humboldt-Hermeneutik._in_Wilhelm_von_Humboldts_Sprachdenken__Hobbing_1986.pdf",
+      "downloaded_at": "2026-12-01T22:40:00+00:00",
+      "source": "University-hosted PDF, 11 pages; first page has no text layer. Container details come from the filename and are unverified.",
+      "project_assets": [
+        {
+          "path": "sources/raw/references/borsche-1986-innere-form-der-sprache.pdf",
+          "bytes": 1140725,
+          "sha256": "71f6e4918b3b6774735615b22de6c2a8cc56b882d3e25dcceea62be431994aba"
+        }
+      ],
+      "acquisition_status": "downloaded; Markdown conversion pending in inbox sweep",
+      "reading_status": "not read"
+    },
+    {
+      "title": "Wilhelm von Humboldt (Die deutsche Sprachphilosophie von Herder bis Humboldt, Teil III), Vorlesung WS 1988/89",
+      "author": "Eugenio Coseriu",
+      "editors": [
+        "Heinrich Weber (from notes by Christian Dern and Heinrich Weber)"
+      ],
+      "url": "https://coseriu.ch/wp-content/uploads/publications_coseriu/coseriu292b.pdf",
+      "downloaded_at": "2026-12-01T22:40:00+00:00",
+      "source": "Coseriu archive PDF, 140 pages; title page read.",
+      "project_assets": [
+        {
+          "path": "sources/raw/references/coseriu-1988-humboldt-vorlesung-ws-1988-89.pdf",
+          "bytes": 1719302,
+          "sha256": "fe029f9b7ab27878f3ec1b729614c6038036a803d3d1a591e1fd33b5c9f0db8c"
+        }
+      ],
+      "acquisition_status": "downloaded; Markdown conversion pending in inbox sweep",
+      "reading_status": "title page only"
+    },
+    {
+      "title": "The Reception of Wilhelm von Humboldt’s Linguistic Writings in the Anglosphere, 1820 to the Present",
+      "author": "John E. Joseph",
+      "container": "Forum for Modern Language Studies 53(1): 7–20 (2017)",
+      "doi": "10.1093/fmls/cqw080",
+      "downloaded_at": "2026-12-01T22:55:00+00:00",
+      "source": "Downloaded by Brett through the U of T proxy (Oxford Academic).",
+      "licence": "Licensed or free-to-read publisher PDF; private research copy, not for redistribution.",
+      "project_assets": [
+        {
+          "path": "sources/raw/references/joseph-2017-humboldt-reception-anglosphere-fmls.pdf",
+          "bytes": 156891,
+          "sha256": "9d86439872308bd66aa4cb65fb8a6dd98c5a20ac55bbbf041232d19924f570f7"
+        }
+      ],
+      "acquisition_status": "downloaded; project copy hashed",
+      "reading_status": "first page only"
     }
   ],
   "access_checks": [
@@ -2950,7 +3242,7 @@
     }
   ],
   "reference_index_verification": "Contents lists, headings and opening/ending page text locate these works. The index is for navigation; it is not a full collation or a certified visual page map.",
-  "reference_inventory_updated_at": "2026-11-15T02:19:15+00:00",
+  "reference_inventory_updated_at": "2026-12-01T22:55:00+00:00",
   "online_reference_resources": [
     {
       "name": "BBAW sprachwissenschaftliche Korrespondenz",
