@@ -75,6 +75,10 @@
     {
       "path": "passages/vocabulary-072-126/records.json",
       "sha256": "c9f89ed5aadec9706e2f218c1b235f5f52458dd88170c06dbd040cfde44de6a1"
+    },
+    {
+      "path": "passages/discourse-127-149/records.json",
+      "sha256": "5a543a966356f27eea70d80541b0d9cd53d939f80e075294417ef3c228d59d21"
     }
   ],
   "format": "humboldt.edition",
@@ -89,11 +93,6 @@
       "section": "2",
       "source_id": "grundzuege-002-v1",
       "target_id": "en2-revised-v2"
-    },
-    {
-      "section": "147",
-      "source_id": "difficult-147-de-v1",
-      "target_id": "en147-revised-v2"
     },
     {
       "section": "3",
@@ -724,6 +723,121 @@
       "section": "126",
       "source_id": "grundzuege-126-v1",
       "target_id": "en126-revised-v2"
+    },
+    {
+      "section": "127",
+      "source_id": "grundzuege-127-v1",
+      "target_id": "en127-revised-v2"
+    },
+    {
+      "section": "128",
+      "source_id": "grundzuege-128-v1",
+      "target_id": "en128-revised-v2"
+    },
+    {
+      "section": "129",
+      "source_id": "grundzuege-129-v1",
+      "target_id": "en129-revised-v2"
+    },
+    {
+      "section": "130",
+      "source_id": "grundzuege-130-v1",
+      "target_id": "en130-revised-v2"
+    },
+    {
+      "section": "131",
+      "source_id": "grundzuege-131-v1",
+      "target_id": "en131-revised-v2"
+    },
+    {
+      "section": "132",
+      "source_id": "grundzuege-132-v1",
+      "target_id": "en132-revised-v2"
+    },
+    {
+      "section": "133",
+      "source_id": "grundzuege-133-v1",
+      "target_id": "en133-revised-v2"
+    },
+    {
+      "section": "134",
+      "source_id": "grundzuege-134-v1",
+      "target_id": "en134-revised-v2"
+    },
+    {
+      "section": "135",
+      "source_id": "grundzuege-135-v1",
+      "target_id": "en135-revised-v2"
+    },
+    {
+      "section": "136",
+      "source_id": "grundzuege-136-v1",
+      "target_id": "en136-revised-v2"
+    },
+    {
+      "section": "137",
+      "source_id": "grundzuege-137-v1",
+      "target_id": "en137-revised-v2"
+    },
+    {
+      "section": "138",
+      "source_id": "grundzuege-138-v1",
+      "target_id": "en138-revised-v2"
+    },
+    {
+      "section": "139",
+      "source_id": "grundzuege-139-v1",
+      "target_id": "en139-revised-v2"
+    },
+    {
+      "section": "140",
+      "source_id": "grundzuege-140-v1",
+      "target_id": "en140-revised-v2"
+    },
+    {
+      "section": "141",
+      "source_id": "grundzuege-141-v1",
+      "target_id": "en141-revised-v2"
+    },
+    {
+      "section": "142",
+      "source_id": "grundzuege-142-v1",
+      "target_id": "en142-revised-v2"
+    },
+    {
+      "section": "143",
+      "source_id": "grundzuege-143-v1",
+      "target_id": "en143-revised-v2"
+    },
+    {
+      "section": "144",
+      "source_id": "grundzuege-144-v1",
+      "target_id": "en144-revised-v2"
+    },
+    {
+      "section": "145",
+      "source_id": "grundzuege-145-v1",
+      "target_id": "en145-revised-v2"
+    },
+    {
+      "section": "146",
+      "source_id": "grundzuege-146-v1",
+      "target_id": "en146-revised-v2"
+    },
+    {
+      "section": "147",
+      "source_id": "grundzuege-147-discourse-v1",
+      "target_id": "en147-discourse-revised-v2"
+    },
+    {
+      "section": "148",
+      "source_id": "grundzuege-148-v1",
+      "target_id": "en148-revised-v2"
+    },
+    {
+      "section": "149",
+      "source_id": "grundzuege-149-v1",
+      "target_id": "en149-revised-v2"
     }
   ],
   "resources": [

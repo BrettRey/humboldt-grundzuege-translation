@@ -45,6 +45,9 @@ class ReaderNotes(unittest.TestCase):
                 blocks[current].append(line)
         self.assertEqual(list(blocks), list(range(1, 16)) + [147])
         defaults = {r['section']: r['target_id'] for r in read('edition/manifest.json')['reading_defaults']}
+        pilot = next(body for body in self.record['unchanged_bodies']
+                     if body['source_version'] == 'difficult-147-de-v1')
+        defaults['147'] = pilot['target_version']
         for number, paragraphs in blocks.items():
             self.assertEqual(' '.join(paragraphs), self.versions[defaults[str(number)]]['body'])
             self.assertEqual(len(paragraphs), 2 if number == 7 else 1)

@@ -1,0 +1,2395 @@
+{
+  "section": "Combination into discourse",
+  "synthesis_sha256": "1c33d4dfb9e9f1ffe40d4e68f32e0ec3bc035f256d960ce4166d57d5f1c9f238",
+  "auditors": [
+    {
+      "auditor": "astra",
+      "models": [
+        "gpt-6-astra"
+      ],
+      "coverage": [
+        "heading:discourse",
+        "p127:s1",
+        "p127:s2",
+        "p127:s3",
+        "p127:s4",
+        "p127:s5",
+        "p127:s6",
+        "p127:s7",
+        "p128:s1",
+        "p128:s2",
+        "p128:s3",
+        "p128:s4",
+        "p128:s5",
+        "p128:s6",
+        "p128:s7",
+        "p128:s8",
+        "p128:s9",
+        "p128:s10",
+        "p128:s11",
+        "p128:s12",
+        "p128:s13",
+        "p128:s14",
+        "p128:s15",
+        "p128:s16",
+        "note:figurative-chinese",
+        "p129:s1",
+        "p129:s2",
+        "p129:s3",
+        "p129:s4",
+        "p129:s5",
+        "p129:s6",
+        "p129:s7",
+        "p129:s8",
+        "p129:s9",
+        "p129:s10",
+        "p129:s11",
+        "p129:s12",
+        "p129:s13",
+        "p129:s14",
+        "p129:s15",
+        "p129:s16",
+        "p129:s17",
+        "note:tagalog-deletion",
+        "p130:s1",
+        "p130:s2",
+        "p130:s3",
+        "p130:s4",
+        "p131:s1",
+        "p131:s2",
+        "p131:s3",
+        "p131:s4",
+        "p131:s5",
+        "p131:s6",
+        "p131:s7",
+        "p131:s8",
+        "p131:s9",
+        "p131:s10",
+        "p131:s11",
+        "p131:s12",
+        "p131:s13",
+        "p131:s14",
+        "p131:s15",
+        "p132:s1",
+        "p132:s2",
+        "p132:s3",
+        "p132:s4",
+        "p132:s5",
+        "p132:s6",
+        "p132:s7",
+        "p132:s8",
+        "p132:s9",
+        "p132:s10",
+        "p132:s11",
+        "p133:s1",
+        "p133:s2",
+        "p133:s3",
+        "p133:s4",
+        "p133:s5",
+        "p133:s6",
+        "p133:s7",
+        "p133:s8",
+        "p133:s9",
+        "p133:s10",
+        "p133:s11",
+        "p133:s12",
+        "p133:s13",
+        "p133:s14",
+        "p133:s15",
+        "p133:s16",
+        "p133:s17",
+        "p133:s18",
+        "p133:s19",
+        "p133:s20",
+        "p133:s21",
+        "p134:s1",
+        "p134:s2",
+        "p134:s3",
+        "p134:s4",
+        "p134:s5",
+        "p135:s1",
+        "p135:s2",
+        "p135:s3",
+        "p135:s4",
+        "p135:s5",
+        "p135:s6",
+        "p135:s7",
+        "p135:s8",
+        "p136:s1",
+        "p136:s2",
+        "p136:s3",
+        "p136:s4",
+        "p136:s5",
+        "p136:s6",
+        "p136:s7",
+        "p136:s8",
+        "p136:s9",
+        "p136:s10",
+        "p136:s11",
+        "p136:s12",
+        "p136:s13",
+        "p136:s14",
+        "p136:s15",
+        "p136:s16",
+        "p136:s17",
+        "p136:s18",
+        "p137:s1",
+        "p137:s2",
+        "p137:s3",
+        "p137:s4",
+        "p137:s5",
+        "p137:s6",
+        "p138:s1",
+        "p138:s2",
+        "p138:s3",
+        "p138:s4",
+        "p138:s5",
+        "p138:s6",
+        "p138:s7",
+        "p138:s8",
+        "p138:s9",
+        "p138:s10",
+        "p138:s11",
+        "p138:s12",
+        "p138:s13",
+        "p138:s14",
+        "p138:s15",
+        "p138:s16",
+        "p138:s17",
+        "note:guarani-grammar",
+        "note:named-ships",
+        "p139:s1",
+        "p139:s2",
+        "p139:s3",
+        "p139:s4",
+        "p139:s5",
+        "p139:s6",
+        "p139:s7",
+        "p139:s8",
+        "p139:s9",
+        "p139:s10",
+        "note:form-deletion",
+        "p140:s1",
+        "p140:s2",
+        "p140:s3",
+        "p140:s4",
+        "p140:s5",
+        "p140:s6",
+        "p140:s7",
+        "p140:s8",
+        "p140:s9",
+        "p140:s10",
+        "p140:s11",
+        "p140:s12",
+        "p141:s1",
+        "p141:s2",
+        "p141:s3",
+        "p141:s4",
+        "p141:s5",
+        "p141:s6",
+        "p141:s7",
+        "p141:s8",
+        "p141:s9",
+        "p141:s10",
+        "p141:s11",
+        "p141:s12",
+        "p142:s1",
+        "p142:s2",
+        "p142:s3",
+        "p142:s4",
+        "p142:s5",
+        "p142:s6",
+        "p142:s7",
+        "p142:s8",
+        "p142:s9",
+        "p143:s1",
+        "p143:s2",
+        "p143:s3",
+        "p143:s4",
+        "p143:s5",
+        "p143:s6",
+        "p143:s7",
+        "p143:s8",
+        "p143:s9",
+        "p143:s10",
+        "p143:s11",
+        "p143:s12",
+        "p143:s13",
+        "p143:s14",
+        "p144:s1",
+        "p144:s2",
+        "p144:s3",
+        "p144:s4",
+        "p144:s5",
+        "p144:s6",
+        "p144:s7",
+        "p144:s8",
+        "p144:s9",
+        "p144:s10",
+        "p144:s11",
+        "p144:s12",
+        "p144:s13",
+        "p144:s14",
+        "p145:s1",
+        "p145:s2",
+        "p145:s3",
+        "p145:s4",
+        "p145:s5",
+        "p145:s6",
+        "p145:s7",
+        "p145:s8",
+        "p145:s9",
+        "p145:s10",
+        "p145:s11",
+        "p145:s12",
+        "p145:s13",
+        "p145:s14",
+        "p145:s15",
+        "p145:s16",
+        "p145:s17",
+        "note:chinese-letter-26",
+        "note:collected-270",
+        "p146:s1",
+        "p146:s2",
+        "p146:s3",
+        "p146:s4",
+        "p146:s5",
+        "p146:s6",
+        "p146:s7",
+        "p146:s8",
+        "p146:s9",
+        "p146:s10",
+        "p146:s11",
+        "p146:s12",
+        "p146:s13",
+        "p146:s14",
+        "p146:s15",
+        "p146:s16",
+        "p146:s17",
+        "p146:s18",
+        "p146:s19",
+        "p146:s20",
+        "p147:s1",
+        "p147:s2",
+        "p147:s3",
+        "p147:s4",
+        "p147:s5",
+        "p147:s6",
+        "p147:s7",
+        "p147:s8",
+        "p147:s9",
+        "p147:s10",
+        "p147:s11",
+        "p147:s12",
+        "p147:s13",
+        "p147:s14",
+        "p147:s15",
+        "p147:s16",
+        "p147:s17",
+        "p147:s18",
+        "note:chinese-letter-22",
+        "note:collected-268",
+        "p148:s1",
+        "p148:s2",
+        "p148:s3",
+        "p148:s4",
+        "p148:s5",
+        "p148:s6",
+        "p148:s7",
+        "p148:s8",
+        "p148:s9",
+        "p148:s10",
+        "p148:s11",
+        "p148:s12",
+        "p148:s13",
+        "p148:s14",
+        "p149:s1",
+        "p149:s2",
+        "p149:s3",
+        "p149:s4",
+        "p149:s5",
+        "p149:s6",
+        "p149:s7",
+        "p149:s8",
+        "p149:s9"
+      ],
+      "findings": [
+        {
+          "id": "b1-discourse-127-141-01",
+          "source_ids": [
+            "p128:s7"
+          ],
+          "severity": "substantive",
+          "issue": "‘Aware of the need for grammar and of how it works’ turns a felt need and procedure into something closer to conscious procedural knowledge. The distinction matters because §128 distinguishes grammatical operation from explicit grammatical awareness, as §138 subsequently does again.",
+          "evidence": "‘so wird dadurch das Bedürfniss und das Verfahren der Grammatik auch den rohesten Nationen fühlbar’",
+          "suggestion": "Use ‘this makes the need for grammar and its procedures felt even among the least cultivated peoples’. Preserve the distinction between feeling the operation of grammar and consciously understanding how it works.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-01"
+        },
+        {
+          "id": "b1-discourse-127-141-02",
+          "source_ids": [
+            "p128:s11"
+          ],
+          "severity": "minor",
+          "issue": "The English literal gloss contains three occurrences of ‘do’, whereas Humboldt’s German gloss contains two occurrences of thun. The added repetition introduces an irregularity beyond the one represented by his gloss.",
+          "evidence": "‘how do you do? wörtlich: was thun Sie thun?’",
+          "suggestion": "Retain Humboldt’s German gloss and translate it as ‘what do you do?’ if an English gloss is wanted. Do not silently correct his was to ‘how’, or add another ‘do’.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-02"
+        },
+        {
+          "id": "b1-discourse-127-141-03",
+          "source_ids": [
+            "p129:s10"
+          ],
+          "severity": "substantive",
+          "issue": "‘Within the same clause’ confidently resolves the difficult expression unter demselben Satz as a statement about clause membership. The checked German does read Satz, but its relationship here to the claim that the following elements constitute one word remains unclear. ‘Clause’ also differs from the translation of Satz as ‘sentence’ elsewhere in the block.",
+          "evidence": "‘alle auf dasselbe folgenden Wörter oder Affixa werden mit ihm, als Ein Wort, unter demselben Satz zusammengefasst’",
+          "suggestion": "Flag unter demselben Satz for an explicit editorial decision. The supplied material does not warrant a confident narrower ‘clause’, or an emendation of Satz to a different technical term. If a syntactic reading is retained, explain how it relates to the asserted word unity.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-03"
+        },
+        {
+          "id": "b1-discourse-127-141-04",
+          "source_ids": [
+            "p129:s12",
+            "p129:s13",
+            "p129:s14"
+          ],
+          "severity": "substantive",
+          "issue": "The explanation refers to underlined heads, but the supplied English example contains no underlining or equivalent head marking. The supplied German representation also lacks that typography, so this is a shared presentation limitation rather than a demonstrable translation omission. Nevertheless, readers cannot inspect the example as Humboldt instructs them to.",
+          "evidence": "‘die Verbindungsstriche deuten die zu demselben Worte verknüpften Elemente an, und die unterstrichenen Wörter sind unter diesen die Hauptwörter’",
+          "suggestion": "Restore the head marking from the printed example when preparing the final text, and keep each gloss visibly associated with its group. Do not guess the original extent of the underlining from this plain-text representation.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-04"
+        },
+        {
+          "id": "b1-discourse-127-141-05",
+          "source_ids": [
+            "p131:s3",
+            "p131:s4",
+            "p131:s13",
+            "p138:s3"
+          ],
+          "severity": "substantive",
+          "issue": "Rendering Organismus as ‘organization’ obscures its recurrence in the explicitly qualified discussion of ‘organism’ in §132. More particularly, ‘as part of the organization of their language’ in §138 adds a part–whole relation: the German says the conception belongs to the nation as Sprachorganismus, not merely as a component of one.",
+          "evidence": "‘jener allgemeine und ewige Organismus der Sprache’; ‘die Gränzen jenes Organismus’; ‘den Zusammenhang des Organismus einer einzelnen Sprache’; ‘so ist diese Ansicht, als Sprachorganismus, der Nation eigen’",
+          "suggestion": "Make the recurring German term recoverable, for example through ‘organic organization’ or an attributed terminological note connecting these passages with §132. In §138 remove the added ‘part of’; consider ‘this conception belongs to the people as an organic organization of language’.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-05"
+        },
+        {
+          "id": "b1-discourse-127-141-06",
+          "source_ids": [
+            "p131:s5"
+          ],
+          "severity": "minor",
+          "issue": "‘Criticised’ does not follow the stipulated Oxford -ize spelling.",
+          "evidence": "‘das oben gerügte einseitig historische’",
+          "suggestion": "Change ‘criticised above’ to ‘criticized above’.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-06"
+        },
+        {
+          "id": "b1-discourse-127-141-07",
+          "source_ids": [
+            "p132:s7"
+          ],
+          "severity": "substantive",
+          "issue": "‘Since the organism belongs to the order of nature’ makes the final clause a causal explanation of why speaking’s lawfulness rests in freedom. The argument contrasts those two domains; da is best read contrastively here.",
+          "evidence": "‘seine Gesetzmässigkeit ruht im Gebiete der Freiheit, da der Organismus der Naturordnung angehört’",
+          "suggestion": "Use ‘its lawfulness rests in the domain of freedom, whereas the organism belongs to the order of nature’.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-07"
+        },
+        {
+          "id": "b1-discourse-127-141-08",
+          "source_ids": [
+            "p133:s8"
+          ],
+          "severity": "substantive",
+          "issue": "There is a consequential bearer question in ‘sets it before itself’: English makes ‘itself’ refer unmistakably to language. A plausible contextual reading of the German reflexives instead concerns the thinking subject’s externalization of thought, as the parallel formulation in §136:s7 makes explicit through ‘oneself’. The compressed German permits a personifying reading, so this should be treated as an interpretive decision rather than an unequivocal mistranslation.",
+          "evidence": "‘vermöge der Eigenthümlichkeit der Sprache, den Gedanken aus sich hinausund an einen Andren gerichtet sich gegenüberzustellen’",
+          "suggestion": "Consider ‘because language characteristically enables the thinker to externalize thought, direct it towards another person, and set it before themselves’. If the personification of language is intentional, retain it consistently and distinguish it from the speaker-centred formulation in §136.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-08"
+        },
+        {
+          "id": "b1-discourse-127-141-09",
+          "source_ids": [
+            "p133:s16"
+          ],
+          "severity": "substantive",
+          "issue": "Unexplained ‘etymological part’ readily suggests the history or origins of words. Here its contrast with syntax, following the absence of grammatical marks of parts of speech, concerns the grammatical treatment of word forms. The historical terminology therefore needs clarification to preserve the argument.",
+          "evidence": "‘keine grammatischen Kennzeichen der Redetheile’; ‘ihre Grammatik gar keinen etymologischen, sondern bloss einen syntaktischen Theil kennt’",
+          "suggestion": "Retain the historical label with an explicit clarification, such as ‘no “etymological” part dealing with word forms, but only a syntactic part’. Attribute any fuller explanation to the editor.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-09"
+        },
+        {
+          "id": "b1-discourse-127-141-10",
+          "source_ids": [
+            "p134:s3"
+          ],
+          "severity": "substantive",
+          "issue": "‘The ideal view’ can mean the best or normatively preferred view. The preceding paragraph establishes that ideale concerns how grammatical relations are conceived independently of their sounds. The translation there uses ‘at the level of ideas’, and §142 returns to ‘conception’. The classification’s first member should preserve that meaning.",
+          "evidence": "‘theils eine der idealen Ansicht der grammatischen Verhältnisse’",
+          "suggestion": "Use ‘First, differences in the conception of grammatical relations’, or retain ‘ideal’ with an explicit explanation that it means conceptual rather than exemplary.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-10"
+        },
+        {
+          "id": "b1-discourse-127-141-11",
+          "source_ids": [
+            "p136:s17",
+            "p136:s18"
+          ],
+          "severity": "substantive",
+          "issue": "A consequential terminological alternative is ‘proposition’ or ‘sentence as a unit of thought’ for Satz. Bare ‘sentence’ is defensible, but ordinary English can make it nearly synonymous with ‘period’, obscuring the distinction between a whole unified by thought relations and one additionally shaped by language. This is an editorial terminology choice, not a demonstrated lexical error.",
+          "evidence": "‘die Gedankenform zur Einheit des Satzes, des einfachen und zusammengesetzten, die Sprachform zur Einheit der Periode strebt’; ‘In dem Satze ist das Princip der Einheit bloss das Gedankenverhältniss seiner Theile’",
+          "suggestion": "At the introduction of the distinction, consider ‘the sentence considered as a unit of thought (Satz), simple or compound’. Alternatively choose ‘proposition’, while checking that it accommodates the subsequent grammatical examples. Preserve Periode as the distinct linguistic whole.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-11"
+        },
+        {
+          "id": "b1-discourse-127-141-12",
+          "source_ids": [
+            "p137:s2"
+          ],
+          "severity": "minor",
+          "issue": "‘Language was of course invented by a quite different route’ converts a present-tense comparison of investigative order with the actual course of language invention into an assertion about a completed historical event. That extra historical commitment is unnecessary, particularly given the supplied work’s cautions about reconstructing beginnings.",
+          "evidence": "‘wenn auch der Gang der Spracherfindung in der Wirklichkeit natürlich ein ganz anderer ist’",
+          "suggestion": "Use ‘even though the actual course of language invention is naturally quite different’. This preserves Humboldt’s term without adding a completed-event narrative.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-12"
+        },
+        {
+          "id": "b1-discourse-127-141-13",
+          "source_ids": [
+            "p137:s3"
+          ],
+          "severity": "substantive",
+          "issue": "‘How they give scope to thought’ resolves ihm specifically as Gedanken. Ausdruck is also a grammatically possible antecedent and remains the object being related to thought in the preceding clause. The distinction matters: the passage may concern the scope given to expression before turning explicitly to language’s fertilization of thought.",
+          "evidence": "‘wie der Mensch den Ausdruck zum Gedanken stellt, wie er ihm Umfang verleiht, wie er den Gedanken mehr oder minder mit Sprache befruchtet’",
+          "suggestion": "Record ‘how speakers give expression its scope’ as an alternative. The later reference to the scope of thought in §140:s9 supports the existing reading but does not settle this pronoun. Select the antecedent explicitly rather than treating the English expansion as certain.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-13"
+        },
+        {
+          "id": "b1-discourse-127-141-14",
+          "source_ids": [
+            "p137:s6"
+          ],
+          "severity": "substantive",
+          "issue": "The English supplies both ‘attention’ and ‘the effect of language’. The German leaves the concentration less specifically psychological, and the final ihre Wirkung can plausibly refer to grammatical form, the subject of the preceding principle. The existing version thus settles two connected interpretive questions in a sentence explaining the efficacy of form.",
+          "evidence": "‘Denn in der Concentrirung auf die Sprache, in ihrer so vollkommenen Durchdringung des Gedanken, dass sie in ihm auf allen Seiten hervorspringt, beruht ihre Wirkung.’",
+          "suggestion": "Consider ‘For its efficacy rests on concentration upon language, on language’s permeating thought so completely that it emerges on every side.’ Determine whether ‘its’ should be explicitly ‘grammatical form’s’ or ‘language’s’; avoid adding an act of attention unless that interpretation is intended.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-14"
+        },
+        {
+          "id": "b1-discourse-127-141-15",
+          "source_ids": [
+            "p139:s6"
+          ],
+          "severity": "substantive",
+          "issue": "The English explicitly takes ihrer as referring to language. The German also grammatically permits reference to the plural Gesetze: thinking is possible only with the aid of its laws. The language reading fits Humboldt’s wider account and may well be intended, but this central statement of the threefold principle contains a genuine antecedent ambiguity.",
+          "evidence": "‘Die Gesetze des Denkens, das nur mit ihrer Hülfe möglich ist, beherrschen sie.’",
+          "suggestion": "Retain the existing rendering if the contextual reading is adopted, but record the alternative: ‘The laws of thought, without whose aid thinking is impossible, govern language.’ Do not present the alternative as a correction established by the supplied text.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-15"
+        },
+        {
+          "id": "b1-discourse-127-141-16",
+          "source_ids": [
+            "p140:s7"
+          ],
+          "severity": "minor",
+          "issue": "‘Only a rule of the understanding can grasp its lawfulness’ makes the rule the apprehending agent. The German makes grammatical form the object apprehended, through a rule of the understanding in one respect and through imagination in the other. The active recasting blurs this distinction between a means of apprehension and a faculty.",
+          "evidence": "‘in ihrer Gesetzmässigkeit nur durch die Verstandesregel, in ihrer Freiheit nur durch die Einbildungskraft gefasst werden kann’",
+          "suggestion": "Use ‘In its lawfulness it can be grasped only through a rule of the understanding, and in its freedom only through the imagination’.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-16"
+        },
+        {
+          "id": "b1-discourse-127-141-17",
+          "source_ids": [
+            "p141:s5"
+          ],
+          "severity": "substantive",
+          "issue": "‘The Indic stock’ risks narrowing Indischen Stamms to the languages of India. The immediate comparison includes Greek and Latin alongside Old Indic, and §129 likewise speaks of languages related to Sanskrit. Humboldt’s family designation here is consequently broader than the modern narrow reading of ‘Indic’.",
+          "evidence": "‘in den neueren Sprachen des Indischen Stamms’",
+          "suggestion": "Use ‘the more recent languages of the same stock as Sanskrit’, or retain Humboldt’s ‘Indian stock’ with an editorial explanation of its broad scope. Distinguish this family designation from Indische referring to the individual language contrasted with Chinese in §141:s9. Carry the distinction into §148:s9.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-17"
+        },
+        {
+          "id": "b1-discourse-127-141-18",
+          "source_ids": [
+            "p141:s11"
+          ],
+          "severity": "substantive",
+          "issue": "‘They retain grammatical form by substituting for it’ introduces an instrumental relationship: substitution becomes the means by which form is retained. The German instead juxtaposes not abandoning grammatical form with replacing it in an unsuitable manner. The distinction anticipates the later account of languages that strive for grammatical marking but inadequately realize it.",
+          "evidence": "‘die grammatische Form nicht aufgeben, allein sie auf eine ihr nicht angemessene Weise ersetzen’",
+          "suggestion": "Use ‘They do not abandon grammatical form, but replace it in a manner unsuited to it.’ Preserve the tension in Humboldt’s formulation rather than resolving it through the added ‘by’.",
+          "block": 1,
+          "run_finding_id": "discourse-127-141-18"
+        },
+        {
+          "id": "b2-F142-149-01",
+          "source_ids": [
+            "p142:s2"
+          ],
+          "severity": "minor",
+          "issue": "The explicit qualification ‘ideale’ disappears from the reprise of §134. ‘Conception’ conveys much of its meaning, but the omission weakens the terminological connection to the first of the three levels distinguished there: ideal conception, technical means and particular sounds.",
+          "evidence": "‘die in ihr liegende ideale Ansicht der grammatischen Verhältnisse’",
+          "suggestion": "Restore the qualification using terminology consistent with §134, for example ‘the conception of grammatical relations at the level of ideas embodied in that language’. Avoid making ‘ideal’ mean exemplary or perfect.",
+          "block": 2,
+          "run_finding_id": "F142-149-01"
+        },
+        {
+          "id": "b2-F142-149-02",
+          "source_ids": [
+            "p143:s2"
+          ],
+          "severity": "substantive",
+          "issue": "The English omits the entire second sentence contained in this ID. This removes the explanation of mentally supplied case relations and leaves the English and German case examples in p143:s3 without their immediate argumentative preparation.",
+          "evidence": "‘in Sprachen ohne Casusbeugung, oder mit unvollkommener, sich nicht bestimmt unterscheidender, muss das in der Rede gemeinte grammatische Verhältniss hinzugedacht werden, da die Sprache es in ihren Lauten nicht anzeigt.’",
+          "suggestion": "After the Latin examples, add: ‘In languages without case inflection, or with imperfect case inflection that does not clearly distinguish the cases, the grammatical relation intended in the utterance must be supplied in thought, since the language does not indicate it in its sounds.’",
+          "block": 2,
+          "run_finding_id": "F142-149-02"
+        },
+        {
+          "id": "b2-F142-149-03",
+          "source_ids": [
+            "p143:s6"
+          ],
+          "severity": "minor",
+          "issue": "The English identifies the endings as ‘case endings’ before saying that they can be explained. The German more naturally presents their analysis as case inflections as the explanation itself. This slightly changes the status of the morphological analysis from an explanatory proposal to an assumed identification.",
+          "evidence": "‘Auf ähnliche Weise lassen sich die Endungen vieler nicht declinirbaren Wörter, in Casusbeugungen, â, ât und ê erklären.’",
+          "suggestion": "Prefer ‘Similarly, the endings of many indeclinable words can be explained as case inflections: â, ât and ê.’ The unusual German punctuation need not be emended.",
+          "block": 2,
+          "run_finding_id": "F142-149-03"
+        },
+        {
+          "id": "b2-F142-149-04",
+          "source_ids": [
+            "p145:s10"
+          ],
+          "severity": "minor",
+          "issue": "‘Grammatisch’ is omitted from ‘less happily formed languages’. Humboldt specifically qualifies their grammatical formation, rather than their formation in every respect.",
+          "evidence": "‘in unsren weniger glücklich grammatisch geformten Sprachen’",
+          "suggestion": "Use ‘in our languages, whose grammatical formation is less fortunate’, or retain the existing construction with ‘grammatically’ restored.",
+          "block": 2,
+          "run_finding_id": "F142-149-04"
+        },
+        {
+          "id": "b2-F142-149-05",
+          "source_ids": [
+            "note:collected-270",
+            "note:collected-268"
+          ],
+          "severity": "minor",
+          "issue": "Both English editor-footnote entries append explanations of the callout’s attachment that are absent from the German notes. The supplied background supports those explanations, but placing them within the translated editor-footnote text blurs the distinction between the original editor’s words and modern explanatory apparatus.",
+          "evidence": "‘Vgl. oben S. 270.’; ‘Vgl. oben S. 268.’",
+          "suggestion": "Retain the cross-references as the original editor’s notes. Label the callout-location sentences separately as translator’s or present editor’s explanations, or omit them where attachment is already evident.",
+          "block": 2,
+          "run_finding_id": "F142-149-05"
+        },
+        {
+          "id": "b2-F142-149-06",
+          "source_ids": [
+            "p146:s14"
+          ],
+          "severity": "substantive",
+          "issue": "In ‘thought clings closely to language because it engages the whole person’, ‘it’ can readily refer to thought or language. In the German, ‘es’ resumes the domain or activity under discussion: that domain engages the whole person, and consequently thought adheres closely to language within it. The English obscures the bearer of the causal explanation.",
+          "evidence": "‘Aber in Allem, worin, weil es den ganzen Menschen in Anspruch nimmt, der Gedanke eng an der Sprache haftet, in der Philosophie, der Dichtung und dem Styl’",
+          "suggestion": "Make the antecedent explicit: ‘But in all domains that engage the whole person, and in which thought therefore clings closely to language—in philosophy, poetry and style—…’",
+          "block": 2,
+          "run_finding_id": "F142-149-06"
+        },
+        {
+          "id": "b2-F142-149-07",
+          "source_ids": [
+            "p146:s17",
+            "p146:s20"
+          ],
+          "severity": "minor",
+          "issue": "There is a consequential interpretive choice in ‘intellectual individuality’ and ‘intellectuality’ for ‘geistige Individualität’ and ‘Geistigkeit’. These are defensible renderings, but they can suggest a narrower, exclusively cognitive sphere than the surrounding account of the whole person, including feeling, delicacy and action. The German also differs from the explicit ‘Intellectualität’ used in §141.",
+          "evidence": "‘in den Mittelpunkt der menschlichen geistigen Individualität’; ‘seine Lebendigkeit, seine Gewandtheit, seine Zartheit, seine grössere oder geringere Geistigkeit selbst’",
+          "suggestion": "Consider ‘the very centre of the individuality of the human mind’ in p146:s17. For p146:s20, retain ‘intellectuality’ only if its broader sense is established; ‘Geistigkeit’ should not silently be restricted to intellectual ability. This is a scope-sensitive alternative, not an unequivocal lexical error.",
+          "block": 2,
+          "run_finding_id": "F142-149-07"
+        },
+        {
+          "id": "b2-F142-149-08",
+          "source_ids": [
+            "p147:s6"
+          ],
+          "severity": "minor",
+          "issue": "‘Identified independently of its position’ slightly strengthens the stated condition. The German requires that the fixed point not be recognizable only by its position; it does not explicitly require identification wholly independent of position. This matters because the sentence defines when word order may count as grammatical form.",
+          "evidence": "‘sich auf einen festen, nicht wieder nur an seiner Stellung erkenntlichen Punkt beziehend’",
+          "suggestion": "Use ‘refers to a fixed point recognizable by more than its position alone’. The stronger reading is plausible in light of p147:s12, but should not replace the qualification without acknowledgement.",
+          "block": 2,
+          "run_finding_id": "F142-149-08"
+        },
+        {
+          "id": "b2-F142-149-09",
+          "source_ids": [
+            "p148:s9"
+          ],
+          "severity": "minor",
+          "issue": "‘Indian stock’ changes the recurring family designation translated as ‘Indic stock’ in p141:s5. In this classificatory statement, the variation can suggest a different or merely geographical grouping, although the German repeats the same expression.",
+          "evidence": "‘für die Sprachen des Indischen Stamms und die Semitischen’",
+          "suggestion": "Use the same designation as in p141:s5. Preserve Humboldt’s historically intended breadth, which the preceding discussion extends beyond languages of India.",
+          "block": 2,
+          "run_finding_id": "F142-149-09"
+        },
+        {
+          "id": "b2-F142-149-10",
+          "source_ids": [
+            "p149:s3"
+          ],
+          "severity": "substantive",
+          "issue": "‘Its whole effort to give form to thought’ specifies a formative activity where the German says more broadly that the mind’s striving is directed towards the form of thought. The narrower rendering risks conflating producing thought’s form with attending to and distinguishing form, the operation emphasized throughout §§144–147.",
+          "evidence": "‘sein ganzes, auf Form des Gedanken gerichtetes Streben muss ermatten’",
+          "suggestion": "Prefer ‘its entire striving directed towards the form of thought must flag’. If ‘give form to thought’ is retained, treat it as an interpretive narrowing rather than a direct equivalent.",
+          "block": 2,
+          "run_finding_id": "F142-149-10"
+        }
+      ],
+      "whole_unit_assessments": [
+        {
+          "block": 1,
+          "assessment": "All 185 requested IDs, including the heading and notes, were compared. The block moves from the priority of discourse over isolated words through the historical and philosophical foundations of grammar to the distinction between thought form and linguistic form. Its language comparisons prepare §§142–149 on grammar supplied by speakers versus grammar expressed in language. The translation broadly preserves this progression, Humboldt’s historical claims, and the attribution of editorial deletions. The main editorial decisions concern technical terminology, reflexive and pronominal referents, and several explanatory expansions. Some findings identify plausible alternatives or source-presentation limitations rather than established mistranslations. Across the division, preserve the distinctions between felt grammatical operation and explicit awareness, conceptual form and its marking, and Sanskrit as a particular language versus the broader language stock. The difficult Satz reading and missing example typography cannot be settled from the supplied representation."
+        },
+        {
+          "block": 2,
+          "assessment": "The block develops the distinction between grammar supplied by speakers and grammar expressed in language, explains grammatical form’s effects beyond intelligibility, considers compensating interpretation and historical change, and concludes with a graded distinction between tacit and explicit grammar. The English largely preserves this progression, including Humboldt’s historical evaluations, his rejection of rigid classification and his qualifications concerning practical and scientific discourse. The principal definite loss is the omitted sentence in p143:s2. Cross-block consistency matters particularly for §134’s ideal conception, §141’s language-family designation and the distinction between linguistic form and the form of thought. The unusual ‘Ortsadverbium’ in p143:s12 is faithfully translated and should not be silently corrected. The promised further inquiry in p149:s9 remains prospective; the supplied work does not provide its continuation."
+        }
+      ],
+      "inputs": [
+        "cfc8dce1c4ecd9afb76927f03f1a2ffa978b0239b81be9bd982bc95c406e1493",
+        "a727e4cf56e9947f08056d7dcde350b2aa9355cd14e8e5c4eab31044d7a4cb5b"
+      ]
+    },
+    {
+      "auditor": "muse",
+      "models": [
+        "muse-wonder-full-1.0"
+      ],
+      "coverage": [
+        "heading:discourse",
+        "p127:s1",
+        "p127:s2",
+        "p127:s3",
+        "p127:s4",
+        "p127:s5",
+        "p127:s6",
+        "p127:s7",
+        "p128:s1",
+        "p128:s2",
+        "p128:s3",
+        "p128:s4",
+        "p128:s5",
+        "p128:s6",
+        "p128:s7",
+        "p128:s8",
+        "p128:s9",
+        "p128:s10",
+        "p128:s11",
+        "p128:s12",
+        "p128:s13",
+        "p128:s14",
+        "p128:s15",
+        "p128:s16",
+        "note:figurative-chinese",
+        "p129:s1",
+        "p129:s2",
+        "p129:s3",
+        "p129:s4",
+        "p129:s5",
+        "p129:s6",
+        "p129:s7",
+        "p129:s8",
+        "p129:s9",
+        "p129:s10",
+        "p129:s11",
+        "p129:s12",
+        "p129:s13",
+        "p129:s14",
+        "p129:s15",
+        "p129:s16",
+        "p129:s17",
+        "note:tagalog-deletion",
+        "p130:s1",
+        "p130:s2",
+        "p130:s3",
+        "p130:s4",
+        "p131:s1",
+        "p131:s2",
+        "p131:s3",
+        "p131:s4",
+        "p131:s5",
+        "p131:s6",
+        "p131:s7",
+        "p131:s8",
+        "p131:s9",
+        "p131:s10",
+        "p131:s11",
+        "p131:s12",
+        "p131:s13",
+        "p131:s14",
+        "p131:s15",
+        "p132:s1",
+        "p132:s2",
+        "p132:s3",
+        "p132:s4",
+        "p132:s5",
+        "p132:s6",
+        "p132:s7",
+        "p132:s8",
+        "p132:s9",
+        "p132:s10",
+        "p132:s11",
+        "p133:s1",
+        "p133:s2",
+        "p133:s3",
+        "p133:s4",
+        "p133:s5",
+        "p133:s6",
+        "p133:s7",
+        "p133:s8",
+        "p133:s9",
+        "p133:s10",
+        "p133:s11",
+        "p133:s12",
+        "p133:s13",
+        "p133:s14",
+        "p133:s15",
+        "p133:s16",
+        "p133:s17",
+        "p133:s18",
+        "p133:s19",
+        "p133:s20",
+        "p133:s21",
+        "p134:s1",
+        "p134:s2",
+        "p134:s3",
+        "p134:s4",
+        "p134:s5",
+        "p135:s1",
+        "p135:s2",
+        "p135:s3",
+        "p135:s4",
+        "p135:s5",
+        "p135:s6",
+        "p135:s7",
+        "p135:s8",
+        "p136:s1",
+        "p136:s2",
+        "p136:s3",
+        "p136:s4",
+        "p136:s5",
+        "p136:s6",
+        "p136:s7",
+        "p136:s8",
+        "p136:s9",
+        "p136:s10",
+        "p136:s11",
+        "p136:s12",
+        "p136:s13",
+        "p136:s14",
+        "p136:s15",
+        "p136:s16",
+        "p136:s17",
+        "p136:s18",
+        "p137:s1",
+        "p137:s2",
+        "p137:s3",
+        "p137:s4",
+        "p137:s5",
+        "p137:s6",
+        "p138:s1",
+        "p138:s2",
+        "p138:s3",
+        "p138:s4",
+        "p138:s5",
+        "p138:s6",
+        "p138:s7",
+        "p138:s8",
+        "p138:s9",
+        "p138:s10",
+        "p138:s11",
+        "p138:s12",
+        "p138:s13",
+        "p138:s14",
+        "p138:s15",
+        "p138:s16",
+        "p138:s17",
+        "note:guarani-grammar",
+        "note:named-ships",
+        "p139:s1",
+        "p139:s2",
+        "p139:s3",
+        "p139:s4",
+        "p139:s5",
+        "p139:s6",
+        "p139:s7",
+        "p139:s8",
+        "p139:s9",
+        "p139:s10",
+        "note:form-deletion",
+        "p140:s1",
+        "p140:s2",
+        "p140:s3",
+        "p140:s4",
+        "p140:s5",
+        "p140:s6",
+        "p140:s7",
+        "p140:s8",
+        "p140:s9",
+        "p140:s10",
+        "p140:s11",
+        "p140:s12",
+        "p141:s1",
+        "p141:s2",
+        "p141:s3",
+        "p141:s4",
+        "p141:s5",
+        "p141:s6",
+        "p141:s7",
+        "p141:s8",
+        "p141:s9",
+        "p141:s10",
+        "p141:s11",
+        "p141:s12",
+        "p142:s1",
+        "p142:s2",
+        "p142:s3",
+        "p142:s4",
+        "p142:s5",
+        "p142:s6",
+        "p142:s7",
+        "p142:s8",
+        "p142:s9",
+        "p143:s1",
+        "p143:s2",
+        "p143:s3",
+        "p143:s4",
+        "p143:s5",
+        "p143:s6",
+        "p143:s7",
+        "p143:s8",
+        "p143:s9",
+        "p143:s10",
+        "p143:s11",
+        "p143:s12",
+        "p143:s13",
+        "p143:s14",
+        "p144:s1",
+        "p144:s2",
+        "p144:s3",
+        "p144:s4",
+        "p144:s5",
+        "p144:s6",
+        "p144:s7",
+        "p144:s8",
+        "p144:s9",
+        "p144:s10",
+        "p144:s11",
+        "p144:s12",
+        "p144:s13",
+        "p144:s14",
+        "p145:s1",
+        "p145:s2",
+        "p145:s3",
+        "p145:s4",
+        "p145:s5",
+        "p145:s6",
+        "p145:s7",
+        "p145:s8",
+        "p145:s9",
+        "p145:s10",
+        "p145:s11",
+        "p145:s12",
+        "p145:s13",
+        "p145:s14",
+        "p145:s15",
+        "p145:s16",
+        "p145:s17",
+        "note:chinese-letter-26",
+        "note:collected-270",
+        "p146:s1",
+        "p146:s2",
+        "p146:s3",
+        "p146:s4",
+        "p146:s5",
+        "p146:s6",
+        "p146:s7",
+        "p146:s8",
+        "p146:s9",
+        "p146:s10",
+        "p146:s11",
+        "p146:s12",
+        "p146:s13",
+        "p146:s14",
+        "p146:s15",
+        "p146:s16",
+        "p146:s17",
+        "p146:s18",
+        "p146:s19",
+        "p146:s20",
+        "p147:s1",
+        "p147:s2",
+        "p147:s3",
+        "p147:s4",
+        "p147:s5",
+        "p147:s6",
+        "p147:s7",
+        "p147:s8",
+        "p147:s9",
+        "p147:s10",
+        "p147:s11",
+        "p147:s12",
+        "p147:s13",
+        "p147:s14",
+        "p147:s15",
+        "p147:s16",
+        "p147:s17",
+        "p147:s18",
+        "note:chinese-letter-22",
+        "note:collected-268",
+        "p148:s1",
+        "p148:s2",
+        "p148:s3",
+        "p148:s4",
+        "p148:s5",
+        "p148:s6",
+        "p148:s7",
+        "p148:s8",
+        "p148:s9",
+        "p148:s10",
+        "p148:s11",
+        "p148:s12",
+        "p148:s13",
+        "p148:s14",
+        "p149:s1",
+        "p149:s2",
+        "p149:s3",
+        "p149:s4",
+        "p149:s5",
+        "p149:s6",
+        "p149:s7",
+        "p149:s8",
+        "p149:s9"
+      ],
+      "findings": [
+        {
+          "id": "b1-F01",
+          "source_ids": [
+            "heading:discourse"
+          ],
+          "severity": "substantive",
+          "issue": "‘Combination into discourse’ gives Redeverbindung a synthetic direction—words combined into discourse—that §§129–130 expressly invert: grammar is Zerschlagung of discourse into words, discourse being originally given. The German compound is neutral as to direction.",
+          "evidence": "γ. Redeverbindung.",
+          "suggestion": "Use the neutral ‘γ. Discourse combination’ or ‘Combination in discourse’.",
+          "block": 1,
+          "run_finding_id": "F01"
+        },
+        {
+          "id": "b1-F02",
+          "source_ids": [
+            "p127:s4"
+          ],
+          "severity": "minor",
+          "issue": "English makes ‘Philosophical grammar’ the subject, narrowing German diese, whose antecedent is grammar as a discipline, ‘even where’ it is called philosophical and general; p127:s5 then reverts to unqualified ‘grammar’ for the same subject.",
+          "evidence": "Denn diese fügt, nach den logischen Gesetzen des Denkens, die Wörter zur Periode … zusammen",
+          "suggestion": "Begin ‘For grammar combines words into a period…’ and leave the philosophical/general qualification to p127:s3.",
+          "block": 1,
+          "run_finding_id": "F02"
+        },
+        {
+          "id": "b1-F03",
+          "source_ids": [
+            "p128:s1",
+            "p128:s5",
+            "p128:s8",
+            "p128:s13"
+          ],
+          "severity": "substantive",
+          "issue": "Redensart(en) is uniformly rendered ‘expression(s)’, which in English covers any utterance or wording. The argument depends on set, habitually unanalysed locutions opposed to single words, as the work’s contents gloss for §128 (‘habitual phrases’) confirms.",
+          "evidence": "setzt den Unterschied zwischen Wörtern und Redensarten und die Trennung beider voraus; zur Gewohnheit gewordene Redensarten",
+          "suggestion": "Use ‘set phrases’ or ‘locutions’ consistently for Redensart(en) in this block.",
+          "block": 1,
+          "run_finding_id": "F03"
+        },
+        {
+          "id": "b1-F04",
+          "source_ids": [
+            "p128:s7"
+          ],
+          "severity": "minor",
+          "issue": "‘Even the least cultivated peoples’ recasts rohesten, a judgement of crudeness/roughness, as a degree of cultivation, softening Humboldt’s historical hierarchy.",
+          "evidence": "so wird dadurch das Bedürfniss und das Verfahren der Grammatik auch den rohesten Nationen fühlbar",
+          "suggestion": "Retain the historical wording, e.g. ‘even the crudest nations’, if the edition’s policy is to preserve Humboldt’s claims unsoftened.",
+          "block": 1,
+          "run_finding_id": "F04"
+        },
+        {
+          "id": "b1-F05",
+          "source_ids": [
+            "p129:s10"
+          ],
+          "severity": "substantive",
+          "issue": "Satz is rendered ‘clause’, although the block elsewhere keeps the Satz/Periode distinction as ‘sentence’/‘period’ (notably p129:s11, p136:s17–s18). ‘Within the same clause’ is an interpretive resolution of an obscure phrase—being gathered ‘under the same Satz’—and should be recorded as uncertain rather than certain.",
+          "evidence": "alle auf dasselbe folgenden Wörter oder Affixa werden mit ihm, als Ein Wort, unter demselben Satz zusammengefasst",
+          "suggestion": "Either translate literally, ‘brought together with it as one word under the same Satz [sentence/group]’, with an editorial note, or choose ‘group’ and flag the interpretation; do not silently introduce ‘clause’.",
+          "block": 1,
+          "run_finding_id": "F05"
+        },
+        {
+          "id": "b1-F06",
+          "source_ids": [
+            "p129:s12",
+            "p129:s13",
+            "p129:s14"
+          ],
+          "severity": "minor",
+          "issue": "As supplied, the English example shows no underlining, although p129:s14 tells the reader that the underlined items are the heads; the linear reordering of gloss and Quechua also loses the printed alignment by which the grouping is to be checked. The heads are therefore not identifiable from the English as presented.",
+          "evidence": "Die Parenthesen umschliessen hier die Gruppen, die Verbindungsstriche deuten die zu demselben Worte verknüpften Elemente an, und die unterstrichenen Wörter sind unter diesen die Hauptwörter.",
+          "suggestion": "Restore underlining of the headwords and, if possible, the word-by-word alignment; otherwise name the heads in a note.",
+          "block": 1,
+          "run_finding_id": "F06"
+        },
+        {
+          "id": "b1-F07",
+          "source_ids": [
+            "p130:s3",
+            "p130:s4",
+            "p135:s8",
+            "p140:s12"
+          ],
+          "severity": "substantive",
+          "issue": "The programmatic Typus der Construction / Constructionstypus is rendered ‘pattern of construction’, whereas p140:s12 keeps Typus as ‘type’. The variation severs §130’s methodological rule from the work’s governing type concept (Sprachtypus) and from the later ‘type’ in the speaker (cf. §142 outside this block).",
+          "evidence": "den Typus der Construction voranzustellen; einen … Constructionstypus; ein Typus der grammatischen Redefügung",
+          "suggestion": "Use ‘type of construction’ throughout, reserving ‘pattern’ only if a glossary note equates the two.",
+          "block": 1,
+          "run_finding_id": "F07"
+        },
+        {
+          "id": "b1-F08",
+          "source_ids": [
+            "p131:s3",
+            "p131:s13",
+            "p132:s5",
+            "p132:s6",
+            "p132:s11",
+            "p138:s3"
+          ],
+          "severity": "substantive",
+          "issue": "Organismus alternates between ‘organization’ and ‘organism’. §132 argues precisely that grammatical lawfulness must not be derived from the concept of organism in the physical world, so replacing ‘organism’ by the neutral ‘organization’ in several of the same steps obscures what is being denied and what is retained as language’s peculiar ‘organism’.",
+          "evidence": "jener allgemeine und ewige Organismus der Sprache; aus diesem … ihr eigenthümlichen Organismus, nicht etwa aus dem Begriff des Organismus an sich und in der Körperwelt",
+          "suggestion": "Render Organismus uniformly as ‘organism’ in §§131–132 and p138:s3, however strained, and let a note handle the metaphor if needed.",
+          "block": 1,
+          "run_finding_id": "F08"
+        },
+        {
+          "id": "b1-F09",
+          "source_ids": [
+            "p132:s10"
+          ],
+          "severity": "minor",
+          "issue": "‘Languages with fewer means of grammatical determination’ turns a property, grammatical determinability, into an inventory of means. Humboldt’s contrast is between degrees of Bestimmbarkeit—that thoughts/relations can be grammatically determined at all—on which freedom of period-building depends.",
+          "evidence": "den die an grammatischer Bestimmbarkeit dürftigeren in engere und festere Gränzen zusammenzuziehen genöthigt sind",
+          "suggestion": "Translate ‘languages poorer in grammatical determinability’ or ‘in capacity for grammatical determination’.",
+          "block": 1,
+          "run_finding_id": "F09"
+        },
+        {
+          "id": "b1-F10",
+          "source_ids": [
+            "p133:s12",
+            "p136:s17",
+            "p138:s16"
+          ],
+          "severity": "substantive",
+          "issue": "Zusammengesetzter Satz / zusammengesetzte Sätze is rendered ‘compound sentence(s)’, which in modern English grammar means co-ordinate linkage as opposed to subordination. Humboldt’s contrast is simple versus composite sentence as such, including the subordinate constructions discussed at p138:s15–s16.",
+          "evidence": "der Einheit des Satzes, des einfachen und zusammengesetzten; bei systematischer Aufzählung aller zusammengesetzten Sätze",
+          "suggestion": "Use ‘composite sentence(s)’ for zusammengesetzt in these places.",
+          "block": 1,
+          "run_finding_id": "F10"
+        },
+        {
+          "id": "b1-F11",
+          "source_ids": [
+            "p133:s12"
+          ],
+          "severity": "minor",
+          "issue": "‘Certain subjects such as colours and bodily defects’ makes Gegenstände sound like grammatical subjects. In context it means subject-matters/objects to which the Arabic 9th and 11th forms are restricted.",
+          "evidence": "die sich nur auf gewisse Gegenstände, Farben, Körperfehler, bezieht",
+          "suggestion": "Translate ‘which relate only to certain things—colours, bodily defects’ or ‘to certain subject-matters, such as colours and bodily defects’.",
+          "block": 1,
+          "run_finding_id": "F11"
+        },
+        {
+          "id": "b1-F12",
+          "source_ids": [
+            "p133:s16",
+            "p134:s1"
+          ],
+          "severity": "substantive",
+          "issue": "‘Etymological part’ preserves Humboldt’s word but in modern English means the study of word origins. At p133:s16 the etymological/syntactic division is the traditional morphology (word-formation and inflection) versus syntax; an unglossed ‘etymological’ will be misread and is then inconsistent with the more genuinely etymological investigations at p134:s1.",
+          "evidence": "ihre Grammatik gar keinen etymologischen, sondern bloss einen syntaktischen Theil kennt",
+          "suggestion": "At p133:s16 write ‘no etymological part [i.e. morphology]’ or ‘no part concerned with word-formation’; keep ‘etymological investigations’ at p134:s1.",
+          "block": 1,
+          "run_finding_id": "F12"
+        },
+        {
+          "id": "b1-F13",
+          "source_ids": [
+            "p133:s19"
+          ],
+          "severity": "substantive",
+          "issue": "The German is passive: an expression for the purely logical item may be ‘taken’ from an entirely different side. English ‘it may take it from a wholly different side’ creates an indeterminate active bearer (language? expression?) and an ambiguous second ‘it’, obscuring whose proper meaning is destroyed.",
+          "evidence": "allein vielleicht von einer ganz andren Seite, auf eine die eigentliche Bedeutung ganz vernichtende Weise genommen",
+          "suggestion": "Recast passively: ‘but it may be taken from a wholly different side, in a way that entirely destroys its proper meaning.’",
+          "block": 1,
+          "run_finding_id": "F13"
+        },
+        {
+          "id": "b1-F14",
+          "source_ids": [
+            "p133:s20",
+            "p134:s3",
+            "p135:s6",
+            "p137:s1",
+            "p140:s1"
+          ],
+          "severity": "substantive",
+          "issue": "The technical (ideale/grammatische) Ansicht is rendered variously as ‘conceive/conception’, ‘ideal view’, ‘grammatical conception’ and ‘grammatical view’. Since §§134–137 define and then repeatedly invoke this Ansicht as the locus of grammatical difference, the alternation hides that one defined term is in play.",
+          "evidence": "ist die bloss ideale Ansicht der grammatischen Verhältnisse bei den Nationen verschieden; einen Begriff von der grammatischen Ansicht der Sprache; in welcher die Verschiedenheit der grammatischen Ansicht ruht",
+          "suggestion": "Fix one rendering—preferably ‘conception’—for grammatische/ideale Ansicht throughout §§133–141.",
+          "block": 1,
+          "run_finding_id": "F14"
+        },
+        {
+          "id": "b1-F15",
+          "source_ids": [
+            "p135:s3"
+          ],
+          "severity": "substantive",
+          "issue": "English omits ‘and no grammatical relation’. Humboldt first denies, strictly, that gender is a grammatical relation at all, and only then (p135:s4) readmits it because of its effect on combination; without the denial the paradox structuring §§135 and 138 is blunted.",
+          "evidence": "und ist genau genommen ein lexicalisches, und kein grammatisches Verhältniss, da die Grammatik immer nur auf die Verbindung der Rede hinweist",
+          "suggestion": "Restore: ‘Strictly speaking, it is a lexical and not a grammatical relation, since grammar always points only to the combination of discourse.’",
+          "block": 1,
+          "run_finding_id": "F15"
+        },
+        {
+          "id": "b1-F16",
+          "source_ids": [
+            "p136:s2"
+          ],
+          "severity": "minor",
+          "issue": "‘Does little to lead to a solution’ weakens nicht eigentlich … führt, which denies that previous grammar really leads to the task’s solution, into a claim of small positive contribution.",
+          "evidence": "führt auch nicht eigentlich auf die Lösung dieser Aufgabe, da die Sprache in derselben weit mehr wie ein fertiges und todtes Product des Geistes … betrachtet wird",
+          "suggestion": "Translate ‘does not really lead towards solving this task either’.",
+          "block": 1,
+          "run_finding_id": "F16"
+        },
+        {
+          "id": "b1-F17",
+          "source_ids": [
+            "p136:s4"
+          ],
+          "severity": "substantive",
+          "issue": "The added sentence ‘It is a further distinction beyond that of form and matter’ contradicts the German exclusive formulation: here it is not form that must be separated from matter, but form from form. ‘Further/beyond’ suggests an additional distinction alongside form–matter.",
+          "evidence": "dass hier nicht Form von Materie, sondern Form von Form, die des Denkens … von der ihr eigenthümlichen gesondert werden muss",
+          "suggestion": "Delete the added sentence, or replace with ‘The separation required is not of form from matter but of form from form.’",
+          "block": 1,
+          "run_finding_id": "F17"
+        },
+        {
+          "id": "b1-F18",
+          "source_ids": [
+            "p136:s12"
+          ],
+          "severity": "minor",
+          "issue": "‘One may picture’ makes stellt man wohl … hin permissive where the German states what one in fact sets up in imagination; ‘coloured … to varying degrees’ also drops verschiedenartig, difference in kind as well as in degree.",
+          "evidence": "so stellt man wohl in der Vorstellung das reine Denken … als eine unmessbare Grösse hin, um damit das verschiedenartig, dem Grade nach, durch Sprache gefärbte Denken zu vergleichen",
+          "suggestion": "Translate ‘one does set up in imagination pure thinking … as an immeasurable magnitude, in order to compare with it thinking coloured by language in different kinds and degrees.’",
+          "block": 1,
+          "run_finding_id": "F18"
+        },
+        {
+          "id": "b1-F19",
+          "source_ids": [
+            "p136:s18"
+          ],
+          "severity": "minor",
+          "issue": "Aussage rendered ‘utterance’ is too indeterminate beside Verständlichkeit. The period adds linguistic relations with constant regard to intelligibility and to what is asserted/stated.",
+          "evidence": "in der Periode treten zu diesem, mit beständiger Rücksicht auf Verständlichkeit und Aussage, noch die Verhältnisse der Sprache hinzu",
+          "suggestion": "Use ‘assertion’ or ‘statement’ for Aussage here.",
+          "block": 1,
+          "run_finding_id": "F19"
+        },
+        {
+          "id": "b1-F20",
+          "source_ids": [
+            "p137:s3"
+          ],
+          "severity": "substantive",
+          "issue": "Uncertain referent silently resolved: ‘how they give scope to thought’ takes ihm as Gedanken, but both Ausdruck and Gedanke are masculine antecedents in ‘den Ausdruck zum Gedanken stellt, wie er ihm Umfang verleiht’. Giving scope to the expression is at least as plausible in a list about relating expression to thought.",
+          "evidence": "auf die Art, wie der Mensch den Ausdruck zum Gedanken stellt, wie er ihm Umfang verleiht",
+          "suggestion": "Flag the ambiguity for editorial decision; if no note is possible, prefer ‘how he gives it scope’ only with a gloss, or re-read as ‘gives scope to the expression’ and record the alternative.",
+          "block": 1,
+          "run_finding_id": "F20"
+        },
+        {
+          "id": "b1-F21",
+          "source_ids": [
+            "p138:s5"
+          ],
+          "severity": "minor",
+          "issue": "‘Only where an added numeral … has yet to make clear’ is temporally ambiguous and can be read as ‘a numeral is present but has not yet clarified’, whereas the German condition is simply that plurality is not already made clear by a numeral or other indication.",
+          "evidence": "bedienen sich derselben doch nur da, wo nicht schon durch eine hinzugefügte Zahl oder eine andre Andeutung klar wird, dass der Plural gemeint ist",
+          "suggestion": "Translate ‘only where an added numeral or some other indication does not already make it clear that the plural is meant’.",
+          "block": 1,
+          "run_finding_id": "F21"
+        },
+        {
+          "id": "b1-F22",
+          "source_ids": [
+            "p138:s6"
+          ],
+          "severity": "minor",
+          "issue": "The noun Passlichkeit—fitness/propriety—disappears: English ‘nor for the sake of making the sound correspond’ states the act but loses Humboldt’s motive, marking for the formal appropriateness of everywhere equating sound with concept.",
+          "evidence": "nicht für die Sprache bezeichnet, nicht für die Passlichkeit, den Laut überall dem Begriff gleichzustellen",
+          "suggestion": "Translate ‘not for language, not for the fitness of everywhere setting sound on a level with concept’.",
+          "block": 1,
+          "run_finding_id": "F22"
+        },
+        {
+          "id": "b1-F23",
+          "source_ids": [
+            "p138:s11"
+          ],
+          "severity": "minor",
+          "issue": "‘In certain cases’ is added. German zwar concedes that the other-method languages also do ‘this’ (alter the nature of things for grammatical use), illustrated by English ship and Mexican stars/clouds, without restricting the concession to certain cases.",
+          "evidence": "Auch jene, einer andren Methode folgenden Sprachen thun dies zwar, wie die Englische das Schiff den weiblichen Wesen, die Mexikanische die Sterne und Wolken den lebendigen zugesellt.",
+          "suggestion": "Delete ‘in certain cases’: ‘Those languages that follow a different method do this too, admittedly, as English…’",
+          "block": 1,
+          "run_finding_id": "F23"
+        },
+        {
+          "id": "b1-F24",
+          "source_ids": [
+            "p139:s6"
+          ],
+          "severity": "minor",
+          "issue": "Plausible but interpretive resolution to be recorded: English takes ihrer in ‘das nur mit ihrer Hülfe möglich ist’ as language’s aid (‘thinking is possible only with the aid of language’). Grammatically ihrer could point back to Gesetze, though the work’s doctrine (§§20, 31 in the whole-work context) and beherrschen sie (= language) strongly support the translation’s choice.",
+          "evidence": "Die Gesetze des Denkens, das nur mit ihrer Hülfe möglich ist, beherrschen sie.",
+          "suggestion": "Retain the present reading, but record it as a resolved ambiguity; do not present the alternative (‘with the aid of those laws’) as equally supported by the argument.",
+          "block": 1,
+          "run_finding_id": "F24"
+        },
+        {
+          "id": "b1-F25",
+          "source_ids": [
+            "p139:s8"
+          ],
+          "severity": "minor",
+          "issue": "Ahndung as ‘presentiment’ imports foreboding of a future event. Humboldt’s term (Ahnung) is an intimation or divining sense of linguistic form, paired with Gefühl.",
+          "evidence": "und die Ahndung und das Gefühl dieser Form drücken ihr, wo sie mächtig sind, ein unverkennbares Gepräge auf",
+          "suggestion": "Use ‘intimation’ or ‘divining sense’ rather than ‘presentiment’.",
+          "block": 1,
+          "run_finding_id": "F25"
+        },
+        {
+          "id": "b1-F26",
+          "source_ids": [
+            "p140:s1"
+          ],
+          "severity": "minor",
+          "issue": "Bestimmung narrowed to ‘function’. The thought experiment keeps in view how recognisable each part’s grammatical determination is within the period; ‘function’ anticipates one modern interpretation of that determination.",
+          "evidence": "und die Kenntlichkeit der Bestimmung eines jeden in derselben im Auge behält",
+          "suggestion": "Translate ‘how recognisable the determination of each part within it is’.",
+          "block": 1,
+          "run_finding_id": "F26"
+        },
+        {
+          "id": "b1-F27",
+          "source_ids": [
+            "p140:s9"
+          ],
+          "severity": "minor",
+          "issue": "Rednerisch behandelte grammatische Form becomes ‘grammatical form handled as an art of discourse’. Rednerisch means rhetorically/oratorically handled; ‘as an art’ adds an ars that is not in the German and shifts agency from the speaker’s handling to a discipline.",
+          "evidence": "so erzeugt die rednerisch behandelte grammatische Form den Gedanken überhaupt",
+          "suggestion": "Translate ‘grammatical form handled rhetorically generates thought…’ (and consider ‘thought in general’ for den Gedanken überhaupt).",
+          "block": 1,
+          "run_finding_id": "F27"
+        },
+        {
+          "id": "b1-F28",
+          "source_ids": [
+            "p140:s10"
+          ],
+          "severity": "substantive",
+          "issue": "Das Bezeichnete is rendered ‘what is marked’, conflating signified/designated content with grammatical marking—precisely the opposition (Bezeichnetes versus leeres Zeichen) restated at p141:s11, where the translation correctly has ‘what is signified’.",
+          "evidence": "wenn die grammatische Bezeichnung nirgends aus Rücksichten auf das Bezeichnete … geschieht",
+          "suggestion": "Use ‘considerations regarding what is designated/signified’ at p140:s10, reserving ‘marking’ for Bezeichnung.",
+          "block": 1,
+          "run_finding_id": "F28"
+        },
+        {
+          "id": "b1-F29",
+          "source_ids": [
+            "p140:s11"
+          ],
+          "severity": "minor",
+          "issue": "‘Closely resembles … in every respect’ simultaneously weakens vollkommen (completely/perfectly) to ‘closely’ and over-specifies with ‘in every respect’.",
+          "evidence": "Diese Form ist vollkommen der künstlerischen ähnlich.",
+          "suggestion": "Translate ‘This form is completely like artistic form.’",
+          "block": 1,
+          "run_finding_id": "F29"
+        },
+        {
+          "id": "b1-F30",
+          "source_ids": [
+            "p141:s5",
+            "p141:s9"
+          ],
+          "severity": "substantive",
+          "issue": "Scope of Indisch narrowed and possibly conflated. In modern terms ‘Indic’ denotes the Indo-Aryan branch, so ‘more recent languages of the Indic stock’ (p141:s5) excludes the modern European languages if Humboldt’s Indischer Stamm is his period term for the wider Sanskrit-related (Indo-European) stock; at p141:s9 das Indische opposed to Chinese may instead mean the Old Indian/Sanskrit system specifically. The single rendering ‘Indic’ decides both scopes in the modern narrow sense. This is uncertain on the supplied text and needs an editorial ruling, not silent normalisation.",
+          "evidence": "in den neueren Sprachen des Indischen Stamms; als es das Chinesische und Indische in ihrem Ungeheuern Gegensatze sind",
+          "suggestion": "Use historically marked ‘Indian stock’ at p141:s5 with a gloss if the wider stock is intended, and differentiate p141:s9 (‘the Indian [Sanskrit] language’) if that is the intended referent; record the alternative narrow reading.",
+          "block": 1,
+          "run_finding_id": "F30"
+        },
+        {
+          "id": "b1-F31",
+          "source_ids": [
+            "p141:s11"
+          ],
+          "severity": "minor",
+          "issue": "‘They retain grammatical form by substituting for it something ill suited to it’ resolves Humboldt’s paradox into an instrumental claim and supplies ‘something’ as substitute-object. The German says such languages do not give up grammatical form but replace it in a manner unsuited to it.",
+          "evidence": "die grammatische Form nicht aufgeben, allein sie auf eine ihr nicht angemessene Weise ersetzen",
+          "suggestion": "Preserve the formulation: ‘They do not abandon grammatical form, but replace it in a manner unsuited to it.’",
+          "block": 1,
+          "run_finding_id": "F31"
+        },
+        {
+          "id": "b2-F01",
+          "source_ids": [
+            "p142:s2"
+          ],
+          "severity": "substantive",
+          "issue": "English drops 'ideale' from the key cross-reference to §134, rendering 'ideale Ansicht' simply as 'conception'. This weakens the explicit link to the first member of the §134 tripartition (ideal view / technical means / sounds) that governs the whole block.",
+          "evidence": "die in ihr liegende ideale Ansicht der grammatischen Verhältnisse",
+          "suggestion": "Restore 'the ideal conception (view) of grammatical relations embodied in it', using the same noun as in §134.",
+          "block": 2,
+          "run_finding_id": "F01"
+        },
+        {
+          "id": "b2-F02",
+          "source_ids": [
+            "p143:s2"
+          ],
+          "severity": "critical",
+          "issue": "English omits the entire second clause of this sentence-spanning ID, on languages without (distinct) case inflection, and also drops 'u. s. f.' after the Latin examples. The omitted clause is a principal illustration of relations that must be supplied in thought because the sounds do not indicate them, and it motivates p143:s3.",
+          "evidence": "in Sprachen ohne Casusbeugung, oder mit unvollkommener, sich nicht bestimmt unterscheidender, muss das in der Rede gemeinte grammatische Verhältniss hinzugedacht werden, da die Sprache es in ihren Lauten nicht anzeigt",
+          "suggestion": "Add: 'In languages without case inflection, or with imperfect case inflection that makes no definite distinctions, the grammatical relation meant in the discourse must be supplied in thought, since the language does not indicate it in its sounds.' Restore 'and so forth' for 'u. s. f.'.",
+          "block": 2,
+          "run_finding_id": "F02"
+        },
+        {
+          "id": "b2-F03",
+          "source_ids": [
+            "p143:s12"
+          ],
+          "severity": "minor",
+          "issue": "Transcription/printed-reading uncertainty: English faithfully renders 'Ortsadverbium' as 'adverb of place', but the quoted gloss 'bald' / 'soon' is temporal, so the example contradicts the term as printed. This is a meaning-bearing anomaly, not a silent translation error.",
+          "evidence": "ich bald frage ihn … so muss aus dem Ortsadverbium der Begriff der Zukunft genommen … werden",
+          "suggestion": "Retain 'adverb of place' with an editorial [sic] or note pending manuscript collation; do not silently emend to 'temporal adverb', but record the plausible 'Zeitadverbium' alternative for the editor.",
+          "block": 2,
+          "run_finding_id": "F03"
+        },
+        {
+          "id": "b2-F04",
+          "source_ids": [
+            "p144:s1"
+          ],
+          "severity": "minor",
+          "issue": "Recurring term 'Rede' is here rendered 'utterance', whereas the division otherwise uses 'discourse' (heading and throughout §§127–143). 'Utterance' narrows the definition of grammatical form/word to a single speech event.",
+          "evidence": "Wo die in der Rede beabsichtete bestimmte Art der Wortverbindung ihr eignes … Zeichen findet",
+          "suggestion": "Use 'intended in discourse' for consistency with the established rendering of 'Rede'.",
+          "block": 2,
+          "run_finding_id": "F04"
+        },
+        {
+          "id": "b2-F05",
+          "source_ids": [
+            "p144:s3"
+          ],
+          "severity": "substantive",
+          "issue": "'hauptsächlichste formale Wirkung' is rendered 'principal effect on our apprehension of form'. The added 'our apprehension of' shifts a formal effect of the forms themselves into an effect on cognition, anticipating pp144:s14–145:s5 and blurring the step in the argument.",
+          "evidence": "so verkennte man dennoch ihre hauptsächlichste formale Wirkung",
+          "suggestion": "Render literally as 'their principal formal effect' and let p144:s14 specify that this lies in awakening formality in the mind.",
+          "block": 2,
+          "run_finding_id": "F05"
+        },
+        {
+          "id": "b2-F06",
+          "source_ids": [
+            "p144:s14",
+            "p145:s2",
+            "p145:s5"
+          ],
+          "severity": "substantive",
+          "issue": "Technical 'Formalität' is collapsed into 'sense of form', 'grammatical form' and 'form' respectively. This erases Humboldt's distinction between particular forms and formality/formal character as such, on which the claim that forms matter more by awakening formality than by aiding comprehension depends.",
+          "evidence": "Auf diesem Wecken der Formalität im Geiste; Gesetzen grammatischer Formalität; Herrschaft klar und rein ordnender Formalitaet",
+          "suggestion": "Adopt one distinct rendering throughout, e.g. 'formality' or 'formal character': 'awakening of formality in the mind', 'laws of grammatical formality', 'rule of clearly and purely ordering formality'.",
+          "block": 2,
+          "run_finding_id": "F06"
+        },
+        {
+          "id": "b2-F07",
+          "source_ids": [
+            "p145:s1"
+          ],
+          "severity": "minor",
+          "issue": "Consequential unreadability: English calls grammatical form 'an indispensable aid' and in the same sentence 'replaceable', without marking that the aiding function is indispensable while this particular means of performing it is not. The point is central to the concession that opens §145.",
+          "evidence": "als unentbehrliches Hülfsmittel zum Verständniss … lässt sich die eigentliche grammatische Form auf mehr als Eine Weise ersetzen",
+          "suggestion": "Clarify the function/bearer distinction, e.g. 'The indispensable work of aiding comprehension need not be done by grammatical form proper; it can be replaced in more than one way…'",
+          "block": 2,
+          "run_finding_id": "F07"
+        },
+        {
+          "id": "b2-F08",
+          "source_ids": [
+            "p145:s10"
+          ],
+          "severity": "minor",
+          "issue": "Omission of 'grammatisch': 'weniger glücklich grammatisch geformten Sprachen' becomes merely 'less happily formed languages', weakening the precise grammatical point of the Greece/India comparison.",
+          "evidence": "in unsren weniger glücklich grammatisch geformten Sprachen",
+          "suggestion": "Restore 'in our less happily grammatically formed languages'.",
+          "block": 2,
+          "run_finding_id": "F08"
+        },
+        {
+          "id": "b2-F09",
+          "source_ids": [
+            "p145:s15"
+          ],
+          "severity": "substantive",
+          "issue": "Plausible wrong referent: English makes 'sie' the 'determinations' ('the thought does not receive these determinations'). The nearer feminine singular antecedent in p145:s14 is 'seine Vollständigkeit' (its completeness), and 'bis zu dem Punkte' suits attaining completeness to a required point rather than receiving determinations 'to the degree'.",
+          "evidence": "In einer mit dieser nicht versehenen Sprache erhält er sie auch im Geiste nicht bis zu dem Punkte, welchen die glückliche und fruchtbare Anreihung andrer Ideen an ihn fordert",
+          "suggestion": "Prefer: 'In a language without such shaping, it does not attain that completeness even in the mind, to the point required for other ideas to be linked aptly and fruitfully to it.' Record the plural reading as an alternative if retained.",
+          "block": 2,
+          "run_finding_id": "F09"
+        },
+        {
+          "id": "b2-F10",
+          "source_ids": [
+            "note:collected-270",
+            "note:collected-268"
+          ],
+          "severity": "minor",
+          "issue": "Editorial apparatus is expanded without attribution: German gives only 'Vgl. oben S. …', while English adds 'of this volume' and a full sentence about where the callout is attached, presented as if part of the editor's footnote.",
+          "evidence": "Vgl. oben S. 270.; Vgl. oben S. 268.",
+          "suggestion": "Either translate only 'Compare above, p. 270/268', or bracket the location/callout sentence explicitly as a translator's gloss.",
+          "block": 2,
+          "run_finding_id": "F10"
+        },
+        {
+          "id": "b2-F11",
+          "source_ids": [
+            "p146:s2",
+            "p146:s16",
+            "p147:s3",
+            "p147:s4",
+            "p148:s8"
+          ],
+          "severity": "substantive",
+          "issue": "Three distinct epistemic terms are flattened across the block: 'Anschauung' becomes 'apprehended/apprehension', 'Auffassung' also becomes 'apprehension', and 'Ansicht' becomes 'conception'. In §§134–137 these mark different levels (ideal view, intuitive presence of linguistic form, speakers' uptake), and the collapse obscures §147's insistence on separating uptake from what lies in the sound itself.",
+          "evidence": "nicht zur reinen und vollständigen Anschauung gelangt; in die Anschauung tritt; die Auffassung derselben durch die Redenden; diese Auffassung gerade von den todten Tönen zu unterscheiden; der in einer Sprache liegenden grammatischen Ansicht",
+          "suggestion": "Fix a glossary and apply it across §§134–149, e.g. 'Ansicht' = view/conception, 'Anschauung' = intuition (direct apprehension, kept distinct), 'Auffassung' = construal/uptake; do not use 'apprehension' for both 'Anschauung' and 'Auffassung'.",
+          "block": 2,
+          "run_finding_id": "F11"
+        },
+        {
+          "id": "b2-F12",
+          "source_ids": [
+            "p146:s9"
+          ],
+          "severity": "minor",
+          "issue": "Weakened qualification: the exclusive 'nur' and the 'Weg' (route/method) disappear in 'can be derived by sound philosophical reasoning', softening a methodological claim about derivation by the correct philosophical route also made in §133.",
+          "evidence": "insofern sie sich nur auf richtigem philosophischem Wege aus den allgemeineren Gesetzen des Denkens ableiten lassen",
+          "suggestion": "Restore: 'insofar as they can be derived only by the correct philosophical route from the more general laws of thought'.",
+          "block": 2,
+          "run_finding_id": "F12"
+        },
+        {
+          "id": "b2-F13",
+          "source_ids": [
+            "p146:s16"
+          ],
+          "severity": "minor",
+          "issue": "'Kunst des Vortrags' is rendered generically as 'artful expression', losing the specific sense of delivery/presentation in discourse, which stands beside poetry as a performed art of language.",
+          "evidence": "in dieser Einbildungskraft liegt die Kraft aller Dichtung, wie aller Kunst des Vortrags",
+          "suggestion": "Use 'all poetry and all art of delivery (presentation)'.",
+          "block": 2,
+          "run_finding_id": "F13"
+        },
+        {
+          "id": "b2-F14",
+          "source_ids": [
+            "p147:s5"
+          ],
+          "severity": "minor",
+          "issue": "In the block's formal definition of grammatical form, 'bestimmt erkannt' is rendered merely 'clearly recognizes'. Humboldt's criterion is determinate, unambiguous recognition of the relation in the audible part itself, not just clarity of perception.",
+          "evidence": "dass das angedeutete grammatische Verhältniss darin bestimmt erkannt wird",
+          "suggestion": "Use 'is determinately (definitively) recognised in it' (Oxford -ise/-ize as adopted), consistent with 'Bestimmtheit' elsewhere.",
+          "block": 2,
+          "run_finding_id": "F14"
+        },
+        {
+          "id": "b2-F15",
+          "source_ids": [
+            "p147:s6"
+          ],
+          "severity": "substantive",
+          "issue": "Scope and modality shift: categorical present 'hier schliesse ich nicht einmal … aus' (I do not even exclude here) becomes hypothetical 'I would even admit'. Whether fixed word order can count as grammatical indication is immediately applied to Chinese in p147:s12, so the weakened modality matters.",
+          "evidence": "hier schliesse ich nicht einmal die durch Wortstellung aus, wenn sie absolut fest, unverrückbar … ist",
+          "suggestion": "Restore the categorical form: 'here I do not even exclude indication by word order, provided it is absolutely fixed and unalterable…'",
+          "block": 2,
+          "run_finding_id": "F15"
+        },
+        {
+          "id": "b2-F16",
+          "source_ids": [
+            "note:chinese-letter-22"
+          ],
+          "severity": "minor",
+          "issue": "Bibliographic ambiguity reproduced as an unreadable fragment: 'p. 22. 98.' in both German and English leaves unclear whether 98 is a second page reference separated by the editor's callout in print.",
+          "evidence": "Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat. p. 22. 98.",
+          "suggestion": "Check the printed footnote: if two pages are meant, normalise to 'pp. 22, 98' (in English); otherwise delete or explain the stray '98'. Do not present 'p. 22. 98.' as a complete reference.",
+          "block": 2,
+          "run_finding_id": "F16"
+        },
+        {
+          "id": "b2-F17",
+          "source_ids": [
+            "p148:s9"
+          ],
+          "severity": "substantive",
+          "issue": "Inconsistent recurring term/referent: 'Sprachen des Indischen Stamms' is here 'languages of the Indian stock', but the identical phrase at §141 (p141:s5, cross-block context) is 'languages of the Indic stock', with 'Indic' also used for 'Alt-Indische/das Indische' (§141). 'Indian' narrows/suggests a national rather than the language-stock referent intended in the threefold diagnostic.",
+          "evidence": "Die erste dieser drei Fragen ist offenbar für die Sprachen des Indischen Stamms und die Semitischen zu bejahen",
+          "suggestion": "Use 'the languages of the Indic stock' here, as at §141.",
+          "block": 2,
+          "run_finding_id": "F17"
+        },
+        {
+          "id": "b2-F18",
+          "source_ids": [
+            "p148:s10"
+          ],
+          "severity": "substantive",
+          "issue": "'Mundarten wilder Völker' is rendered 'idioms of savage peoples'. In current English 'idioms' primarily means set phrases, while Humboldt's historical 'Mundarten' here denotes language varieties/dialects standing between the first and third language types; the referent is liable to be misread.",
+          "evidence": "die vollkommneren unter jenen Mundarten wilder Völker",
+          "suggestion": "Use 'the more perfect of those dialects (language varieties) of savage peoples', preserving Humboldt's historical 'wilder' as 'savage'.",
+          "block": 2,
+          "run_finding_id": "F18"
+        },
+        {
+          "id": "b2-F19",
+          "source_ids": [
+            "p149:s3"
+          ],
+          "severity": "minor",
+          "issue": "English supplies an object, 'cannot distinguish them cleanly', where German 'er kann nicht rein scheiden' is objectless. In context (pp145:s2–s3, 146:s4) the separation at issue is that of form from matter, not only distinguishing mixed forms from one another; the added pronoun silently resolves the ambiguity.",
+          "evidence": "er kann nicht rein scheiden, wo die Sprache Formen vermischt",
+          "suggestion": "Leave it objectless: 'where language mingles forms, it cannot effect a clean separation'.",
+          "block": 2,
+          "run_finding_id": "F19"
+        },
+        {
+          "id": "b2-F20",
+          "source_ids": [
+            "p149:s5"
+          ],
+          "severity": "minor",
+          "issue": "'um diesen Punkt unbekümmert bleiben' becomes 'leave this point aside', which can be read as ignoring the tacit/explicit distinction itself, whereas p149:s6 makes that distinction comparative study's first consideration. Humboldt means it may remain unconcerned with the evaluative disadvantage argued in p149:s4.",
+          "evidence": "Das vergleichende Sprachstudium aber kann gewissermassen um diesen Punkt unbekümmert bleiben",
+          "suggestion": "Render: 'Comparative language study, however, can to a certain extent remain unconcerned about this point', without 'leave aside'.",
+          "block": 2,
+          "run_finding_id": "F20"
+        }
+      ],
+      "whole_unit_assessments": [
+        {
+          "block": 1,
+          "assessment": "§§127–141 open the Redeverbindung division: §§127–130 distinguish this inquiry from philosophical grammar and reverse synthesis into analysis of originally whole discourse; §§131–133 balance historical enquiry against a priori laws of thought and delimit logic from grammar; §134 proposes the threefold division (ideal conception, technical means, sounds) that governs the rest of the division; §§135–137 define grammatical relation/conception and distinguish form of thought (sentence) from linguistic form (period); §§138–139 illustrate that distinction and extract the threefold principle (laws of thought, intuition of the world, pure linguistic form); §§140–141 define pure linguistic form and rank Greek, Old Indian, Latin, modern languages of the Indian stock, Chinese, and languages substituting concepts for forms. The block thus supplies the premises for §§142–149 on tacit versus explicit grammar. Cross-block consistency is the main risk: decisions on Organismus, Typus, grammatische Ansicht, Satz/Periode, zusammengesetzter Satz, etymologisch, Bezeichnetes/Bezeichnung and the scope of Indisch must be carried uniformly into §§142–149 and back to the word-formation division, or the later argument about grammar ‘in’ versus ‘put into’ a language will appear to change terms."
+        },
+        {
+          "block": 2,
+          "assessment": "§§142–149 form the argumentative close of the discourse division: §142 poses tacit versus explicit grammar against 'grammatical indifferentism', §143 exhibits relations supplied in thought, §144 defines genuine grammatical form/word and its formal effect, §§145–146 argue the subjective and objective costs of lacking such forms (culminating in philosophy, poetry and style), §147 concedes that speakers carry form into the language and gradually grammaticalise substantive words, §148 makes the contained-versus-supplied distinction foundational with a threefold diagnostic, and §149 refutes indifferentism while assigning comparative study a non-evaluative task. Apart from the critical omission at p143:s2, the synthesis is closely faithful, including Humboldt's historical evaluations of Chinese, Sanskrit/Greek and 'uncultivated' peoples. The recurring cross-block risks are terminological: the block depends on §134's tripartition and §§136–141's Sprachform/period doctrine, and defers the 'technical means' (§134b; p147:s6, p149:s9) to a following investigation, so consistency for ideale Ansicht, Anschauung/Auffassung, Formalität, Rede and Indischer Stamm (§§134–141 versus §§142–149) should be settled editorially as a whole."
+        }
+      ],
+      "inputs": [
+        "3e01066421f356c470ee55fe95f89058562bebd85b57d7d1ebca7e98ca5e1eed",
+        "156c29c7692c8431ba79e840359aca62b54001def86b4af5b9b1d0f651ef3393"
+      ]
+    }
+  ],
+  "dispositions": [
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-01",
+      "source_ids": [
+        "p128:s7"
+      ],
+      "severity": "substantive",
+      "resolution": "Use feel the need and how it operates. The following discussion distinguishes the felt procedure in use from explicit analysis."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-02",
+      "source_ids": [
+        "p128:s11"
+      ],
+      "severity": "minor",
+      "resolution": "Preserve the German gloss and give its English meaning without inserting a third do."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-03",
+      "source_ids": [
+        "p129:s10"
+      ],
+      "severity": "substantive",
+      "resolution": "Retain clause as the reading of a unit inside the period, where the group forms a word inclusive of its attachments. Record the more literal sentence alternative as provisional."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-04",
+      "source_ids": [
+        "p129:s12",
+        "p129:s13",
+        "p129:s14"
+      ],
+      "severity": "substantive",
+      "resolution": "Maintain group and gloss pairings and explain the uncertainty of the underlining in a note. The checked page does not warrant newly invented original marking."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-05",
+      "source_ids": [
+        "p131:s3",
+        "p131:s4",
+        "p131:s13",
+        "p138:s3"
+      ],
+      "severity": "substantive",
+      "resolution": "Keep organization as a rendering of the qualified linguistic sense. Use organic organization for the explicit compound in §138 and remove part of."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-06",
+      "source_ids": [
+        "p131:s5"
+      ],
+      "severity": "minor",
+      "resolution": "Apply Oxford spelling to criticized."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-07",
+      "source_ids": [
+        "p132:s7"
+      ],
+      "severity": "substantive",
+      "resolution": "Restore the parallel contrast between the domain of freedom and the order of nature."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-08",
+      "source_ids": [
+        "p133:s8"
+      ],
+      "severity": "substantive",
+      "resolution": "Make the thinker explicit, using the shared account in §136 of a thought set before the thinker and communicated to others."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-09",
+      "source_ids": [
+        "p133:s16"
+      ],
+      "severity": "substantive",
+      "resolution": "Keep the historical label and explain that this part deals with the forms of individual words."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-10",
+      "source_ids": [
+        "p134:s3"
+      ],
+      "severity": "substantive",
+      "resolution": "Keep ideal view for the cross-reference but explain in the terminology guide that ideal concerns relations at the level of ideas prior to their technical and sound expression."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-11",
+      "source_ids": [
+        "p136:s17",
+        "p136:s18"
+      ],
+      "severity": "substantive",
+      "resolution": "Keep sentence with the local explanation of its unity in thought. The period is the different grammatical whole, and composite accommodates mixed subordinate and coordinated structures."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-12",
+      "source_ids": [
+        "p137:s2"
+      ],
+      "severity": "minor",
+      "resolution": "Replace the completed event with the actual course of invention, as distinct from the order of inquiry."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-13",
+      "source_ids": [
+        "p137:s3"
+      ],
+      "severity": "substantive",
+      "resolution": "Keep the thought antecedent for the reason supplied by §140:s9. The alternative expression antecedent survives in the decision record."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-14",
+      "source_ids": [
+        "p137:s6"
+      ],
+      "severity": "substantive",
+      "resolution": "Resolve the last possessive as grammatical form, which the preceding sentence makes the principle of interest. Describe concentration without adding an act of attention. The decision retains language as the other plausible referent."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-15",
+      "source_ids": [
+        "p139:s6"
+      ],
+      "severity": "substantive",
+      "resolution": "Retain the language antecedent and record the grammatical option with the laws. The reciprocal reading fits §§136–139."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-16",
+      "source_ids": [
+        "p140:s7"
+      ],
+      "severity": "minor",
+      "resolution": "Use through a rule rather than making the rule the agent that grasps something."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-17",
+      "source_ids": [
+        "p141:s5"
+      ],
+      "severity": "substantive",
+      "resolution": "Use Sanskrit-related for the broader historical family in §141:s5 and §148:s9. The immediate individual comparator in §141:s9 is Sanskrit."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b1-discourse-127-141-18",
+      "source_ids": [
+        "p141:s11"
+      ],
+      "severity": "substantive",
+      "resolution": "Restore the juxtaposition. The languages maintain grammatical form as an aim and supply inadequately fitted substitutes."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b2-F142-149-01",
+      "source_ids": [
+        "p142:s2"
+      ],
+      "severity": "minor",
+      "resolution": "Restore ideal view, using the same term as §134 and the distinct category of grammatical views in §148."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b2-F142-149-02",
+      "source_ids": [
+        "p143:s2"
+      ],
+      "severity": "substantive",
+      "resolution": "Restore the entire sentence on case inflection and its force for the case examples that follow."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b2-F142-149-03",
+      "source_ids": [
+        "p143:s6"
+      ],
+      "severity": "minor",
+      "resolution": "State that the endings can be explained as case inflections, preserving the status of that identification as an explanation."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b2-F142-149-04",
+      "source_ids": [
+        "p145:s10"
+      ],
+      "severity": "minor",
+      "resolution": "Restore grammatical as the dimension of the comparison."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b2-F142-149-05",
+      "source_ids": [
+        "note:collected-270",
+        "note:collected-268"
+      ],
+      "severity": "minor",
+      "resolution": "Keep the two editor notes literal and link their exact nested source anchors. The translator’s notes and reprint evidence provide the reader context."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b2-F142-149-06",
+      "source_ids": [
+        "p146:s14"
+      ],
+      "severity": "substantive",
+      "resolution": "Make the domains the bearers of the causal condition. Philosophy, poetry and style engage the whole person, in which thought therefore adheres tightly to language."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b2-F142-149-07",
+      "source_ids": [
+        "p146:s17",
+        "p146:s20"
+      ],
+      "severity": "minor",
+      "resolution": "Use individuality of the human mind and mental refinement to preserve the scope that includes affect and action."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b2-F142-149-08",
+      "source_ids": [
+        "p147:s6"
+      ],
+      "severity": "minor",
+      "resolution": "Use recognizable by more than its position alone. The grammar requires more than position as a cue without saying position can play no role."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b2-F142-149-09",
+      "source_ids": [
+        "p148:s9"
+      ],
+      "severity": "minor",
+      "resolution": "Use Sanskrit-related languages in both passages to retain the historical breadth warranted by the Greek, Old Indic and Roman context."
+    },
+    {
+      "auditor": "astra",
+      "finding_id": "b2-F142-149-10",
+      "source_ids": [
+        "p149:s3"
+      ],
+      "severity": "substantive",
+      "resolution": "Use the mind’s effort to discern the form of thought. The framing from the previous passages is the relation of perception and form."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F01",
+      "source_ids": [
+        "heading:discourse"
+      ],
+      "severity": "substantive",
+      "resolution": "Keep the established section title, supported by §127’s first sentence. The split between analytic method and how discourse is formed is explicit in §§129–130 and in the guide."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F02",
+      "source_ids": [
+        "p127:s4"
+      ],
+      "severity": "minor",
+      "resolution": "Restore grammar as the referent of diese. The preceding sentence keeps the philosophical and general case in view."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F03",
+      "source_ids": [
+        "p128:s1",
+        "p128:s5",
+        "p128:s8",
+        "p128:s13"
+      ],
+      "severity": "substantive",
+      "resolution": "Distinguish the initial general phrase from the fixed phrases introduced when speakers reproduce them habitually. A single-word expression can have to be filled out without presupposing a fixed formula."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F04",
+      "source_ids": [
+        "p128:s7"
+      ],
+      "severity": "minor",
+      "resolution": "Restore the roughness judgement of rohesten with crudest and use feel for the grammatical awareness available through reuse."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F05",
+      "source_ids": [
+        "p129:s10"
+      ],
+      "severity": "substantive",
+      "resolution": "Keep clause as a contextual reading of Satz within the discussion of word groups. Record sentence as the more literal alternative in the corresponding alignment decision."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F06",
+      "source_ids": [
+        "p129:s12",
+        "p129:s13",
+        "p129:s14"
+      ],
+      "severity": "minor",
+      "resolution": "Keep the pairings and the two rows of the print. The translator’s note distinguishes the author’s reference to underlining from the marks that can be recovered securely."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F07",
+      "source_ids": [
+        "p130:s3",
+        "p130:s4",
+        "p135:s8",
+        "p140:s12"
+      ],
+      "severity": "substantive",
+      "resolution": "Use type of construction at the methodological introduction and at the later formulation in §135. Keep the related type of arrangement in the artist analogy."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F08",
+      "source_ids": [
+        "p131:s3",
+        "p131:s13",
+        "p132:s5",
+        "p132:s6",
+        "p132:s11",
+        "p138:s3"
+      ],
+      "severity": "substantive",
+      "resolution": "Retain the termbase distinction between bodily organism and qualified linguistic organization. In §132 keep organism for the metaphor where it is explicitly introduced as such. Repeating organism for every use would obscure the shift in referent."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F09",
+      "source_ids": [
+        "p132:s10"
+      ],
+      "severity": "minor",
+      "resolution": "Use capacity for grammatical determination, since Bestimmbarkeit names what can be done rather than counting means."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F10",
+      "source_ids": [
+        "p133:s12",
+        "p136:s17",
+        "p138:s16"
+      ],
+      "severity": "substantive",
+      "resolution": "Use composite for the two occurrences of zusammen­gesetzt. The Arabic and modality discussion in §133:s12 contains no occurrence of this expression."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F11",
+      "source_ids": [
+        "p133:s12"
+      ],
+      "severity": "minor",
+      "resolution": "Use subject matters to distinguish Gegenstände from subjects in syntax."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F12",
+      "source_ids": [
+        "p133:s16",
+        "p134:s1"
+      ],
+      "severity": "substantive",
+      "resolution": "Make the historical division between syntax and the forms of individual words explicit. Retain etymological investigations in §134 where the context is different."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F13",
+      "source_ids": [
+        "p133:s19"
+      ],
+      "severity": "substantive",
+      "resolution": "Use the passive for what is taken from another side and retain the loss of proper meaning."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F14",
+      "source_ids": [
+        "p133:s20",
+        "p134:s3",
+        "p135:s6",
+        "p137:s1",
+        "p140:s1"
+      ],
+      "severity": "substantive",
+      "resolution": "Use view for the defined ideal or grammatical Ansicht, keeping the observer’s own resulting conception distinct in §135:s6."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F15",
+      "source_ids": [
+        "p135:s3"
+      ],
+      "severity": "substantive",
+      "resolution": "Restore the explicit lexical classification and denial of grammatical status in the strict definition, which prepares the concession that immediately follows."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F16",
+      "source_ids": [
+        "p136:s2"
+      ],
+      "severity": "minor",
+      "resolution": "Restore does not really lead. The condition is what earlier grammar treats as its object."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F17",
+      "source_ids": [
+        "p136:s4"
+      ],
+      "severity": "substantive",
+      "resolution": "Remove the assertion of a further distinction. Say directly that the needed separation is form from form, and name the two forms."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F18",
+      "source_ids": [
+        "p136:s12"
+      ],
+      "severity": "minor",
+      "resolution": "Restore the difference between kind and degree. One tends to picture retains the modal shade of wohl."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F19",
+      "source_ids": [
+        "p136:s18"
+      ],
+      "severity": "minor",
+      "resolution": "Use what is being stated. In context Aussage concerns the intended assertion rather than the mere occurrence of an utterance."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F20",
+      "source_ids": [
+        "p137:s3"
+      ],
+      "severity": "substantive",
+      "resolution": "Keep thought as the antecedent in light of §140:s9. The decision records expression as a syntactically possible alternative."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F21",
+      "source_ids": [
+        "p138:s5"
+      ],
+      "severity": "minor",
+      "resolution": "Make the lack of another sufficient indication the condition for marking plurality."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F22",
+      "source_ids": [
+        "p138:s6"
+      ],
+      "severity": "minor",
+      "resolution": "Restore the normative or aesthetic fitness in Passlichkeit, with the correspondence between sound and concept as its content."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F23",
+      "source_ids": [
+        "p138:s11"
+      ],
+      "severity": "minor",
+      "resolution": "Drop the added limitation and present English and Mexican as the author’s examples of the concession."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F24",
+      "source_ids": [
+        "p139:s6"
+      ],
+      "severity": "minor",
+      "resolution": "Retain language as antecedent under the doctrine of reciprocal dependence on language. Record the grammatical alternative in the decision."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F25",
+      "source_ids": [
+        "p139:s8"
+      ],
+      "severity": "minor",
+      "resolution": "Use intimation to render an awareness of form that is nascent rather than predictive."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F26",
+      "source_ids": [
+        "p140:s1"
+      ],
+      "severity": "minor",
+      "resolution": "Use grammatical determination for Bestimmung, leaving open the particular function involved."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F27",
+      "source_ids": [
+        "p140:s9"
+      ],
+      "severity": "minor",
+      "resolution": "Use handled rhetorically, keeping the comparison with poetic rhythm and the effect on thought."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F28",
+      "source_ids": [
+        "p140:s10"
+      ],
+      "severity": "substantive",
+      "resolution": "Use what is signified for Bezeichnete and keep grammatical marking for Bezeichnung."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F29",
+      "source_ids": [
+        "p140:s11"
+      ],
+      "severity": "minor",
+      "resolution": "Render the artistic likeness as complete in the respect just described."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F30",
+      "source_ids": [
+        "p141:s5",
+        "p141:s9"
+      ],
+      "severity": "substantive",
+      "resolution": "Use Sanskrit-related for the historical broad group in §141:s5 and §148:s9. The singular comparison in §141:s9 points back to §141:s2 and ahead to the Chinese–Sanskrit pair in §142:s8."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b1-F31",
+      "source_ids": [
+        "p141:s11"
+      ],
+      "severity": "minor",
+      "resolution": "Restore the two distinct claims: these languages do not give up grammatical form and the means they use in its place are unsuitable."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F01",
+      "source_ids": [
+        "p142:s2"
+      ],
+      "severity": "substantive",
+      "resolution": "Restore *ideal view* in §142 and retain its reference to the first of the three distinctions in §134."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F02",
+      "source_ids": [
+        "p143:s2"
+      ],
+      "severity": "critical",
+      "resolution": "Restore the two omitted case-inflection contrasts, the reason from the absence of a sound indication, and the open-ended Latin examples in the same rendering block."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F03",
+      "source_ids": [
+        "p143:s12"
+      ],
+      "severity": "minor",
+      "resolution": "Retain the checked *Ortsadverbium* in the English and add a translator’s note on the temporal gloss. The print provides no basis for replacing the word with a conjectural *Zeitadverbium*."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F04",
+      "source_ids": [
+        "p144:s1"
+      ],
+      "severity": "minor",
+      "resolution": "Use *discourse* in the definition. The intended combination belongs to connected speech of whatever extent."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F05",
+      "source_ids": [
+        "p144:s3"
+      ],
+      "severity": "substantive",
+      "resolution": "Use *principal formal effect*. The effect on the mind is specified at §144:s14."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F06",
+      "source_ids": [
+        "p144:s14",
+        "p145:s2",
+        "p145:s5"
+      ],
+      "severity": "substantive",
+      "resolution": "Distinguish *Formalität* throughout this stretch as formal or grammatical organization. §145:s2 still uses *form* for the separate *Form an sich*."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F07",
+      "source_ids": [
+        "p145:s1"
+      ],
+      "severity": "minor",
+      "resolution": "Open with what comprehension requires, then give the several means that can do the work of grammatical form."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F08",
+      "source_ids": [
+        "p145:s10"
+      ],
+      "severity": "minor",
+      "resolution": "Restore the qualification that the forming is grammatical. The ranking remains Humboldt’s."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F09",
+      "source_ids": [
+        "p145:s15"
+      ],
+      "severity": "substantive",
+      "resolution": "Read *sie* as singular *Vollständigkeit*. The level of completeness needed to associate other ideas supplies the scale in *bis zu dem Punkte*."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F10",
+      "source_ids": [
+        "note:collected-270",
+        "note:collected-268"
+      ],
+      "severity": "minor",
+      "resolution": "Translate the two editor notes without expansion. Keep the original nested anchors and make the 1906 page references recoverable in the apparatus."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F11",
+      "source_ids": [
+        "p146:s2",
+        "p146:s16",
+        "p147:s3",
+        "p147:s4",
+        "p148:s8"
+      ],
+      "severity": "substantive",
+      "resolution": "Use *view* for §148’s *Ansicht*, intuition for §146’s *Anschauung*, and retain apprehension for the speakers’ *Auffassung* in §147."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F12",
+      "source_ids": [
+        "p146:s9"
+      ],
+      "severity": "minor",
+      "resolution": "Keep the condition that the gradations must follow from more general laws by the sound philosophical procedure. Read the combination *insofern … nur* as restricting the claim to gradations that pass this test."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F13",
+      "source_ids": [
+        "p146:s16"
+      ],
+      "severity": "minor",
+      "resolution": "Render the parallel with poetry as the art of delivery. This keeps the manner of carrying discourse before hearers or readers visible."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F14",
+      "source_ids": [
+        "p147:s5"
+      ],
+      "severity": "minor",
+      "resolution": "Use *recognized unambiguously*. The criterion concerns a determinate relation recoverable from the audible indication."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F15",
+      "source_ids": [
+        "p147:s6"
+      ],
+      "severity": "substantive",
+      "resolution": "Restore I do not even exclude and preserve the conditions concerning fixed order and a fixed point recognizable by more than position alone."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F16",
+      "source_ids": [
+        "note:chinese-letter-22"
+      ],
+      "severity": "minor",
+      "resolution": "The checked p. 470 prints *98.* after the p. 22 citation and intervening editor callout. Retain the number and explain its unresolved status in a separately attributed note."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F17",
+      "source_ids": [
+        "p148:s9"
+      ],
+      "severity": "substantive",
+      "resolution": "Use Sanskrit-related languages in both passages. The Greek, Old Indic and Roman comparison in §141 supports the broader historical family."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F18",
+      "source_ids": [
+        "p148:s10"
+      ],
+      "severity": "substantive",
+      "resolution": "Use varieties of speech for *Mundarten* while preserving the historical ranking and position between the first and third groups."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F19",
+      "source_ids": [
+        "p149:s3"
+      ],
+      "severity": "minor",
+      "resolution": "Leave what is separated implicit. §145’s separation of form from matter remains relevant where forms are mingled."
+    },
+    {
+      "auditor": "muse",
+      "finding_id": "b2-F20",
+      "source_ids": [
+        "p149:s5"
+      ],
+      "severity": "minor",
+      "resolution": "Name the disadvantage from §149:s4. That is the point from which comparative characterization can to an extent abstract."
+    }
+  ]
+}

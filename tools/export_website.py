@@ -140,7 +140,7 @@ def model():
         result = dict(spec, reviewed=reviewed, status='English-reading review completed' if reviewed else 'English-reading review pending', notes=selected, guides=guides, paragraphs=[], source=source, headings=[])
         for p in paragraphs:
             label = str(p['number'])
-            default = defaults[label]
+            default = dict(target_id=final['id'], source_id=source['id']) if spec.get('sample') else defaults[label]
             en, de = versions[default['target_id']], versions[default['source_id']]
             texts = [s['english'] for s in p['sentences']]
             if ' '.join(texts) != en['body']:
@@ -292,7 +292,7 @@ def section_page(section, sections):
     if following:
         parts.append(f'<a rel="next" href="../{following["slug"]}/">{escape(following["title"])} →</a>')
     elif not section.get('sample'):
-        parts.append('<span class="meta">Next: Combination into discourse, 127–149</span>')
+        parts.append('<span class="meta">End of the surviving text</span>')
     else:
         parts.append('<a href="../">← Back to contents</a>')
     parts.append('</nav></main>')
@@ -305,8 +305,8 @@ def home_page(sections):
     text = f'''<main id="main"><div class="reading-top"><p class="eyebrow">Wilhelm von Humboldt</p><h1>Outlines of the General Type of Language</h1>
 <p class="original-title" lang="de"><cite>Grundzüge des allgemeinen Sprachtypus</cite></p><p class="edition-deck">A developing English translation</p>
 <p>Read Humboldt’s account of language, with the German available alongside the English, explanatory notes and a record of consequential translation choices.</p>
-<p class="meta">Available in sequence: passages 1–126, including 62a and 62b.</p><a class="start-reading" href="introduction/">Begin with the Introduction →</a><a class="resume-reading" hidden>Resume reading →</a></div>
-<section class="edition-contents"><h2>Read the translation</h2><ol>{rows}<li class="not-yet"><span class="contents-title">Combination into discourse</span><span class="meta">127–149 · forthcoming as a complete division</span></li></ol><p class="sample-link">A separate later sample is also available: <a href="{sample['slug']}/">passage 147, on grammatical form</a>.</p></section>
+<p class="meta">Complete surviving text: passages 1–149, including 62a and 62b.</p><a class="start-reading" href="introduction/">Begin with the Introduction →</a><a class="resume-reading" hidden>Resume reading →</a></div>
+<section class="edition-contents"><h2>Read the translation</h2><ol>{rows}</ol><p class="sample-link">The <a href="{sample['slug']}/">earlier translation pilot for passage 147</a> has its own reading and notes.</p></section>
 <section><h2>Find a passage or term</h2>{search_form()}</section>
 <section id="about"><h2>About this developing edition</h2>
 <p>The base text is Albert Leitzmann’s 1906 edition, <cite>Gesammelte Schriften</cite>, volume V, pages 364–473. This is a provisional research translation, not a critical edition. The 2017 critical edition has not been acquired, and the manuscript has not been collated.</p>

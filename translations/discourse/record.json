@@ -1,0 +1,153 @@
+{
+  "format": "humboldt.section-translation",
+  "version": 1,
+  "section": "Combination into discourse, 127–149",
+  "authorization": "D043; result D044",
+  "created_at": "2026-12-01T17:02:24.085071+00:00",
+  "printed_range": [
+    445,
+    473
+  ],
+  "pdf_range": [
+    455,
+    483
+  ],
+  "numbered_passages": [
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149
+  ],
+  "excluded_boundary": {
+    "printed_page": 474,
+    "pdf_page": 484,
+    "heading": "Inhalt.",
+    "reason": "The contents follow the surviving exposition."
+  },
+  "coverage": {
+    "numbered_passages": 23,
+    "rendering_blocks": 304,
+    "source_notes": 9,
+    "reader_notes": 14,
+    "terminology_guide_entries": 7,
+    "findings": 79,
+    "changed_renderings": 73,
+    "term_associations": 20,
+    "selected_span_pairs": 20
+  },
+  "source_status": "Provisional 1906 printed base. The 29 target pages and the succeeding printed contents were inspected, compared with two OCR streams, and enlarged for the words and examples most vulnerable to OCR. Manuscript collation and specialist German review remain outstanding.",
+  "earlier_pilot": {
+    "path": "translations/difficult-147/source.json",
+    "version_id": "difficult-147-de-v1",
+    "purpose": "Preserved source record for the separate pilot."
+  },
+  "reading_review": {
+    "status": "pending",
+    "scope": "English readability and usefulness of annotations"
+  },
+  "artifacts": [
+    {
+      "path": "translations/discourse/annotation-sources.json",
+      "sha256": "6425bc75a8d2e34ce78e567c102a84ff33af53a5f055113e0438cc39a56d4191"
+    },
+    {
+      "path": "translations/discourse/audit-instructions.md",
+      "sha256": "30227a4fb6c727649588e1c7d0387aa953949d7e9f72e775bfbaffdd706efc08"
+    },
+    {
+      "path": "translations/discourse/audit-packet.md",
+      "sha256": "a4d4f2f674111f82a0b9730ca2a69a79b8c46055daac7258905fbafc96eee6a0"
+    },
+    {
+      "path": "translations/discourse/audits.json",
+      "sha256": "cca6763b1cf197bdff073765844f546b8bb8fc5a6ece29a333b72def80cf18ce"
+    },
+    {
+      "path": "translations/discourse/candidate-instructions.md",
+      "sha256": "02012dc334e3ddc5a7908f1632ca8e7abf12717746e22c3a4589a24b5aed5e4b"
+    },
+    {
+      "path": "translations/discourse/candidate-packet.md",
+      "sha256": "7253fce7cbe24f3849bd91874caec74f7569bff9209eb71207ce783539beb21c"
+    },
+    {
+      "path": "translations/discourse/candidates.json",
+      "sha256": "4427465fc280e49e1bba6ae61c9a3f61f7d05199e4d24ecc584b83771090b60e"
+    },
+    {
+      "path": "translations/discourse/comparison.md",
+      "sha256": "a85a7a4ea8bc594346a16012917349095b559d73817ef98c028d54c883187939"
+    },
+    {
+      "path": "translations/discourse/decisions.json",
+      "sha256": "9d0579cb243e5e85d4965f2d1238c22013638038bc87a04e6fba3ace265a37e4"
+    },
+    {
+      "path": "translations/discourse/model-runs.json",
+      "sha256": "0041b6ed35a4fa33bda9c0277f56357f8cfea53fa25fa4c07d8ab81654cf748c"
+    },
+    {
+      "path": "translations/discourse/notes.json",
+      "sha256": "a60c76b9375f67ba666499719942667c0b47d98e8f4c6792fe6e1d86a14a4c4a"
+    },
+    {
+      "path": "translations/discourse/prompt-recipe.json",
+      "sha256": "ab61aadc5ddabaf93ab7242f2bf8aabee77f4533e4eea361754d5a1caaca4695"
+    },
+    {
+      "path": "translations/discourse/reading.md",
+      "sha256": "1832e8a6ed2997ecab0f68c9aaa17925e08dad364135248b3d6cf1689cdb3678"
+    },
+    {
+      "path": "translations/discourse/revised.json",
+      "sha256": "b14490c63315407b7c7f2cfd83ce7f22e937492cf480ea134b505cda7846ff39"
+    },
+    {
+      "path": "translations/discourse/revision-changes.json",
+      "sha256": "379366478ee04021d515b585ead212b6289104ffda7ada39d84a4e012202dd48"
+    },
+    {
+      "path": "translations/discourse/source-checks.json",
+      "sha256": "decf46a9d897667da0cba6e96bfccd008e59b4a6cdc56fdbcb0e0fc205e1790c"
+    },
+    {
+      "path": "translations/discourse/source-unit-map.json",
+      "sha256": "6fe7c6e33ddffbcc5937f8b418249b8ff90102a4e392d29b72108ecd2fc9b178"
+    },
+    {
+      "path": "translations/discourse/source.json",
+      "sha256": "fd41e6549040816b94000cc2f8362e2fdfe9c0a6693f7ef6821b4e7fdb9f843d"
+    },
+    {
+      "path": "translations/discourse/synthesis-changes.json",
+      "sha256": "351ebaa31e66573ba46ea6da362121981c6a763bea6e021eefd41d924b24c128"
+    },
+    {
+      "path": "translations/discourse/synthesis.json",
+      "sha256": "1c33d4dfb9e9f1ffe40d4e68f32e0ec3bc035f256d960ce4166d57d5f1c9f238"
+    },
+    {
+      "path": "translations/discourse/term-controls.json",
+      "sha256": "3dd6e616f7ae0d0d541bae9704595aaf39e3f0573ae4d0e33cc3f6e788976c0c"
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "section": "Combination into discourse",
+  "changes": [
+    {
+      "source_id": "p127:s4",
+      "from_synthesis": "Philosophical grammar combines words into a period, the grammatical whole of discourse, according to the logical laws of thinking. Put the other way round, it analyses the period into its parts and determines what those parts are and how they relate to one another.",
+      "revised": "For grammar combines words into a period, the grammatical whole of discourse, according to the logical laws of thinking. Put the other way round, it analyses the period into its parts and determines what those parts are and how they relate to one another.",
+      "reason": "The pronoun resumes grammar. Its philosophical and general form is mentioned in the preceding sentence."
+    },
+    {
+      "source_id": "p128:s1",
+      "from_synthesis": "Grammar, as the study of how discourse is combined, presupposes a distinction between words and expressions and the separation of the two.",
+      "revised": "Grammar, as the study of how discourse is combined, presupposes a distinction between words and phrases and the separation of the two.",
+      "reason": "Use phrases for the wider contrast; the habitual subset is specified in the development of the argument."
+    },
+    {
+      "source_id": "p128:s5",
+      "from_synthesis": "Even when a speaker utters a single word, it has the sense of an expression that needs only to be filled out. Conversely, the speaker uses expressions as words, conceiving each as a unity and repeatedly reproducing it undivided.",
+      "revised": "Even when a speaker utters a single word, it has the sense of a phrase that needs only to be filled out. Conversely, the speaker uses phrases as words, conceiving each as a unity and repeatedly reproducing it undivided.",
+      "reason": "Use phrase broadly enough for both an understood completion and a fixed combination."
+    },
+    {
+      "source_id": "p128:s7",
+      "from_synthesis": "Yet speaking would get very little done unless the same words were used in different combinations, and this reuse makes even the least cultivated peoples aware of the need for grammar and of how it works.",
+      "revised": "Yet speaking would get very little done unless people used the same words in different combinations. It is through such reuse that even the crudest peoples feel the need for grammar and how it operates.",
+      "reason": "Recover felt need and operation, which can precede explicit grammatical awareness."
+    },
+    {
+      "source_id": "p128:s8",
+      "from_synthesis": "Out of this thinking together of several words as though they were one, habitual expressions arise in all languages. They are always used in the same way, and people cease to think about how they are put together, or often even about what they originally meant.",
+      "revised": "Out of this thinking together of several words as though they were one, set phrases arise in all languages. They are always used in the same way, and people cease to think about how they are put together, or often even about what they originally meant.",
+      "reason": "Use set phrases once the text specifies their fixed use."
+    },
+    {
+      "source_id": "p128:s11",
+      "from_synthesis": "To take at once an example from a cultivated language, where one would least expect this phenomenon, it never occurs to an Englishman to take *how do you do?* literally as ‘what do you do do?’",
+      "revised": "To take an example at once from a cultivated language, where one would least expect this phenomenon, it never occurs to an Englishman to take *how do you do?* literally as *was thun Sie thun?*, ‘what do you do?’",
+      "reason": "Preserve Humboldt’s own German gloss beside the English phrase and its meaning."
+    },
+    {
+      "source_id": "p128:s13",
+      "from_synthesis": "Chinese is particularly rich in such expressions, which have to be learnt by heart just like individual words if one is to avoid quite absurd interpretations from translating their elements literally.",
+      "revised": "Chinese is particularly rich in such set phrases, which have to be learnt by heart just like individual words if one is to avoid quite absurd interpretations from translating their elements literally.",
+      "reason": "Use the contextually narrower sense here, referring to the habitual forms just discussed."
+    },
+    {
+      "source_id": "p129:s10",
+      "from_synthesis": "In each such group the headword is either a noun that may be preceded by adjectives or a verb that may be preceded by adverbs. All words or affixes following the headword are taken together with it as one word within the same clause.",
+      "revised": "In each such group the head is either a noun that may be preceded by adjectives or a verb that may be preceded by adverbs. All words or affixes following the head are taken together with it as one word within the same clause.",
+      "reason": "Under dem Satz concerns a unit within the period in this particular description. Clause is a contextual reading, recorded as provisional."
+    },
+    {
+      "source_id": "p130:s3",
+      "from_synthesis": "In analysing languages and investigating their structure, however, it is important to start with the pattern of construction and derive from it the characteristics of the individual parts of speech.",
+      "revised": "In analysing languages and investigating their structure, however, it is important to start with the type of construction and derive from it the characteristics of the individual parts of speech.",
+      "reason": "Use type where Humboldt names the methodological starting point."
+    },
+    {
+      "source_id": "p130:s4",
+      "from_synthesis": "For only by following the course of nature itself in this way can we recognize what is distinctive in each language, since the pattern of construction and the division of discourse into its elements are what chiefly determine the remaining particulars of grammar.",
+      "revised": "For only by following the course of nature itself in this way can we recognize what is distinctive in each language, since the type of construction and the division of discourse into its elements are what chiefly determine the remaining particulars of grammar.",
+      "reason": "Keep the type in the concluding statement of the method."
+    },
+    {
+      "source_id": "p131:s5",
+      "from_synthesis": "The laws supposedly drawn from concepts then generally owe their origin merely to a superficial and incomplete historical induction. This one-sided philosophical procedure is far more detrimental to the study of language than the one-sided historical procedure criticised above, since the latter at least gathers material that can be put to other uses, whereas the former leaves behind only a hollow and empty theory.",
+      "revised": "The laws supposedly drawn from concepts then generally owe their origin merely to a superficial and incomplete historical induction. This one-sided philosophical procedure is far more detrimental to the study of language than the one-sided historical procedure criticized above, since the latter at least gathers material that can be put to other uses, whereas the former leaves behind only a hollow and empty theory.",
+      "reason": "Use Oxford spelling."
+    },
+    {
+      "source_id": "p132:s7",
+      "from_synthesis": "But that condition sets limits to speaking only in part, and its lawfulness has its footing in the domain of freedom, since the organism belongs to the order of nature.",
+      "revised": "But that condition sets limits to speaking only in part. Its lawfulness has its footing in the domain of freedom, whereas the organism belongs to the order of nature.",
+      "reason": "Keep the opposition between the domain in which linguistic lawfulness is grounded and the domain of organism."
+    },
+    {
+      "source_id": "p132:s10",
+      "from_synthesis": "The most grammatically law-governed languages allow the freest sweep in the construction of periods. Languages with fewer means of grammatical determination are compelled to confine that sweep within narrower and firmer limits.",
+      "revised": "The most grammatically law-governed languages allow the freest sweep in the construction of periods. Languages with less capacity for grammatical determination are compelled to confine that sweep within narrower and firmer limits.",
+      "reason": "Bestimmbarkeit expresses capacity or possibility."
+    },
+    {
+      "source_id": "p133:s8",
+      "from_synthesis": "Because language characteristically brings thought outward, directs it towards another person and sets it before itself, grammar adds existential positing and the representation of the subject as acting of itself and actively joining the predicate to itself. It also adds the concept of persons in reciprocal interaction, the ‘I’ and the ‘thou’.",
+      "revised": "Language puts thought outside the thinker and before them, directing it towards another person. It is this distinctive feature of language that leads grammar to add the positing of existence, the representation of the subject as acting on its own and actively joining the predicate to itself, and the notion of persons in reciprocal interaction, the *I* and the *thou*.",
+      "reason": "Make the reflexive relation to the thinker explicit, as in §136, and keep existence and the self-acting subject under what bears on the verb."
+    },
+    {
+      "source_id": "p133:s12",
+      "from_synthesis": "The same distinction holds between the subjunctive, as the necessary counterpart of the indicative, and the optative, alongside which there could be and are various other moods of habitual action, obligation and so forth. It holds between the passive, as the necessary counterpart of the active, and the ninth and eleventh Arabic conjugational forms, which apply only to certain subjects such as colours and bodily defects. It holds between the plural, as the necessary expression of multiplicity, and the dual, which contingently introduces a distinct form for one particular number, and so on. By drawing the boundary indicated here, general grammar could acquire the clearly defined scope it now often lacks, since concepts of grammatical forms drawn from now more, now fewer languages are added to it.",
+      "revised": "The same distinction holds between the subjunctive, as the necessary counterpart of the indicative, and the optative, alongside which there could be and are various other moods of habitual action, obligation and so forth. It holds between the passive, as the necessary counterpart of the active, and the ninth and eleventh Arabic conjugational forms, which apply only to certain subject matters such as colours and bodily defects. It holds between the plural, as the necessary expression of multiplicity, and the dual, which contingently introduces a distinct form for one particular number, and so on. By drawing the boundary indicated here, general grammar could acquire the clearly defined scope it now often lacks, since concepts of grammatical forms drawn from now more, now fewer languages are added to it.",
+      "reason": "Identify Gegenstände as subject matters, distinct from grammatical subjects."
+    },
+    {
+      "source_id": "p133:s16",
+      "from_synthesis": "The Chinese, for example, have no grammatical marks of the parts of speech. Indeed, one can maintain that their construction is in no way based on distinguishing them and that their grammar has only a syntactic part, with no etymological part.",
+      "revised": "The Chinese, for example, have no grammatical marks of the parts of speech. Indeed, one can maintain that their construction is in no way based on distinguishing them and that their grammar has only a syntactic part, with no “etymological” part dealing with the forms of individual words.",
+      "reason": "Keep the historical label and its meaning within the division of grammar."
+    },
+    {
+      "source_id": "p133:s19",
+      "from_synthesis": "As was said above, some expression for it will always be found in each language, but it may take it from a wholly different side, in a way that entirely effaces its proper meaning.",
+      "revised": "As was said above, some expression for it will always be found in each language, but it may be taken from a wholly different side, in a way that entirely effaces its proper meaning.",
+      "reason": "Use the passive in the elliptical von einer andern Seite … genommen."
+    },
+    {
+      "source_id": "p133:s20",
+      "from_synthesis": "For even leaving aside every difference of sound, the way peoples conceive of grammatical relations at the level of ideas alone varies from one people to another.",
+      "revised": "For even leaving aside every difference of sound, peoples differ in the view of grammatical relations they take at the level of ideas alone.",
+      "reason": "Use view for Ansicht and retain the qualification about the level of ideas."
+    },
+    {
+      "source_id": "p135:s3",
+      "from_synthesis": "Gender is ascribed to a word solely out of the general inclination to animate language and according to the particular conception the word presents. Strictly speaking, it is a lexical relation, since grammar concerns only the combination of discourse.",
+      "revised": "Gender is ascribed to a word solely out of the general inclination to animate language and according to the particular view the word presents. Strictly speaking, gender is a lexical relation and no grammatical relation at all, since grammar concerns only the combination of discourse.",
+      "reason": "Restore the express exclusion that the consequence for combination overrides in the next sentence."
+    },
+    {
+      "source_id": "p135:s6",
+      "from_synthesis": "If we now conceive the constructional structure of a language in its general form, apart from any particular utterance, and seek out the relations in which individual words stand to that form, we arrive at a concept of the language’s grammatical conception.",
+      "revised": "If we now picture a language’s constructions in their general form, apart from any particular utterance, and seek out the relations in which individual words stand to that form, we arrive at a conception of the language’s grammatical view.",
+      "reason": "Distinguish the observer’s Begriff from the grammatical Ansicht embodied in the language."
+    },
+    {
+      "source_id": "p135:s8",
+      "from_synthesis": "The form makes it necessary to distribute words into classes whose members receive the same grammatical treatment, and these classes constitute the parts of speech. It also has a pattern of construction that necessarily allows the freedom indispensable to variety in discourse, but is internally regulated, marking certain combinations as regular and usual while excluding others.",
+      "revised": "The form makes it necessary to distribute words into classes whose members receive the same grammatical treatment, and these classes constitute the parts of speech. It also has a type of construction that necessarily allows the freedom indispensable to variety in discourse, but is internally regulated, marking certain combinations as regular and usual while excluding others.",
+      "reason": "Use type of construction as in §130."
+    },
+    {
+      "source_id": "p136:s2",
+      "from_synthesis": "The design of our philosophical grammar to date, and indeed of all grammar that has so far been treated scientifically, does little to lead to a solution. It treats language far more as a finished and lifeless product of the mind than as an internal, living activity of the mind.",
+      "revised": "The design of our philosophical grammar to date, and indeed of all grammar that has so far been treated scientifically, does not really lead to a solution. It treats language far more as a finished and lifeless product of the mind than as an internal, living activity of the mind.",
+      "reason": "Retain the qualified denial."
+    },
+    {
+      "source_id": "p136:s4",
+      "from_synthesis": "The difficulty lies chiefly in the fact that we have to distinguish one form from another. The form of thinking, equally indispensable to language, has to be distinguished from the form peculiar to language itself. It is a further distinction beyond that of form and matter.",
+      "revised": "The difficulty lies chiefly in what must be separated here. We must separate form from form, rather than form from matter. The form of thought, equally indispensable to language, must be distinguished from the form peculiar to language itself.",
+      "reason": "Keep the local scope of the distinction."
+    },
+    {
+      "source_id": "p136:s12",
+      "from_synthesis": "Indeed, since language in turn is also a limitation, a condition of finite beings, one may picture pure thinking, of which one can form no concept at all, as an immeasurable magnitude against which to compare thinking coloured by language to varying degrees.",
+      "revised": "Indeed, since language in turn is also a limitation, a condition of finite beings, one tends to picture pure thinking, of which one can form no concept at all, as an immeasurable magnitude. One can then compare with it thinking coloured by language in different ways and to different degrees.",
+      "reason": "Recover kind as well as degree, while allowing for wohl."
+    },
+    {
+      "source_id": "p136:s17",
+      "from_synthesis": "This is common to both forms present in language. But they differ in the whole towards which each tends. The form of thought tends towards the unity of the sentence, simple or compound. The form of language tends towards the unity of the period.",
+      "revised": "This is common to both forms present in language. But they differ in the whole towards which each tends. The form of thought tends towards the unity of the sentence, simple or composite. The form of language tends towards the unity of the period.",
+      "reason": "Use composite for zusammengesetzt, a distinction that includes subordinated as well as coordinated structures."
+    },
+    {
+      "source_id": "p136:s18",
+      "from_synthesis": "In the sentence the principle of unity consists solely in the relations of thought among its parts. In the period the relations of language are added, with constant regard for intelligibility and utterance. This applies both to language as the embodiment of thought in sensible form and to language as a definitely regulated and limited organ.",
+      "revised": "In the sentence the principle of unity consists solely in the relations of thought among its parts. In the period the relations of language are added, with constant regard for intelligibility and what is being stated. This applies both to language as the embodiment of thought in sensible form and to language as a definitely regulated and limited organ.",
+      "reason": "Aussage denotes what the period is used to state."
+    },
+    {
+      "source_id": "p137:s2",
+      "from_synthesis": "If we are to ascertain how human beings bring about the combination of discourse, as I said at the beginning of this section, we must first attend to the points touched on here, even though in reality language was of course invented by a quite different route.",
+      "revised": "If we are to ascertain how human beings bring about the combination of discourse, as I said at the beginning of this section, we must first attend to the points touched on here, even though the actual course by which language is invented is naturally quite different.",
+      "reason": "Distinguish the order of analysis from the actual course of invention without making invention a completed event."
+    },
+    {
+      "source_id": "p137:s6",
+      "from_synthesis": "For the effect of language rests on concentrating attention on language itself and on its permeating thought so completely that it emerges from every side of it.",
+      "revised": "For the effect of grammatical form rests on concentration upon language, on its permeating thought so completely that it stands out on every side.",
+      "reason": "The previous sentence names grammatical form. Take the possessive to refer back to it, with language as what permeates the thought. The German does not specify an act of attention."
+    },
+    {
+      "source_id": "p138:s3",
+      "from_synthesis": "Only the latter is the grammatical conception. Only those trained in grammar entertain it with perfectly clear awareness, but if the verb in a language has a definite form that always announces itself as distinct from every other part of speech, this conception belongs to the people as part of the organization of their language, whether one regards their distinctive cast of mind as the inventor of the language, as its effect, or as both at once.",
+      "revised": "Only the latter is the grammatical view. Only those trained in grammar hold it with perfectly clear awareness, but if a language’s verb has a definite form that always presents itself as distinct from every other part of speech, that view belongs to its speakers as the organic organization of their language. This holds whether we regard the people’s distinctive cast of mind as producing their language, as being produced by it, or as both at once.",
+      "reason": "Remove the part–whole addition and preserve Sprachorganismus as a qualified use of the organic analogy."
+    },
+    {
+      "source_id": "p138:s5",
+      "from_synthesis": "Other languages, notably Quechua, do have plural marking but use it only where an added numeral or some other indication has yet to make clear that the plural is meant. Even when noun and verb occur together, the noun alone bears the marking.",
+      "revised": "Other languages, notably Quechua, do have plural marking but use it only where an added numeral or some other indication does not already make it clear that the plural is meant. Even when noun and verb occur together, the noun alone bears the marking.",
+      "reason": "The condition is the absence of sufficient independent information."
+    },
+    {
+      "source_id": "p138:s6",
+      "from_synthesis": "In all these cases the plural is therefore marked solely for comprehension, for the sake of thought. It is marked neither for the sake of language itself nor for the sake of making the sound correspond to the concept wherever it occurs.",
+      "revised": "In all these cases the plural is therefore marked solely for comprehension, for the sake of thought. It is not marked for the sake of language itself, for the fitness of making sound correspond to concept in each instance.",
+      "reason": "Recover Passlichkeit as a judgement of formal fitness."
+    },
+    {
+      "source_id": "p138:s11",
+      "from_synthesis": "Those languages that follow a different method do this too in certain cases. English classes the ship with female beings, and Mexican classes stars and clouds with animate beings.",
+      "revised": "Admittedly, languages that follow a different method do this too. English classes the ship with female beings, and Mexican classes stars and clouds with animate beings.",
+      "reason": "Use the examples as illustrations of the concession, without adding a restriction."
+    },
+    {
+      "source_id": "p138:s16",
+      "from_synthesis": "These constructions, however, do not arise from the functions of thinking alone in language. A systematic enumeration of all compound sentences would never yield them. Only once given can they be explained and justified logically.",
+      "revised": "These constructions, however, do not arise from the functions of thinking alone in language. A systematic enumeration of all composite sentences would never yield them. Only once given can they be explained and justified logically.",
+      "reason": "Use composite sentences for the wider range of syntactic combination."
+    },
+    {
+      "source_id": "p139:s3",
+      "from_synthesis": "In the discussion of the constructions, linguistic form was placed squarely in opposition to the form of thinking.",
+      "revised": "In discussing constructions, we set the form of language squarely against the form of thought.",
+      "reason": "Use the paired terms established in §136, where the forms diverge in the whole towards which they tend."
+    },
+    {
+      "source_id": "p139:s8",
+      "from_synthesis": "Finally, as the organ of thinking and of the representation of the world, language has its own form, and where the presentiment and feeling for this form are strong, they stamp language with an unmistakable character.",
+      "revised": "Finally, as the organ of thinking and of the representation of the world, language has its own form. Where a feeling for this form and an intimation of it are strong, they stamp language with an unmistakable character.",
+      "reason": "Ahndung is a nascent sense of the present form."
+    },
+    {
+      "source_id": "p140:s1",
+      "from_synthesis": "If we mentally strip a period of its content and keep in view only how its parts are fitted together and how recognizable the function of each is within it, we arrive at a grammatical conception of its structure.",
+      "revised": "If we mentally strip a period of its content and keep in view only how its parts are fitted together and how recognizable the grammatical determination of each part is within it, we arrive at a grammatical view of its structure.",
+      "reason": "Bestimmung is broader than function, and Ansicht remains view."
+    },
+    {
+      "source_id": "p140:s7",
+      "from_synthesis": "It seemed necessary to me to say this at the outset, in order to establish clearly and precisely what is meant by the grammatical form of discourse. Stripped entirely of matter, it inheres in the content only as an idea, as harmonious proportion in a building, harmony in a piece of music, or rhythm in a poem. Only a rule of the understanding can grasp its lawfulness, and only the imagination can grasp its freedom.",
+      "revised": "It seemed necessary to me to say this at the outset, in order to establish clearly and precisely what is meant by the grammatical form of discourse. Stripped entirely of matter, it inheres in the content only as an idea, as harmonious proportion in a building, harmony in a piece of music, or rhythm in a poem. Its lawfulness can be grasped only through a rule of the understanding, and its freedom only through the imagination.",
+      "reason": "Separate what is grasped from the means through which we grasp it."
+    },
+    {
+      "source_id": "p140:s9",
+      "from_synthesis": "For just as a poem very often arises in the poet from the mere echo of a rhythm, so grammatical form handled as an art of discourse generates thought itself and extends or defines its scope.",
+      "revised": "For just as a poem very often arises in the poet from the mere echo of a rhythm, so grammatical form handled rhetorically generates thought itself and extends or defines its scope.",
+      "reason": "The speaker handles grammatical form rhetorically, in parallel with the rhythm that prompts a poem."
+    },
+    {
+      "source_id": "p140:s10",
+      "from_synthesis": "If language is everywhere and exclusively the final and efficient cause in this grammatical structure, if it contains nothing bare of language that thought must supply, and if grammatical marking is nowhere governed by considerations about what is marked that do not at the same time become considerations about the sheer arrangement of discourse, then, to the extent that these conditions are met, we recognize pure linguistic form in the structure. We can distinguish it from the mere framework of thought by everything peculiar to language.",
+      "revised": "If language is everywhere and exclusively the final and efficient cause in this grammatical structure, if it contains nothing bare of language that thought must supply, and if grammatical marking is nowhere governed by considerations about what is signified that do not at the same time become considerations about the sheer arrangement of discourse, then, to the extent that these conditions are met, we recognize the pure form of language in the structure. We can distinguish it from the mere framework of thought by everything peculiar to language.",
+      "reason": "Distinguish what is signified from the grammatical marking that relates it to other elements."
+    },
+    {
+      "source_id": "p140:s11",
+      "from_synthesis": "This form closely resembles artistic form in every respect.",
+      "revised": "In this respect it is entirely like artistic form.",
+      "reason": "Vollkommen emphasizes the likeness in the argument just made."
+    },
+    {
+      "source_id": "p141:s5",
+      "from_synthesis": "That grammatical formation and this freedom are less pervasive in the more recent languages of the Indic stock, and pure linguistic form consequently has less sway in them.",
+      "revised": "That grammatical formation and this freedom are less pervasive in the more recent Sanskrit-related languages, and the pure form of language consequently has less sway in them.",
+      "reason": "Indischer Stamm follows a group that includes Greek and Latin. Use Humboldt’s descriptive family label from §129 without implying a modern Indo-Aryan classification."
+    },
+    {
+      "source_id": "p141:s9",
+      "from_synthesis": "Nothing is more instructive for the philosophical study of language than Chinese and Indic in their immense opposition, first on account of that opposition itself, and then because each language carries through its system with admirable consistency and because their contrast is confined entirely to the sphere of what is most subtle and most intellectual in language.",
+      "revised": "Nothing is more instructive for the philosophical study of language than the immense contrast between Chinese and Sanskrit. The opposition is itself instructive, and so is the admirable consistency with which each language carries through its system. Their contrast is confined entirely to what is most subtle and most intellectual in language.",
+      "reason": "The ancient Indic comparator here is the language discussed alongside Greek and Latin, used by Humboldt again opposite Chinese in §142."
+    },
+    {
+      "source_id": "p141:s11",
+      "from_synthesis": "Finally come the languages that so often put a concept in the place of a form, what is signified in the place of the empty sign. They retain grammatical form by substituting for it something ill suited to it.",
+      "revised": "Finally come the languages that so often put a concept in the place of a form, what is signified in the place of the empty sign. They do not abandon grammatical form, but supply a substitute in a manner unsuited to it.",
+      "reason": "Retain the distinction between giving up grammatical form and using inadequate means to stand in for it."
+    },
+    {
+      "source_id": "p142:s2",
+      "from_synthesis": "In §134 we established that the first point essential to a thorough knowledge of a language’s grammar is the conception of grammatical relations embodied in that language.",
+      "revised": "In §134 we identified the ideal view of grammatical relations embodied in a language as the first thing one must examine to understand its grammar thoroughly.",
+      "reason": "Restore ideal and match the first of the three distinctions in §134."
+    },
+    {
+      "source_id": "p143:s2",
+      "from_synthesis": "Expressions such as *aedis Junonis detecta* and *senatusconsultum factum, ut* require us to supply the verb *to be* in thought to complete them.",
+      "revised": "Expressions such as *aedis Junonis detecta*, *senatusconsultum factum, ut*, and so on require us to supply the verb *to be* in thought to complete them. In languages with no case inflection, or with imperfect case inflection that marks no definite distinctions, the grammatical relation intended in the discourse must also be supplied in thought, since the language gives no indication of it in its sounds.",
+      "reason": "Restore the full case-inflection example in this two-sentence block. It is needed for the difference between the two English and two German examples that follow."
+    },
+    {
+      "source_id": "p143:s6",
+      "from_synthesis": "The case endings *â*, *ât*, and *ê* on many indeclinable words can be explained in a similar way.",
+      "revised": "Similarly, the endings *â*, *ât*, and *ê* on many indeclinable words can be explained as case inflections.",
+      "reason": "State an analysis of the endings as inflections rather than treating the analysis as a premise."
+    },
+    {
+      "source_id": "p144:s1",
+      "from_synthesis": "Where the particular way of connecting words intended in an utterance has a sign of its own that introduces no new substantive concept, there is a grammatical form or a grammatical word.",
+      "revised": "Where the particular way of connecting words intended in discourse has a sign of its own that introduces no new substantive concept, there is a grammatical form or a grammatical word.",
+      "reason": "Keep Rede as discourse in the general definition of connected expression."
+    },
+    {
+      "source_id": "p144:s3",
+      "from_synthesis": "If we saw in grammatical forms and words only signs of grammatical relations, in the way that words as listed in a dictionary are signs of concepts and objects, we would miss their principal effect on our apprehension of form and in some cases become entangled in insoluble contradictions.",
+      "revised": "If we saw in grammatical forms and words only signs of grammatical relations, in the way that words as listed in a dictionary are signs of concepts and objects, we would miss their principal formal effect and in some cases become entangled in insoluble contradictions.",
+      "reason": "Keep the formal effect distinct from its cognitive consequence, which Humboldt specifies below."
+    },
+    {
+      "source_id": "p144:s9",
+      "from_synthesis": "Yet *to be* itself, considered as a verbal form apart from its substantive concept, would need an explicit marker of existential positing, just as any other verb would. If we pursue this line of thought, we arrive at an endlessly nested system of markers, each in turn requiring fresh ones.",
+      "revised": "Yet *to be* itself, considered as a verbal form apart from its substantive concept, would need an explicit marker of the positing of existence, just as any other verb would. If we pursue this line of thought, we arrive at an endlessly nested system of markers, each in turn requiring fresh ones.",
+      "reason": "Carry over the English for the positing of existence from §143."
+    },
+    {
+      "source_id": "p144:s11",
+      "from_synthesis": "In the verbal forms *asti* ‘is’, *γράφει* ‘writes’, and *amat* ‘loves’, the understanding sees more than combinations of markings for person, number, tense, and mood with the basic concepts expressed by the words. As these elements present themselves cast in one piece, the understanding sees the genuine, actual verb, necessarily accompanied by those markings. There is consequently no further need for a separate marker of existential positing in the shape of an auxiliary verb, which, as we have seen, leaves the difficulty unresolved.",
+      "revised": "In the verbal forms *asti* ‘is’, *γράφει* ‘writes’, and *amat* ‘loves’, the understanding sees more than combinations of markings for person, number, tense, and mood with the basic concepts expressed by the words. As these elements present themselves cast in one piece, the understanding sees the genuine, actual verb, necessarily accompanied by those markings. There is consequently no further need for a separate marker of the positing of existence in the shape of an auxiliary verb, which, as we have seen, leaves the difficulty unresolved.",
+      "reason": "Reuse the English for the positing of existence and retain the analogy of casting in one piece."
+    },
+    {
+      "source_id": "p144:s14",
+      "from_synthesis": "The importance of grammatical forms in language and their influence on the faculty of thought depend far more on this awakening of the sense of form in the mind than on the help they give to comprehension.",
+      "revised": "The importance of grammatical forms in language and their influence on the faculty of thought depend far more on this awakening of formal organization in the mind than on the help they give to comprehension.",
+      "reason": "Distinguish Formalität from Form using the conditional termbase rendering formal organization."
+    },
+    {
+      "source_id": "p145:s1",
+      "from_synthesis": "For as an indispensable aid to comprehension, to recognizing how discourse is connected, grammatical form proper can be replaced in more than one way. Its place can be taken by established word order, by the coherence of sense arising from the substantive meanings, or by marking grammatical relations through substantive concepts, from which the speaker extracts, with greater or lesser clarity, only the concept of the relation and combines it with the basic concept.",
+      "revised": "Understanding discourse requires recognizing how it is connected. Several things can do the work of grammatical form proper here. These include established word order, the coherence of sense arising from the substantive meanings, and the expression of grammatical relations through substantive concepts, from which the speaker extracts, with greater or lesser clarity, only the concept of the relation and combines it with the basic concept.",
+      "reason": "The aid to comprehension is indispensable while grammatical form is one way to provide it."
+    },
+    {
+      "source_id": "p145:s2",
+      "from_synthesis": "In all these cases the mind understands and produces discourse in accordance with the laws of grammatical form that reside within it. Yet it remains bound to the particular case and the use of the moment, without actively awakening attention to form in itself or separating it cleanly and completely from matter.",
+      "revised": "In all these cases the mind understands and produces discourse according to the laws of grammatical organization that reside within it. Yet it remains bound to the particular case and the use of the moment. Attention to form in itself does not come fully alive, and form is never entirely separated from matter.",
+      "reason": "Keep Formalität distinct and carry through the two separate effects that substitution fails to achieve."
+    },
+    {
+      "source_id": "p145:s3",
+      "from_synthesis": "This separation occurs only through the almost electric shock with which genuine grammatical form proper touches the mind.",
+      "revised": "This separation occurs only through the almost electric shock with which genuine grammatical form itself touches the mind.",
+      "reason": "Retain the emphatic eigentliche und ächte and keep the physical image."
+    },
+    {
+      "source_id": "p145:s5",
+      "from_synthesis": "To overcome all obscurity and confusion through the rule of form, which orders things clearly and purely, is the aim and culmination of all intellectual development.",
+      "revised": "The aim and culmination of all intellectual development is to overcome obscurity and confusion through formal organization that orders things clearly and purely.",
+      "reason": "Retain the specifically ordering function of Formalität while keeping it distinct from an individual form."
+    },
+    {
+      "source_id": "p145:s10",
+      "from_synthesis": "Indeed, in the earliest writers of Greece and India we find this variety and liveliness embodied in the flow of discourse more richly and beautifully than we, who ought to have reached a higher degree of agility in thought, can achieve or even reproduce in our less happily formed languages.",
+      "revised": "Indeed, in the earliest writers of Greece and India we find this variety and liveliness embodied in the flow of discourse more richly and beautifully than we, who ought to have reached a higher degree of agility in thought, can achieve or even reproduce in languages less fortunately formed in their grammar.",
+      "reason": "Restore the grammatical scope of the historical comparison."
+    },
+    {
+      "source_id": "p145:s15",
+      "from_synthesis": "In a language without such shaping, the thought does not receive these determinations even in the mind to the degree needed for other ideas to be linked to it aptly and fruitfully. It is a delusion to think the modifications imparted to thought by those grammatical determinations insignificant and to suppose that the thought can be reproduced in full without them.",
+      "revised": "In a language without such shaping, thought cannot attain that completeness even in the mind to the degree needed for other ideas to be linked to it aptly and fruitfully. It is a delusion to think the modifications imparted to thought by those grammatical determinations insignificant and to suppose that the thought can be reproduced in full without them.",
+      "reason": "Resolve sie as the preceding singular Vollständigkeit. Obtaining completeness up to the necessary point fits the argument and grammar."
+    },
+    {
+      "source_id": "note:collected-270",
+      "from_synthesis": "Compare above, p. 270 of this volume. The callout is attached to p. 26 in Humboldt’s citation.",
+      "revised": "Compare above, p. 270.",
+      "reason": "Translate only the editor’s text. Keep the modern explanation and nested callout in metadata."
+    },
+    {
+      "source_id": "p146:s2",
+      "from_synthesis": "Following the course laid out above, we may state this deficiency briefly and precisely. The form distinctive of language, whose concept we have just developed (§§136–141), does not come to be apprehended purely and completely through such a language.",
+      "revised": "Following the course laid out above, we may state this deficiency briefly and precisely. The form distinctive of language, whose concept we have just developed (§§136–141), does not present itself to intuition in a pure and complete way through such a language.",
+      "reason": "Distinguish Anschauung as intuitive presentation from the speaker’s apprehension in §147."
+    },
+    {
+      "source_id": "p146:s3",
+      "from_synthesis": "It certainly remains operative at all times, since every language has its own way of constructing periods, whose form resides in the mind as an archetype and enters consciousness in the use of the language.",
+      "revised": "It remains active, of course, since every language has its own way of constructing periods, whose form resides in the mind as a fundamental pattern and enters consciousness in the use of the language.",
+      "reason": "Use the same term for Urtypus as in §146:s9."
+    },
+    {
+      "source_id": "p146:s9",
+      "from_synthesis": "It is undeniable that even the finest gradations of grammatical forms, insofar as they can be derived by sound philosophical reasoning from the more general laws of thought, are present in the archetype of language that dwells in everyone.",
+      "revised": "It is undeniable that even the finest gradations of grammatical forms belong to the fundamental pattern of language present in everyone, insofar as a sound philosophical procedure can derive them from the more general laws of thought.",
+      "reason": "Retain the restrictive qualification on valid deduction and use the termbase term fundamental pattern for Urtypus."
+    },
+    {
+      "source_id": "p146:s14",
+      "from_synthesis": "But in everything where thought clings closely to language because it engages the whole person, as in philosophy, poetry, and style, a language imperfect in this respect must either leave deficiencies there as well or yield from other quarters excellences different from those that are missing.",
+      "revised": "But in all domains that engage the whole person, and in which thought therefore clings closely to language, such as philosophy, poetry and style, a language imperfect in this respect must either leave deficiencies there as well or produce in other ways excellences different from those that are missing.",
+      "reason": "The domain, not thought or language by itself, engages the whole person."
+    },
+    {
+      "source_id": "p146:s16",
+      "from_synthesis": "The whole imaginative faculty directed towards the production of language must lose some of its efficacy wherever linguistic form comes into apprehension less purely, vividly, and variously. In this imaginative faculty lies the power of all poetry and of all artful expression.",
+      "revised": "The whole imaginative faculty directed towards the production of language must lose some of its power wherever the form of language presents itself to intuition less purely, vividly, and variously. In this imaginative faculty lies the power of all poetry and all art of delivery.",
+      "reason": "Maintain the Anschauung distinction and give Vortrag its sense of delivery in discourse."
+    },
+    {
+      "source_id": "p146:s17",
+      "from_synthesis": "In this way language also reaches into the very centre of human intellectual individuality.",
+      "revised": "In this way language also reaches into the very centre of the individuality of the human mind.",
+      "reason": "Use the broader conception of Geist, appropriate to thought, feeling and action."
+    },
+    {
+      "source_id": "p146:s20",
+      "from_synthesis": "A person’s clarity and precision, as well as their liveliness, agility, delicacy, and even their greater or lesser intellectuality, depend on language and hence surely also on that side of it from which a fuller development of the faculty of language in general proceeds.",
+      "revised": "A person’s clarity and precision, as well as their liveliness, agility, delicacy and even their degree of mental refinement, depend on language. They surely depend, then, on that aspect of language which allows a fuller development of the faculty for language in general.",
+      "reason": "Distinguish Geistigkeit from the narrower Intellectualität used in §141."
+    },
+    {
+      "source_id": "p147:s5",
+      "from_synthesis": "By *grammatical form* here, then, I mean an indication of the grammatical relation in the audible part of language itself that is so fixed and pure that one clearly recognizes the indicated relation in it. The way it indicates the relation cannot be taken for the designation of a concept. It immediately makes the difference between designating a concept and designating a relation manifest in its own right.",
+      "revised": "By *grammatical form* here, then, I mean an indication of a grammatical relation in the audible part of language itself that is so fixed and pure that the relation indicated can be recognized unambiguously. The way it indicates the relation cannot be taken for the designation of a concept. It makes the difference between designating a concept and designating a relation immediately apparent.",
+      "reason": "Bestimmt qualifies the definiteness of recognition. Retain the separation between the relation and its mode of indication."
+    },
+    {
+      "source_id": "p147:s6",
+      "from_synthesis": "In keeping with the order deliberately chosen in §134, I can explain the manner of indication only later. For present purposes I would even admit indication by word order, provided that the order is absolutely fixed and unalterable and refers to a fixed point that can itself be identified independently of its position.",
+      "revised": "In keeping with the order deliberately chosen in §134, I can explain the manner of indication only later. Here I do not even exclude indication by word order, provided the order is absolutely fixed and unalterable and refers to a fixed point recognizable by more than its position alone.",
+      "reason": "Retain both conditions and the precise scope of nicht … nur."
+    },
+    {
+      "source_id": "note:collected-268",
+      "from_synthesis": "Compare above, p. 268 of this volume. The callout is attached to p. 22 in Humboldt’s citation.",
+      "revised": "Compare above, p. 268.",
+      "reason": "Translate only the editor’s text. Explain the volume link in the translator’s note and retain the nested callout in metadata."
+    },
+    {
+      "source_id": "p148:s8",
+      "from_synthesis": "The first question to be considered in determining the grammatical conception embodied in a language is therefore a very general one. Does the language, taken as a whole, mark grammatical relations purely and completely? Or does it neglect and disdain such marking in a manifest and, in its own way, strictly systematic fashion? Or does it strive for such marking by inadequate and unsuitable means, so that the concept of grammatical form does not emerge in clear isolation from its manner of marking?",
+      "revised": "The first question to be considered in determining the grammatical view embodied in a language is therefore a very general one. Does the language, taken as a whole, mark grammatical relations purely and completely? Or does it neglect and disdain such marking in a manifest and, in its own way, strictly systematic fashion? Or does it strive for such marking by inadequate and unsuitable means, so that the concept of grammatical form does not emerge distinctly from the way it marks relations?",
+      "reason": "Use view for Ansicht where it denotes the grammatical perspective embodied in the language, and recover the basis of the third diagnostic."
+    },
+    {
+      "source_id": "p148:s9",
+      "from_synthesis": "The first of these three questions is evidently to be answered in the affirmative for the languages of the Indian stock and for the Semitic languages. The second applies to Chinese, and the third to the less perfect languages among those of peoples that have remained uncultivated.",
+      "revised": "The first of these three questions is evidently to be answered in the affirmative for the Sanskrit-related languages and the Semitic languages. The second applies to Chinese, and the third to the less perfect languages among those of peoples that have remained uncultivated.",
+      "reason": "Use the same historical grouping as in §141."
+    },
+    {
+      "source_id": "p148:s10",
+      "from_synthesis": "Between the languages indicated by the first and third questions stand, without a definite place, the more perfect of those idioms of savage peoples and all languages that are based on grammatical forms yet fall more or less short in the range and marking of those forms.",
+      "revised": "The more perfect varieties of speech of savage peoples remain between the languages identified by the first and third questions. So do all languages that are based on grammatical forms yet fall more or less short in the range and marking of those forms.",
+      "reason": "Preserve the historical classification and intermediate position. Mundart names a variety of speech."
+    },
+    {
+      "source_id": "p149:s3",
+      "from_synthesis": "The mind must rely more on outside aids where linguistic form contributes fewer of its own. Where language mingles forms, the mind cannot distinguish them cleanly, and its whole effort to give form to thought must flag where language fails to give it real impetus and drive through forms that stand out clearly.",
+      "revised": "The mind must rely more on outside aids where the form of language contributes fewer of its own. Where language mingles forms, the mind cannot make a clean separation. Its whole effort to discern the form of thought must flag where language fails to give it real momentum and impetus through forms that stand out clearly.",
+      "reason": "Leave the separation object unstated and keep the effort directed towards the form of thought."
+    },
+    {
+      "source_id": "p149:s5",
+      "from_synthesis": "Comparative language study, however, can to a certain extent leave this point aside.",
+      "revised": "Comparative language study, however, can to some extent remain unconcerned about this disadvantage.",
+      "reason": "The previous sentence names the disadvantage. The comparison still asks about the existence of grammar itself in the next sentence."
+    }
+  ]
+}

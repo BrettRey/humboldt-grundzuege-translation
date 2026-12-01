@@ -1,0 +1,324 @@
+{
+  "section": "Combination into discourse",
+  "decisions": [
+    {
+      "source_id": "p127:s4",
+      "question": "Period as the grammatical whole",
+      "resolution": "Periode names the grammatical whole of discourse here. It contrasts with the simple or compound Satz in §136."
+    },
+    {
+      "source_id": "p129:s11",
+      "question": "An example sentence",
+      "resolution": "The label introduces the proposed Quechua sentence before its segmentation into groups."
+    },
+    {
+      "source_id": "p133:s8",
+      "question": "What grammar adds to logic",
+      "resolution": "The verb posits existence in addition to the relations logic determines. Match the further discussion in §§143–144."
+    },
+    {
+      "source_id": "p136:s17",
+      "question": "Thought and sentence; Language and period",
+      "resolution": "Keep the structural relation between thought and the simple or compound sentence. The period brings together the distinct contributions of thought and of a particular language."
+    },
+    {
+      "source_id": "p142:s8",
+      "question": "Tacit grammar",
+      "resolution": "The example introduces relations the speaker supplies when the language offers weak or absent markings."
+    },
+    {
+      "source_id": "p143:s12",
+      "question": "The printed adverb label",
+      "resolution": "The temporal gloss does not justify emending the spatial label in the checked print."
+    },
+    {
+      "source_id": "p145:s15",
+      "question": "Completeness of thought",
+      "resolution": "The singular Vollständigkeit is the closer antecedent and fits the scale of attained completeness."
+    },
+    {
+      "source_id": "p146:s3",
+      "question": "Pattern of the period",
+      "resolution": "The pattern resides in the mind and becomes present in use. The termbase allows fundamental pattern."
+    },
+    {
+      "source_id": "p147:s5",
+      "question": "Concept designation",
+      "resolution": "The manner of expressing a relation has to be recognizable as such in audible language."
+    },
+    {
+      "source_id": "p147:s6",
+      "question": "Conditional word order",
+      "resolution": "Absolute fixity of order and independent identification of its point are both necessary. The German span is extended below to keep the full condition."
+    },
+    {
+      "source_id": "p147:s7",
+      "question": "Antecedent of the German pronoun",
+      "resolution": "The grammatical form can be supplied in understanding a construction with absent or non-formal indication. The note keeps the alternative antecedent."
+    },
+    {
+      "source_id": "p149:s3",
+      "question": "Object of separation",
+      "resolution": "Return the implicit object to the preceding account of separation and intermingling."
+    },
+    {
+      "source_id": "p149:s9",
+      "question": "Promised continuation",
+      "resolution": "The 1906 text ends after this sentence. Preserve the promise and identify the printed boundary in a separate note."
+    },
+    {
+      "source_id": "p129:s10",
+      "question": "Satz within the Quechua period",
+      "resolution": "The object is the unit containing the head and associated forms inside the period. The printed Satz could also be read more literally as sentence."
+    },
+    {
+      "source_id": "p137:s3",
+      "question": "Scope of expression or thought",
+      "resolution": "The later claim in §140 that grammatical form expands or defines the scope of thought supports taking ihm with Gedanke. Ausdruck remains a grammatical alternative."
+    },
+    {
+      "source_id": "p139:s6",
+      "question": "What makes thinking possible",
+      "resolution": "The encompassing referent is language, which is ruled by the laws of the very thinking it makes possible. The plural laws are grammatically available but give a weaker reciprocal argument."
+    },
+    {
+      "source_id": "p141:s5",
+      "question": "Historical Sanskrit-related group",
+      "resolution": "The preceding Greek, Old Indic and Roman comparison points to a wider family. Use the descriptive wording from §129 for the family and the specific Sanskrit comparator in §141:s9."
+    },
+    {
+      "source_id": "p137:s6",
+      "question": "What has the effect",
+      "resolution": "The preceding sentence names grammatical form as the principle that concerns language itself. Read the last possessive as resuming its efficacy. Language remains a possible antecedent."
+    },
+    {
+      "source_id": "p138:s3",
+      "question": "Grammatical view in the structure of a language",
+      "resolution": "The view belongs to a people as realized organization, even in speakers without explicit grammatical awareness. Do not introduce a part–whole relation."
+    }
+  ],
+  "term_associations": [
+    [
+      "heading:discourse",
+      "Redeverbindung",
+      "lex:redeverbindung:s02"
+    ],
+    [
+      "p127:s4",
+      "zur Periode",
+      "lex:periode:s01"
+    ],
+    [
+      "p129:s2",
+      "Die Rede",
+      "lex:rede:s03"
+    ],
+    [
+      "p129:s11",
+      "Der Satz",
+      "lex:satz:s04"
+    ],
+    [
+      "p128:s15",
+      "Redensarten",
+      "lex:redensart:s02"
+    ],
+    [
+      "p135:s8",
+      "Constructionstypus",
+      "lex:constructionstypus:s01"
+    ],
+    [
+      "p136:s17",
+      "Gedankenform",
+      "lex:gedankenform:s01"
+    ],
+    [
+      "p136:s17",
+      "Sprachform",
+      "lex:sprachform:s01"
+    ],
+    [
+      "p139:s3",
+      "Denkform",
+      "lex:denkform:s01"
+    ],
+    [
+      "p140:s12",
+      "Redefügung",
+      "lex:redefuegung:s01"
+    ],
+    [
+      "p142:s8",
+      "ausdrückliche Grammatik",
+      "lex:ausdrueckliche-grammatik:s01"
+    ],
+    [
+      "p142:s8",
+      "stillschweigende",
+      "lex:stillschweigende-grammatik:s01"
+    ],
+    [
+      "p142:s9",
+      "Indifferentismus",
+      "lex:indifferentismus:s01"
+    ],
+    [
+      "p143:s10",
+      "Hinzudenken",
+      "lex:hinzudenken:s01"
+    ],
+    [
+      "p143:s12",
+      "Ortsadverbium",
+      "lex:ortsadverbium:s01"
+    ],
+    [
+      "p143:s13",
+      "existentielle Setzen",
+      "lex:existentielles-setzen:s01"
+    ],
+    [
+      "p146:s3",
+      "Urtypus",
+      "lex:urtypus:s02"
+    ],
+    [
+      "p147:s5",
+      "eine Begriffsbezeichnung",
+      "lex:begriffsbezeichnung:s02"
+    ],
+    [
+      "p147:s5",
+      "Verhältnissbezeichnung",
+      "lex:verhaeltnissbezeichnung:s01"
+    ],
+    [
+      "p147:s7",
+      "Sachbegriff",
+      "lex:sachbegriff:s02"
+    ]
+  ],
+  "span_correspondences": [
+    [
+      "p127:s4",
+      "zur Periode",
+      "into a period",
+      "Period as the grammatical whole"
+    ],
+    [
+      "p129:s11",
+      "Der Satz",
+      "The sentence",
+      "An example sentence"
+    ],
+    [
+      "p133:s8",
+      "das existentielle Setzen",
+      "the positing of existence",
+      "What grammar adds to logic"
+    ],
+    [
+      "p136:s17",
+      "die Gedankenform zur Einheit des Satzes",
+      "The form of thought tends towards the unity of the sentence",
+      "Thought and sentence"
+    ],
+    [
+      "p136:s17",
+      "die Sprachform zur Einheit der Periode",
+      "The form of language tends towards the unity of the period",
+      "Language and period"
+    ],
+    [
+      "p142:s8",
+      "fast nur stillschweigende",
+      "almost exclusively tacit grammar",
+      "Tacit grammar"
+    ],
+    [
+      "p143:s12",
+      "Ortsadverbium",
+      "adverb of place",
+      "The printed adverb label"
+    ],
+    [
+      "p145:s15",
+      "erhält er sie auch im Geiste nicht",
+      "thought cannot attain that completeness even in the mind",
+      "Completeness of thought"
+    ],
+    [
+      "p146:s3",
+      "als Urtypus",
+      "as a fundamental pattern",
+      "Pattern of the period"
+    ],
+    [
+      "p147:s5",
+      "eine Begriffsbezeichnung",
+      "the designation of a concept",
+      "Concept designation"
+    ],
+    [
+      "p147:s6",
+      "auf einen festen, nicht wieder nur an seiner Stellung erkenntlichen Punkt",
+      "a fixed point recognizable by more than its position alone",
+      "Conditional word order"
+    ],
+    [
+      "p147:s7",
+      "so wird sie darum dennoch in die Sprache hineingetragen",
+      "The grammatical form is still brought into the language",
+      "Antecedent of the German pronoun"
+    ],
+    [
+      "p149:s3",
+      "er kann nicht rein scheiden",
+      "the mind cannot make a clean separation",
+      "Object of separation"
+    ],
+    [
+      "p149:s9",
+      "die ganze folgende Untersuchung",
+      "The whole inquiry that follows",
+      "Promised continuation"
+    ],
+    [
+      "p129:s10",
+      "unter demselben Satz",
+      "within the same clause",
+      "Satz within the Quechua period"
+    ],
+    [
+      "p137:s3",
+      "wie er ihm Umfang verleiht",
+      "how they give scope to thought",
+      "Scope of expression or thought"
+    ],
+    [
+      "p139:s6",
+      "das nur mit ihrer Hülfe möglich ist",
+      "thinking is possible only with the aid of language",
+      "What makes thinking possible"
+    ],
+    [
+      "p141:s5",
+      "Sprachen des Indischen Stamms",
+      "Sanskrit-related languages",
+      "Historical Sanskrit-related group"
+    ],
+    [
+      "p137:s6",
+      "ihre Wirkung",
+      "the effect of grammatical form",
+      "What has the effect"
+    ],
+    [
+      "p138:s3",
+      "als Sprachorganismus",
+      "as the organic organization of their language",
+      "Grammatical view in the structure of a language"
+    ]
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "whole_work": {
+    "path": "sources/grundzuege-ocr.txt",
+    "sha256": "68c4101bd61c5288e201f22bf00cd209c442c945c7f655e255aa24e621db06b3"
+  },
+  "blocks": [
+    [
+      127,
+      141
+    ],
+    [
+      142,
+      149
+    ]
+  ],
+  "ordered_ids": "Take the IDs in candidate-packet.md or audit-packet.md in source order, restricting the two blocks by passage number and assigning the heading and notes to their containing passages.",
+  "candidates": {
+    "instructions": "candidate-instructions.md",
+    "packet": "candidate-packet.md",
+    "prefix": "\nOutput §§{lo}–{hi}, exactly these {count} IDs in order:\n"
+  },
+  "audits": {
+    "instructions": "audit-instructions.md",
+    "packet": "audit-packet.md",
+    "prefix": "\nAudit the {count} IDs in §§{lo}–{hi}:\n"
+  },
+  "recipe": "Concatenate the instructions verbatim, the interpolated prefix, IDs joined by comma and space, two newlines, the packet verbatim, the context header, and the whole-work OCR verbatim.",
+  "context_header": "\n\n# Whole-work German context — UNCORRECTED OCR\n\n"
+}

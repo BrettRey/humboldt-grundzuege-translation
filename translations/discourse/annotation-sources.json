@@ -1,0 +1,47 @@
+{
+  "section": "Combination into discourse",
+  "sources": [
+    {
+      "id": "gs-v-448",
+      "url": "https://archive.org/download/gesammelteschrif05humbuoft/gesammelteschrif05humbuoft.pdf#page=458",
+      "locator": "GS V (1906), printed 448; PDF 458",
+      "access": "Compared the page in the working 1906 scan.",
+      "support": "The continuous gloss and displayed gloss differ at reiche and schöne."
+    },
+    {
+      "id": "gs-v-464",
+      "url": "https://archive.org/download/gesammelteschrif05humbuoft/gesammelteschrif05humbuoft.pdf#page=474",
+      "locator": "GS V (1906), printed 464; PDF 474",
+      "access": "Compared the page in the working 1906 scan.",
+      "support": "The print uses Ortsadverbium of the Chinese example with the temporal gloss bald."
+    },
+    {
+      "id": "gs-v-268",
+      "url": "https://archive.org/download/gesammelteschrif05humbuoft/gesammelteschrif05humbuoft.pdf#page=278",
+      "locator": "GS V (1906), printed 268; PDF 278",
+      "access": "Compared the page in the working 1906 scan.",
+      "support": "The passage on the prepositional use of the verb is part of the reprinted letter."
+    },
+    {
+      "id": "gs-v-270",
+      "url": "https://archive.org/download/gesammelteschrif05humbuoft/gesammelteschrif05humbuoft.pdf#page=280",
+      "locator": "GS V (1906), printed 270; PDF 280",
+      "access": "Compared the page in the working 1906 scan.",
+      "support": "The editor’s locator points to the reprinted letter in the same volume."
+    },
+    {
+      "id": "gs-v-473",
+      "url": "https://archive.org/download/gesammelteschrif05humbuoft/gesammelteschrif05humbuoft.pdf#page=483",
+      "locator": "GS V (1906), printed 473; PDF 483",
+      "access": "Compared the page in the working 1906 scan.",
+      "support": "The last sentence promises further investigation."
+    },
+    {
+      "id": "gs-v-474",
+      "url": "https://archive.org/download/gesammelteschrif05humbuoft/gesammelteschrif05humbuoft.pdf#page=484",
+      "locator": "GS V (1906), printed 474; PDF 484",
+      "access": "Compared the page in the working 1906 scan.",
+      "support": "The following page begins the contents of the volume."
+    }
+  ]
+}

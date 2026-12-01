@@ -1,0 +1,644 @@
+{
+  "base": "sol",
+  "policy": "Project conditional termbase, Oxford spelling and editorial typography",
+  "changes": [
+    {
+      "source_id": "heading:discourse",
+      "German": "γ. Redeverbindung.",
+      "candidates": {
+        "sol": "γ. The Combination of Discourse.",
+        "muse": "γ. The combination of discourse.",
+        "claude": "γ. Connection of discourse."
+      },
+      "English": "γ. Combination into discourse.",
+      "reason": "Translate the complete note. Apply the attribution label in display metadata and preserve the checked historical forms and quotation distinctions."
+    },
+    {
+      "source_id": "p127:s1",
+      "German": "Wir haben uns in diesem Abschnitt mit der Untersuchung zu beschäftigen, wie der Mensch, und das Menschengeschlecht, wenn man die einzelnen Wörter der Sprachen als gegeben annimmt, dieselben zur Rede verbinden, die Einheit des Gedanken in der Einheit der Rede darstellen.",
+      "candidates": {
+        "sol": "In this section we must investigate how the individual and the human race, if we take the individual words of languages as given, combine them into discourse and represent the unity of thought in the unity of discourse.",
+        "muse": "In this section we have to occupy ourselves with the investigation of how man, and the human race, if the individual words of languages are taken as given, combine them into discourse, and represent the unity of thought in the unity of discourse.",
+        "claude": "In this section we have to occupy ourselves with investigating how man, and the human race, when the individual words of languages are taken as given, connect them into discourse and present the unity of the thought in the unity of discourse."
+      },
+      "English": "In this section we must investigate how human beings, individually and as a species, combine the words of their languages into discourse, taking the individual words as given. We must see how they embody the unity of thought in the unity of discourse.",
+      "reason": "Preserve the method’s provisional assumption and the double unity in the opening."
+    },
+    {
+      "source_id": "p127:s4",
+      "German": "Denn diese fügt, nach den logischen Gesetzen des Denkens, die Wörter zur Periode (als dem grammatischen Ganzen der Rede) zusammen, oder anders ausgedruckt, zerlegt die Periode in ihre Theile, und bestimmt die Natur und das Verhältniss der letzteren zu einander.",
+      "candidates": {
+        "sol": "For grammar combines words, according to the logical laws of thought, into the period as the grammatical whole of discourse. Put the other way round, it analyses the period into its parts and determines their nature and their relations to one another.",
+        "muse": "For this science, in accordance with the logical laws of thinking, joins words together to form the period (as the grammatical whole of discourse), or, expressed differently, resolves the period into its parts and determines the nature and the relation of the latter to one another.",
+        "claude": "For this science joins words together, according to the logical laws of thinking, into the period (as the grammatical whole of discourse), or, expressed otherwise, resolves the period into its parts and determines the nature of these and their relation to one another."
+      },
+      "English": "Philosophical grammar combines words into a period, the grammatical whole of discourse, according to the logical laws of thinking. Put the other way round, it analyses the period into its parts and determines what those parts are and how they relate to one another.",
+      "reason": "Retain the paired constructive and analytic formulations and the express definition of Periode."
+    },
+    {
+      "source_id": "note:figurative-chinese",
+      "German": "Recherches sur les langues Tartares par Monsieur Abel-Remusat. p. 124.",
+      "candidates": {
+        "sol": "*Recherches sur les langues Tartares* [*Research on the Tartar Languages*], by Monsieur Abel-Remusat, p. 124.",
+        "muse": "*Recherches sur les langues Tartares* by Monsieur Abel-Remusat, p. 124.",
+        "claude": "*Recherches sur les langues Tartares* by Monsieur Abel-Remusat, p. 124."
+      },
+      "English": "*Recherches sur les langues Tartares par Monsieur Abel-Remusat*, p. 124.",
+      "reason": "Translate the complete note. Apply the attribution label in display metadata and preserve the checked historical forms and quotation distinctions."
+    },
+    {
+      "source_id": "p129:s1",
+      "German": "Wenn man also, zum Behufe der Zergliederung wirklicher Sprachen, dem Gange der Natur folgen will, darf man sich die Grammatik nicht als eine Zusammenfügung der Rede aus Wörtern, sondern nur als eine Zerschlagung derselben in Wörter denken.",
+      "candidates": {
+        "sol": "If, then, we wish to follow the course of nature in analysing actual languages, we must conceive of grammar solely as the breaking up of discourse into words, rather than as the putting together of discourse from words.",
+        "muse": "If, then, for the purpose of analysing real languages, one wishes to follow the course of nature, one must not think of grammar as a putting-together of discourse out of words, but only as a breaking-apart of it into words.",
+        "claude": "If, therefore, for the purpose of analysing actual languages, one wishes to follow the course of nature, one must not think of grammar as a joining together of discourse out of words, but only as a breaking up of discourse into words."
+      },
+      "English": "If, then, in analysing actual languages we wish to follow the course of nature, we must conceive of grammar as breaking discourse down into words, not as putting discourse together out of words.",
+      "reason": "Keep the methodological reversal, including the purpose of analysing existing languages."
+    },
+    {
+      "source_id": "p129:s2",
+      "German": "Die Rede, und nicht das Wort ist das in der Natur zuerst und ursprünglich Gedachte.",
+      "candidates": {
+        "sol": "In nature it is discourse that is thought first and originally, rather than the word.",
+        "muse": "Discourse, and not the word, is what is first and originally thought in nature.",
+        "claude": "Discourse, and not the word, is what in nature is first and originally thought."
+      },
+      "English": "Discourse, not the word, is what is first and originally thought in nature.",
+      "reason": "The priority is conceptual and explanatory here."
+    },
+    {
+      "source_id": "p129:s11",
+      "German": "Der Satz : reiche Herren pflegen allzusehr grosse, reiche, vergoldete Häuser, und viele männliche, weibliche Bedienten zu lieben, stellt sich Quichuisch folgendergestalt :",
+      "candidates": {
+        "sol": "The sentence “Rich lords tend to be excessively fond of large, rich, gilded houses and of many male and female servants” takes the following form in Quechua.",
+        "muse": "The sentence: ‘rich lords are wont excessively to love large, rich, gilded houses, and many male and female servants’ presents itself in Quichua as follows:",
+        "claude": "The sentence 'rich lords are wont to love all too much great, rich, gilded houses, and many male, female servants' presents itself in Quichua as follows:"
+      },
+      "English": "The sentence “Rich lords tend to be excessively fond of large, rich, gilded houses and of many male and female servants” appears in Quechua in the following form.",
+      "reason": "Translate the running German example independently of the interlinear gloss, which reads schöne at the corresponding point."
+    },
+    {
+      "source_id": "p129:s12",
+      "German": "reiche Herren | grosse schöne vergoldete Häuser (khapac apu-cuna-ca) (hatun çumac ccorin-cha-sca huaci-cuna-cta)",
+      "candidates": {
+        "sol": "The first two groups are ‘rich lords’ (*khapac apu-cuna-ca*) and ‘large beautiful gilded houses’ (*hatun çumac ccorin-cha-sca huaci-cuna-cta*).",
+        "muse": "‘rich lords’ (*khapac apu-cuna-ca*), ‘large beautiful gilded houses’ (*hatun çumac ccorin-cha-sca huaci-cuna-cta*).",
+        "claude": "'Rich lords' glosses the group (*khapac apu-cuna-ca*); 'great beautiful gilded houses' glosses the group (*hatun çumac ccorin-cha-sca huaci-cuna-cta*)."
+      },
+      "English": "(*khapac apu-cuna-ca*) ‘rich lords’ (*hatun çumac ccorin-cha-sca huaci-cuna-cta*) ‘large, beautiful, gilded houses’",
+      "reason": "Keep both printed groups and translate the accompanying glosses in their displayed order."
+    },
+    {
+      "source_id": "p129:s13",
+      "German": "viele Mann Frauen Bedienten und | lieben allzusehr pflegen. (achca ccari huarmi yana-cuna-cta-huam-pas) (muna-paya-c-cancu).",
+      "candidates": {
+        "sol": "The next two groups are ‘many man women servants and’ (*achca ccari huarmi yana-cuna-cta-huam-pas*) and ‘to love excessively tend to’ (*muna-paya-c-cancu*).",
+        "muse": "‘many man women servants and’ (*achca ccari huarmi yana-cuna-cta-huam-pas*), ‘to love excessively they are wont’ (*muna-paya-c-cancu*).",
+        "claude": "'Many man women servants and' glosses the group (*achca ccari huarmi yana-cuna-cta-huam-pas*); 'love all too much are wont.' glosses the group (*muna-paya-c-cancu*)."
+      },
+      "English": "(*achca ccari huarmi yana-cuna-cta-huam-pas*) ‘many, man, women, servants, and’ (*muna-paya-c-cancu*) ‘love, excessively, tend to’.",
+      "reason": "Keep the sequential gloss of the second row and do not regularize the number and wording of the printed glosses."
+    },
+    {
+      "source_id": "p129:s14",
+      "German": "Die Parenthesen umschliessen hier die Gruppen, die Verbindungsstriche deuten die zu demselben Worte verknüpften Elemente an, und die unterstrichenen Wörter sind unter diesen die Hauptwörter.",
+      "candidates": {
+        "sol": "The parentheses here enclose the groups, the hyphens indicate the elements joined into the same word, and the underlined words among these are the headwords.",
+        "muse": "The parentheses here enclose the groups, the hyphens indicate the elements linked into the same word, and the underlined words are, among these, the head-words.",
+        "claude": "The parentheses here enclose the groups, the hyphens indicate the elements linked into the same word, and the underlined words are, among these, the principal words."
+      },
+      "English": "The parentheses enclose the groups. The hyphens show which elements are joined into the same word, and the words underlined are the heads among them.",
+      "reason": "Preserve Humboldt’s explicit account of the display. The note distinguishes the description from the surviving typography."
+    },
+    {
+      "source_id": "note:tagalog-deletion",
+      "German": "Nach „schiebt“ gestrichen: „ohne dass die letzteren zu Einem Worte zusammenschmelzen scheinen“.",
+      "candidates": {
+        "sol": "Deleted after “inserts” (*schiebt*): “without the latter appearing to fuse into one word”.",
+        "muse": "Deleted after “*schiebt*” [‘inserts’]: “without the latter appearing to melt together into one word”.",
+        "claude": "After *schiebt* ('inserts'), deleted: \"without the latter appearing to fuse together into one word\"."
+      },
+      "English": "After *schiebt*, the editor reports the deletion of “without the latter appearing to merge into a single word.”",
+      "reason": "Translate the complete note. Apply the attribution label in display metadata and preserve the checked historical forms and quotation distinctions."
+    },
+    {
+      "source_id": "p130:s2",
+      "German": "In der Scheidung dieser nun, und in der Art, wie man sie, um ihr Verbindungsverhältniss kenntlich zu machen, behandelt, beSteht die Grammatik.",
+      "candidates": {
+        "sol": "Grammar consists in separating these words and treating them in such a way as to make the relations in which they are combined recognisable.",
+        "muse": "Grammar consists in the separation of these parts, then, and in the way in which they are treated in order to make their relation of combination recognizable.",
+        "claude": "Now grammar consists in the separation of these, and in the manner in which they are treated in order to make their relation of connection recognizable."
+      },
+      "English": "Grammar consists in separating these words and treating them in such a way as to make the relations in which they are combined recognizable.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p130:s4",
+      "German": "Denn nur indem man so dem Gange der Natur selbst folgt, erkennt man die besondre Eigenthümlichkeit jeder einzelnen Sprache, da der Typus der Construction und die Scheidung der Redeelemente hauptsächlich die übrigen grammatischen Einzelnheiten bestimmt.",
+      "candidates": {
+        "sol": "For only by following the course of nature itself in this way can we recognise what is distinctive in each language, since the pattern of construction and the division of discourse into its elements are what chiefly determine the remaining particulars of grammar.",
+        "muse": "For only by thus following the course of nature itself does one recognize the particular peculiarity of each individual language, since the type of construction and the separation of the elements of discourse chiefly determine the remaining grammatical details.",
+        "claude": "For only by thus following the course of nature itself does one recognize the distinctive peculiarity of each individual language, since the type of construction and the separation of the elements of discourse chiefly determine the remaining grammatical particulars."
+      },
+      "English": "For only by following the course of nature itself in this way can we recognize what is distinctive in each language, since the pattern of construction and the division of discourse into its elements are what chiefly determine the remaining particulars of grammar.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p131:s3",
+      "German": "Es würde daher ein vergebliches Bemühen seyn, die Grammatik, sey es die allgemeine oder die einer besondren Sprache, auch aus der mühsamsten Aufsuchung aller Wortformen zusammenzutragen, wenn nicht jener allgemeine und ewige Organismus der Sprache dem Geschäfte zur Leitung diente.",
+      "candidates": {
+        "sol": "It would therefore be futile to try to piece together grammar, whether general grammar or the grammar of a particular language, from even the most painstaking search for every word form, unless that universal and eternal organisation of language guided the undertaking.",
+        "muse": "It would therefore be a vain endeavour to compile grammar, whether general grammar or that of a particular language, even from the most laborious searching out of all word-forms, if that general and eternal organism of language did not serve to guide the undertaking.",
+        "claude": "It would therefore be a vain endeavour to gather grammar together, whether general grammar or that of a particular language, even from the most laborious search for all word-forms, if that general and eternal organism of language did not serve to guide the undertaking."
+      },
+      "English": "It would therefore be futile to try to piece together grammar, whether general grammar or the grammar of a particular language, from even the most painstaking search for every word form, unless that universal and eternal organization of language guided the undertaking.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p131:s4",
+      "German": "Dagegen schadet man von einer andren, und noch viel empfindlicheren Seite der Einsicht in den grammatischen Bau, wenn man, die Gränzen jenes Organismus verkennend, den Sprachen allgemeine Gesetze aus Begriffen da aufdringen will, wo nur die besondren geschichtlich erforscht werden können.",
+      "candidates": {
+        "sol": "One can impair insight into grammatical structure from another and far more serious direction, however, by misconstruing the limits of that organisation and attempting to impose general laws derived from concepts where investigation can establish only particular laws by historical means.",
+        "muse": "On the other hand, one harms insight into grammatical structure from another, and still much more sensitive, side if, misrecognizing the limits of that organism, one seeks to impose on languages general laws from concepts where only the particular laws can be historically investigated.",
+        "claude": "On the other hand, one harms insight into grammatical structure from another, and far more sensitive, side when, mistaking the limits of that organism, one seeks to force upon languages general laws from concepts where only the particular laws can be investigated historically."
+      },
+      "English": "One can impair insight into grammatical structure from another and far more serious direction, however, by misconstruing the limits of that organization and attempting to impose general laws derived from concepts where investigation can establish only particular laws by historical means.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p131:s11",
+      "German": "Nur der geschichtliche Weg kann daher wesentlich zur Erkenntniss des Sprachbaues führen, allein die grammatischen Begriffe müssen philosophisch richtig bestimmt und scharf von einander gesondert, die wirklich gemeinsamen, unabänderlich waltenden Gesetze klar erkannt werden.",
+      "candidates": {
+        "sol": "The historical approach alone, therefore, can lead to substantial knowledge of linguistic structure. Yet the grammatical concepts must be correctly defined on philosophical grounds and sharply distinguished from one another, and the truly common laws that govern invariably must be clearly recognised.",
+        "muse": "Only the historical path can therefore lead essentially to knowledge of linguistic structure, but the grammatical concepts must be philosophically correctly determined and sharply separated from one another, and the really common, unalterably prevailing laws clearly recognized.",
+        "claude": "Only the historical path can therefore lead essentially to knowledge of linguistic structure; yet the grammatical concepts must be philosophically correctly determined and sharply separated from one another, and the truly common, unalterably prevailing laws clearly recognized."
+      },
+      "English": "The historical approach alone, therefore, can lead to substantial knowledge of linguistic structure. Yet the grammatical concepts must be correctly defined on philosophical grounds and sharply distinguished from one another, and the truly common laws that govern invariably must be clearly recognized.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p131:s13",
+      "German": "Die Einsicht in das Ganze, und in den Zusammenhang des Organismus einer einzelnen Sprache, noch mehr aber die in das Verhältniss mehrerer zu einander und in die Sprache überhaupt geht darüber unwiederbringlich verloren.",
+      "candidates": {
+        "sol": "In this way one irretrievably loses insight into the whole of an individual language and into the coherence of its organisation, and still more into how several languages are related to one another and into language in general.",
+        "muse": "Insight into the whole, and into the coherence of the organism of an individual language, but still more insight into the relation of several languages to one another and into language in general, is thereby irretrievably lost.",
+        "claude": "Insight into the whole, and into the coherence of the organism of a single language, and still more insight into the relation of several languages to one another and into language in general, is thereby irretrievably lost."
+      },
+      "English": "In this way one irretrievably loses insight into the whole of an individual language and into the coherence of its organization, and still more into how several languages are related to one another and into language in general.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p132:s6",
+      "German": "Es ist zwar organisch, insofern es gesetzmässig und durch den Organismus körperlicher Werkzeuge bedingt ist.",
+      "candidates": {
+        "sol": "It is indeed organic insofar as it is law-governed and conditioned by the organisation of the bodily instruments.",
+        "muse": "It is indeed organic in so far as it is law-governed and conditioned by the organism of bodily instruments.",
+        "claude": "It is indeed organic in so far as it is lawful and conditioned by the organism of bodily instruments."
+      },
+      "English": "It is indeed organic insofar as it is law-governed and conditioned by the organization of the bodily instruments.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p133:s2",
+      "German": "Sie machen den nothwendig philosophischen Theil der Sprache aus, wie von dem Volke, das die vollkommenste aller Sprachen besass, den Griechen, schon sehr früh anerkannt worden ist.",
+      "candidates": {
+        "sol": "They constitute the necessarily philosophical part of language, as was recognised very early by the Greeks, the people who possessed the most perfect of all languages.",
+        "muse": "They constitute the necessarily philosophical part of language, as was already recognized very early by the people that possessed the most perfect of all languages, the Greeks.",
+        "claude": "They constitute the necessarily philosophical part of language, as was recognized very early by the people that possessed the most perfect of all languages, the Greeks."
+      },
+      "English": "They constitute the necessarily philosophical part of language, as was recognized very early by the Greeks, the people who possessed the most perfect of all languages.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p133:s15",
+      "German": "Jede grammatische Form lässt sich, in irgend einer Art sie wiederzugeben, in jeder Sprache nachweisen, wenn es dieser auch an eigner grammatischer Bezeichnung dafür fehlt, und auch den an dieser überhaupt dürftigsten Nationen müssen doch die Formen und Gesetze vorschweben, ohne welche die Redeverbindung gar nicht erkannt werden könnte.",
+      "candidates": {
+        "sol": "Every grammatical form can be identified in every language in some way of rendering it, even if the language lacks a grammatical marker of its own for it. Even peoples whose languages are poorest in such marking must have some sense of the forms and laws without which the combination of discourse could never be recognised.",
+        "muse": "Every grammatical form can be shown, in some way of rendering it, in every language, even if the language lacks a grammatical designation of its own for it, and even the nations poorest in this in general must nevertheless have present before them the forms and laws without which the combination of discourse could not be recognized at all.",
+        "claude": "Every grammatical form can be shown, in some manner of rendering it, in every language, even if that language lacks a grammatical designation of its own for it; and even the nations poorest of all in such designation must nevertheless have before their minds the forms and laws without which the connection of discourse could not be recognized at all."
+      },
+      "English": "Every grammatical form can be identified in every language in some way of rendering it, even if the language lacks a grammatical marker of its own for it. Even peoples whose languages are poorest in such marking must have some sense of the forms and laws without which the combination of discourse could never be recognized.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p134:s2",
+      "German": "Die grammatische Verschiedenheit der Sprachen ist nemlich, wenn man vom Allgemeinen zum Besondren herabsteigt,",
+      "candidates": {
+        "sol": "Grammatical differences among languages, as we descend from the general to the particular, are differences",
+        "muse": "The grammatical difference of languages is namely, if one descends from the general to the particular,",
+        "claude": "The grammatical difference of languages is, namely, when one descends from the general to the particular,"
+      },
+      "English": "Grammatical differences among languages fall into three kinds as we move from the general to the particular.",
+      "reason": "Retain the order of explanatory levels that structures the rest of the division."
+    },
+    {
+      "source_id": "p134:s3",
+      "German": "a. theils eine der idealen Ansicht der grammatischen Verhältnisse,",
+      "candidates": {
+        "sol": "a. partly in the conception of grammatical relations at the level of ideas,",
+        "muse": "a. partly a difference of the ideal view of grammatical relations,",
+        "claude": "a. partly a difference of the ideal view of grammatical relations,"
+      },
+      "English": "First, differences in the ideal view taken of grammatical relations.",
+      "reason": "Keep ideal separate from technical and phonetic levels."
+    },
+    {
+      "source_id": "p134:s4",
+      "German": "b. theils eine der technischen Mittel, dieselben zu bezeichnen,",
+      "candidates": {
+        "sol": "b. partly in the technical means of marking them,",
+        "muse": "b. partly a difference of the technical means of designating them,",
+        "claude": "b. partly a difference of the technical means of designating them,"
+      },
+      "English": "Second, differences in the technical means of designating those relations.",
+      "reason": "The means are distinct from the sounds used."
+    },
+    {
+      "source_id": "p134:s5",
+      "German": "c. theils eine der zu dieser Bezeichnung angewandten Laute.",
+      "candidates": {
+        "sol": "c. partly in the sounds used for this marking.",
+        "muse": "c. partly a difference of the sounds employed for this designation.",
+        "claude": "c. partly a difference of the sounds employed for this designation."
+      },
+      "English": "Third, differences in the sounds employed for that designation.",
+      "reason": "Preserve the subordinate role of the particular sounds in this enumeration."
+    },
+    {
+      "source_id": "p136:s4",
+      "German": "Der Grund der Schwierigkeit liegt aber hauptsächlich darin, dass hier nicht Form von Materie, sondern Form von Form, die des Denkens, welche der Sprache gleich unentbehrlich ist, von der ihr eigenthümlichen gesondert werden muss.",
+      "candidates": {
+        "sol": "The difficulty arises chiefly because what must be separated here is form from form, rather than form from matter. The form of thinking, equally indispensable to language, must be distinguished from the form peculiar to language itself.",
+        "muse": "The ground of the difficulty, however, lies chiefly in the fact that here not form from matter, but form from form — the form of thinking, which is equally indispensable to language — must be separated from the form peculiar to language.",
+        "claude": "The ground of the difficulty, however, lies chiefly in this, that here it is not form that must be separated from matter, but form from form: the form of thinking, which is equally indispensable to language, from the form peculiar to language."
+      },
+      "English": "The difficulty lies chiefly in the fact that we have to distinguish one form from another. The form of thinking, equally indispensable to language, has to be distinguished from the form peculiar to language itself. It is a further distinction beyond that of form and matter.",
+      "reason": "Maintain the contrast concerned here and its prerequisites."
+    },
+    {
+      "source_id": "p136:s5",
+      "German": "Unter Form kann man nur Gesetz, Richtung, Verfahrungsweise verstehen.",
+      "candidates": {
+        "sol": "By form one can mean only law, direction or mode of proceeding.",
+        "muse": "By form one can understand only law, direction, mode of procedure.",
+        "claude": "By form one can understand only law, direction, mode of procedure."
+      },
+      "English": "By *form* we can mean only law, direction and manner of proceeding.",
+      "reason": "Retain the three connotations in the local stipulation."
+    },
+    {
+      "source_id": "p136:s7",
+      "German": "Die Sprache ist die Vollendung, das Complement des Denkens, aber zugleich ein Mittel, den Gedanken, zur Mittheilung an andre und zur Rückwirkung auf das Subject, aus sich heraus und sich gegenüber zu stellen.",
+      "candidates": {
+        "sol": "Language is the completion, the complement of thinking, and at the same time a means of bringing thought out of the subject and setting it before the subject, so that it may be communicated to others and act back upon the subject.",
+        "muse": "Language is the completion, the complement, of thinking, but at the same time a means of setting thought out of itself and over against itself, for communication to others and for reaction upon the subject.",
+        "claude": "Language is the completion, the complement, of thinking, but at the same time a means of setting the thought outside oneself and over against oneself, for communication to others and for reaction upon the subject."
+      },
+      "English": "Language completes thinking. At the same time it is a means of putting a thought outside oneself and facing it, both to communicate it to others and to let it act back on the subject.",
+      "reason": "Preserve completion, outward positioning and reciprocal effect as different functions."
+    },
+    {
+      "source_id": "p136:s8",
+      "German": "Darum liegt die Form des vollendeten Denkens in ihr, allein auch noch eine andre, ihr mehr eigenthümliche, nicht sowohl das Wesen des Gedanken, als das Symbol, in welches die Sprache den Gedanken fasst, angehende.",
+      "candidates": {
+        "sol": "Language therefore contains the form of completed thinking, but also another form, more peculiar to itself, which concerns less the essence of thought than the symbol in which language embodies it.",
+        "muse": "Therefore the form of completed thinking lies in it, but also another form, more peculiar to it, concerning not so much the essence of thought as the symbol into which language takes up thought.",
+        "claude": "Therefore the form of completed thinking lies in it, but also yet another form, more peculiar to it, which concerns not so much the essence of the thought as the symbol into which language casts the thought."
+      },
+      "English": "Language therefore contains the form of completed thinking. It also contains another form, more peculiar to language itself, which concerns the symbol into which language shapes thought more than the essence of the thought.",
+      "reason": "Preserve the relative scope of nicht sowohl … als and the medium’s contribution."
+    },
+    {
+      "source_id": "p136:s17",
+      "German": "Dies ist beiden, in der Sprache vorhandenen Formen gemeinsam, allein diese beiden Formen unterscheiden sich in der Bildung eines Ganzen darin, dass die Gedankenform zur Einheit des Satzes, des einfachen und zusammengesetzten, die Sprachform zur Einheit der Periode strebt.",
+      "candidates": {
+        "sol": "This is common to both forms present in language. But in forming a whole the two differ in that the form of thought strives towards the unity of the sentence, whether simple or compound, while linguistic form strives towards the unity of the period.",
+        "muse": "This is common to both forms present in language, but these two forms differ in the formation of a whole in that the form of thought strives towards the unity of the sentence, simple and compound, and the form of language towards the unity of the period.",
+        "claude": "This is common to both of the forms present in language; but these two forms differ in the formation of a whole in that the form of thought strives towards the unity of the sentence, simple and compound, and the linguistic form towards the unity of the period."
+      },
+      "English": "This is common to both forms present in language. But they differ in the whole towards which each tends. The form of thought tends towards the unity of the sentence, simple or compound. The form of language tends towards the unity of the period.",
+      "reason": "Retain the distinct principles of unity, including both possibilities for Satz."
+    },
+    {
+      "source_id": "p136:s18",
+      "German": "In dem Satze ist das Princip der Einheit bloss das Gedankenverhältniss seiner Theile, in der Periode treten zu diesem, mit beständiger Rücksicht auf Verständlichkeit und Aussage, noch die Verhältnisse der Sprache hinzu, sowohl insofern sie überhaupt Versinnlichung des Gedanken, als insofern sie ein bestimmt geregeltes und beschränktes Organ ist.",
+      "candidates": {
+        "sol": "In the sentence the principle of unity is solely the relation of its parts in thought. In the period the relations proper to language are added, with constant regard for intelligibility and what is being stated, both insofar as language gives thought perceptible form at all and insofar as it is an instrument subject to definite rules and limits.",
+        "muse": "In the sentence the principle of unity is merely the thought-relation of its parts; in the period, with constant regard to intelligibility and enunciation, the relations of language are added to this, both in so far as language is in general the making-sensible of thought and in so far as it is a determinately regulated and limited organ.",
+        "claude": "In the sentence the principle of unity is merely the thought-relation of its parts; in the period there are added to this, with constant regard to intelligibility and statement, the relations of language as well, both in so far as language is in general a rendering sensible of thought and in so far as it is a determinately regulated and limited organ."
+      },
+      "English": "In the sentence the principle of unity consists solely in the relations of thought among its parts. In the period the relations of language are added, with constant regard for intelligibility and utterance. This applies both to language as the embodiment of thought in sensible form and to language as a definitely regulated and limited organ.",
+      "reason": "Separate logical relations among parts from the added conditions of utterance and particular realization."
+    },
+    {
+      "source_id": "p137:s1",
+      "German": "Die Periode also, in welcher sich die Gedanken- und Sprachform vereinen, ist das Ganze, welches die Grammatik erstrebt; und das Gerippe ihres Baus, verbunden mit dem Zuschnitt der einzelnen grammatischen Theile um in denselben zu passen, ist die grammatische Form der Sprache, in welcher die Verschiedenheit der grammatischen Ansicht ruht.",
+      "candidates": {
+        "sol": "The period, then, in which the form of thought and linguistic form unite, is the whole towards which grammar strives. The framework of its structure, together with the shaping of the individual grammatical parts to fit into it, constitutes the grammatical form of a language, in which differences of grammatical conception reside.",
+        "muse": "The period, then, in which the form of thought and the form of language unite, is the whole towards which grammar strives; and the skeleton of its structure, combined with the cast of the individual grammatical parts so as to fit into it, is the grammatical form of the language, in which the diversity of grammatical view rests.",
+        "claude": "The period, therefore, in which the form of thought and the linguistic form unite, is the whole towards which grammar strives; and the skeleton of its structure, combined with the cut of the individual grammatical parts so as to fit into that structure, is the grammatical form of the language, in which the diversity of grammatical view resides."
+      },
+      "English": "The period, then, unites the form of thought and the form of language and is the whole at which grammar aims. Its structural framework, together with the shaping of the individual grammatical parts to fit it, constitutes the grammatical form of the language. In that form lies the distinctiveness of its grammatical view.",
+      "reason": "Keep the framework and its fitted parts together and the object of grammar distinct from an inventory of forms."
+    },
+    {
+      "source_id": "p138:s3",
+      "German": "Nur das Letztere ist die grammatische Ansicht; mit völlig klarem Bewusstseyn gehört dieselbe nur dem grammatisch Gebildeten an, aber wenn das Verbum in einer Sprache eine bestimmte, sich immer, von allen andern Redetheilen unterschieden ankündigende Form hat, so ist diese Ansicht, als Sprachorganismus, der Nation eigen, man mag die Geisteseigenthümlichkeit dieser nun als Erfinderin, oder als Wirkung der Sprache, oder als beides zugleich ansehen.",
+      "candidates": {
+        "sol": "Only the latter is the grammatical conception. Only those trained in grammar entertain it with perfectly clear awareness, but if the verb in a language has a definite form that always announces itself as distinct from every other part of speech, this conception belongs to the people as part of the organisation of their language, whether one regards their distinctive cast of mind as the inventor of the language, as its effect, or as both at once.",
+        "muse": "Only the latter is the grammatical view; with completely clear consciousness it belongs only to the grammatically cultivated person, but if the verb in a language has a determinate form, always announcing itself as distinguished from all other parts of speech, then this view, as the organism of the language, is proper to the nation, whether one regards the mental peculiarity of the nation as its inventress, or as an effect of the language, or as both at once.",
+        "claude": "Only the latter is the grammatical view; with fully clear consciousness it belongs only to the grammatically educated, but if in a language the verb has a determinate form that always announces itself as distinct from all other parts of speech, then this view, as linguistic organism, belongs to the nation, whether one regards the nation's peculiarity of mind as the inventor of the language, or as its effect, or as both at once."
+      },
+      "English": "Only the latter is the grammatical conception. Only those trained in grammar entertain it with perfectly clear awareness, but if the verb in a language has a definite form that always announces itself as distinct from every other part of speech, this conception belongs to the people as part of the organization of their language, whether one regards their distinctive cast of mind as the inventor of the language, as its effect, or as both at once.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "note:guarani-grammar",
+      "German": "Arte de la lengua Guarani por el P. Antonio Ruiz. p. 2.",
+      "candidates": {
+        "sol": "*Arte de la lengua Guarani* [*Grammar of the Guarani Language*], by Father Antonio Ruiz, p. 2.",
+        "muse": "*Arte de la lengua Guarani* by P. Antonio Ruiz, p. 2.",
+        "claude": "*Arte de la lengua Guarani* by Father Antonio Ruiz, p. 2."
+      },
+      "English": "*Arte de la lengua Guarani por el P. Antonio Ruiz*, p. 2.",
+      "reason": "Translate the complete note. Apply the attribution label in display metadata and preserve the checked historical forms and quotation distinctions."
+    },
+    {
+      "source_id": "note:named-ships",
+      "German": "Bekanntlich geschieht dies auch dann, wann ein Kriegs- oder andres Schiff einen Mannsnamen: Herkules, Lord Nelson u. s. w. führt.",
+      "candidates": {
+        "sol": "As is well known, this happens even when a warship or other vessel bears a man’s name, such as *Herkules*, *Lord Nelson*, and so on.",
+        "muse": "As is well known, this happens also when a warship or other ship bears a man's name: *Herkules*, *Lord Nelson*, and so on.",
+        "claude": "As is well known, this also happens when a warship or other ship bears a man's name: Herkules, Lord Nelson, and so on."
+      },
+      "English": "As is well known, this also happens when a warship or other vessel bears a man’s name, such as *Hercules*, *Lord Nelson*, and so on.",
+      "reason": "Translate the complete note. Apply the attribution label in display metadata and preserve the checked historical forms and quotation distinctions."
+    },
+    {
+      "source_id": "p139:s7",
+      "German": "Indem sie aber die Wirklichkeit symbolisirt, die Rede ein Bild der Gegenstände und Vorgänge ist, die sie betrifft, wirkt die Anschauung der Welt auf sie; was in der Wirklichkeit den Sinn am meisten anregt, wird leicht in sie übergetragen.",
+      "candidates": {
+        "sol": "But insofar as language symbolises reality, and discourse is an image of the objects and events with which it deals, our perception of the world acts upon language. Whatever in reality most strongly stirs the senses is readily carried over into it.",
+        "muse": "But in that language symbolizes reality, and discourse is an image of the objects and processes which it concerns, the intuition of the world acts upon it; what in reality most stimulates the sense is easily transferred into it.",
+        "claude": "But in that language symbolizes reality, in that discourse is an image of the objects and events which it concerns, the intuition of the world acts upon it; what in reality most stirs the sense is readily carried over into it."
+      },
+      "English": "But insofar as language symbolizes reality, and discourse is an image of the objects and events with which it deals, our perception of the world acts upon language. Whatever in reality most strongly stirs the senses is readily carried over into it.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "note:form-deletion",
+      "German": "Nach „Form“ gestrichen: „bleiben für ihre Bildung nicht gleichgültig“.",
+      "candidates": {
+        "sol": "Deleted after “form” (*Form*): “are not immaterial to its formation”.",
+        "muse": "Deleted after “*Form*” [‘form’]: “do not remain indifferent for its formation”.",
+        "claude": "After *Form* ('form'), deleted: \"do not remain a matter of indifference for its formation\"."
+      },
+      "English": "After *Form*, the editor reports the deletion of “are not without influence on its formation.”",
+      "reason": "Translate the complete note. Apply the attribution label in display metadata and preserve the checked historical forms and quotation distinctions."
+    },
+    {
+      "source_id": "p140:s1",
+      "German": "Wenn man eine Periode in Gedanken ihres Inhalts entkleidet, und bloss die Zusammenfügung ihrer Theile, und die Kenntlichkeit der Bestimmung eines jeden in derselben im Auge behält, so gewinnt man die grammatische Ansicht ihres Baues.",
+      "candidates": {
+        "sol": "If we mentally strip a period of its content and keep in view only how its parts are fitted together and how recognisable the function of each is within it, we arrive at a grammatical conception of its structure.",
+        "muse": "If in thought one strips a period of its content, and keeps in view merely the joining together of its parts and the recognizability of the determination of each part in it, one gains the grammatical view of its structure.",
+        "claude": "If one strips a period in thought of its content and keeps in view merely the joining together of its parts and the recognizability of the role appointed to each within it, one gains the grammatical view of its structure."
+      },
+      "English": "If we mentally strip a period of its content and keep in view only how its parts are fitted together and how recognizable the function of each is within it, we arrive at a grammatical conception of its structure.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p140:s10",
+      "German": "Wenn nun in diesem grammatischen Bau die Sprache überall und ausschliessend die End- und wirkende Ursach, wenn nichts durch den Gedanken zu Ergänzendes, entblösst von Sprache, darin vorhanden, wenn die grammatische Bezeichnung nirgends aus Rücksichten auf das Bezeichnete, die nicht zugleich Rücksichten auf die reine und blosse Fügung der Rede werden, geschieht, oder je mehr oder minder dies der Fall ist, so erkennt man darin mehr oder minder die reine Sprachform, und kann sie durch alles der Sprache Eigenthümliche von dem blossen Gedankengerippe unterscheiden.",
+      "candidates": {
+        "sol": "If language is everywhere and exclusively the final and efficient cause in this grammatical structure, if it contains nothing bare of language that thought must supply, and if grammatical marking is nowhere governed by considerations about what is marked that do not at the same time become considerations about the sheer arrangement of discourse, then, to the extent that these conditions are met, we recognise pure linguistic form in the structure. We can distinguish it from the mere framework of thought by everything peculiar to language.",
+        "muse": "If now in this grammatical structure language is everywhere and exclusively the final and efficient cause, if nothing to be supplemented by thought, bare of language, is present in it, if grammatical designation nowhere takes place out of regard for what is designated which does not at the same time become regard for the pure and mere joining of discourse — or the more or less this is the case — one recognizes therein more or less the pure form of language, and can distinguish it by everything peculiar to language from the mere skeleton of thought.",
+        "claude": "If, now, in this grammatical structure language is everywhere and exclusively the final and the efficient cause, if nothing that is to be supplied by thought, bare of language, is present in it, if grammatical designation nowhere takes place out of considerations for what is designated that do not at the same time become considerations for the pure and mere construction of discourse, or according as this is more or less the case, then one recognizes in it, more or less, the pure linguistic form, and can distinguish it, by everything peculiar to language, from the mere skeleton of thought."
+      },
+      "English": "If language is everywhere and exclusively the final and efficient cause in this grammatical structure, if it contains nothing bare of language that thought must supply, and if grammatical marking is nowhere governed by considerations about what is marked that do not at the same time become considerations about the sheer arrangement of discourse, then, to the extent that these conditions are met, we recognize pure linguistic form in the structure. We can distinguish it from the mere framework of thought by everything peculiar to language.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p142:s6",
+      "German": "Es fragt sich also, unter welchen Umständen kann man behaupten, dass Grammatik wirklich in der Sprache vorhanden ist ? woran lässt sich die Gegenwart der Grammatik in der Sprache erkennen? und ist die Grammatik schon darum nothwendig in der Sprache, weil sie der Redende in sich trägt, und beruht mithin jener ganze Unterschied auf einer unnützen Spitzfindigkeit?",
+      "candidates": {
+        "sol": "Under what circumstances, then, can we maintain that grammar is actually present in a language? How can its presence there be recognised? Is grammar necessarily in the language simply because the speaker carries it within, so that the whole distinction rests on an idle subtlety?",
+        "muse": "The question is therefore: under what circumstances can one assert that grammar is really present in the language? By what is the presence of grammar in the language to be recognized? And is grammar necessarily in the language already for the reason that the speaker carries it in himself, and does that whole distinction consequently rest on a useless subtlety?",
+        "claude": "The question therefore is: under what circumstances can one assert that grammar is really present in the language? By what can the presence of grammar in the language be recognized? And is grammar necessarily in the language for the mere reason that the speaker carries it within himself, and does that whole distinction therefore rest on a useless subtlety?"
+      },
+      "English": "Under what circumstances, then, can we maintain that grammar is actually present in a language? How can its presence there be recognized? Is grammar necessarily in the language simply because the speaker carries it within, so that the whole distinction rests on an idle subtlety?",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p143:s2",
+      "German": "Die Redensarten aedis Junonis detecta, senatusconsultum factum, ut u. s. f. erfordern zu ihrer Vollständigkeit das Hinzudenken des Verbum: seyn. in Sprachen ohne Casusbeugung, oder mit unvollkommener, sich nicht bestimmt unterscheidender, muss das in der Rede gemeinte grammatische Verhältniss hinzugedacht werden, da die Sprache es in ihren Lauten nicht anzeigt.",
+      "candidates": {
+        "sol": "Expressions such as *aedis Junonis detecta* ‘Juno’s temple unroofed’ and *senatusconsultum factum, ut* ‘a decree of the Senate made that …’ require the verb *to be* to be supplied in thought to complete them. In languages without case inflection, or with imperfect case inflection whose forms are insufficiently distinct, the grammatical relation intended in the utterance must be supplied in thought, since the language gives no indication of it in its sounds.",
+        "muse": "The phrases *aedis Junonis detecta*, *senatusconsultum factum, ut* and so forth require for their completeness the supplying in thought of the verb *be*; in languages without case-inflexion, or with imperfect case-inflexion that does not distinguish definitely, the grammatical relation meant in the discourse must be supplied in thought, since the language does not indicate it in its sounds.",
+        "claude": "The phrases *aedis Junonis detecta*, *senatusconsultum factum, ut*, and so on, require for their completeness that the verb *to be* be supplied in thought. In languages without case inflection, or with an imperfect one that does not definitely differentiate itself, the grammatical relation meant in the discourse must be supplied in thought, since the language does not indicate it in its sounds."
+      },
+      "English": "Expressions such as *aedis Junonis detecta* and *senatusconsultum factum, ut* require us to supply the verb *to be* in thought to complete them.",
+      "reason": "Retain the cited elliptical word sequences intact."
+    },
+    {
+      "source_id": "p143:s3",
+      "German": "Es liegt also hierin ein deutlicher Unterschied in den Redensarten the man's head, und I saw the man, so wie die Sonne weicht den Wolken und die Wolke röthet die Sonne.",
+      "candidates": {
+        "sol": "In this respect there is a clear difference between *the man's head* and *I saw the man*, as there is between *die Sonne weicht den Wolken* ‘the sun gives way to the clouds’ and *die Wolke röthet die Sonne* ‘the cloud reddens the sun’.",
+        "muse": "Herein there is therefore a clear difference in the phrases *the man’s head* and *I saw the man*, as also *die Sonne weicht den Wolken* ‘the sun yields to the clouds’ and *die Wolke röthet die Sonne* ‘the cloud reddens the sun’.",
+        "claude": "In this respect, then, there is a clear difference between the phrases *the man's head* and *I saw the man*, as likewise between *die Sonne weicht den Wolken* ('the sun gives way to the clouds') and *die Wolke röthet die Sonne* ('the cloud reddens the sun')."
+      },
+      "English": "There is, then, a clear difference in this respect between *the man’s head* and *I saw the man*, and likewise between *die Sonne weicht den Wolken* ‘the sun yields to the clouds’ and *die Wolke röthet die Sonne* ‘the cloud reddens the sun’.",
+      "reason": "Retain the German and English morphology as examples rather than replacing the German with glosses alone."
+    },
+    {
+      "source_id": "p143:s5",
+      "German": "Aus diesem richtigen grammatischen Gefühl entsteht es, dass im Sanskrit zu Praepositionen gewordene, oder als solche gebrauchte Substantiva häufig in eine Casusbeugung endigen, agrê, vor, eigentlich an der Spitze, antarê und antarâ, zwischen, eigentlich in oder vermittelst des Zwischenraums, ṛitê, ausser, eigentlich im Ausnehmen.",
+      "candidates": {
+        "sol": "This sound grammatical feeling explains why Sanskrit nouns that have become prepositions or are used as such often end in a case inflection. *Agrê* means ‘before’, literally ‘at the tip’, *antarê* and *antarâ* mean ‘between’, literally ‘in or by means of the intervening space’, and *ṛitê* means ‘except’, literally ‘in taking out’.",
+        "muse": "From this correct grammatical feeling it arises that in Sanskrit substantives that have become prepositions, or are used as such, often end in a case-inflexion: *agrê*, ‘before’, properly ‘at the tip’; *antarê* and *antarâ*, ‘between’, properly ‘in’ or ‘by means of the intermediate space’; *ṛitê*, ‘except’, properly ‘in excepting’.",
+        "claude": "It is from this correct grammatical feeling that, in Sanskrit, substantives which have become prepositions, or are used as such, frequently end in a case inflection: *agrê*, 'before', properly 'at the head'; *antarê* and *antarâ*, 'between', properly 'in' or 'by means of the intervening space'; *ṛitê*, 'except', properly 'in the excepting'."
+      },
+      "English": "This sound grammatical feeling accounts for the fact that Sanskrit nouns which have become or are used as prepositions often end in a case inflection. Examples are *agrê* ‘before’, literally ‘at the tip’; *antarê* and *antarâ* ‘between’, literally ‘in or by means of the intervening space’; and *ṛitê* ‘except’, literally ‘in the act of excepting’.",
+      "reason": "Retain historical cited forms and distinguish ordinary use from the gloss of the originating form."
+    },
+    {
+      "source_id": "p143:s9",
+      "German": "Bisweilen geschieht diese Hinzufügung ausdrücklich, wie in dem Spanischen a las espaldas de la casa, enfrente.",
+      "candidates": {
+        "sol": "Sometimes this addition is made explicitly, as in Spanish *a las espaldas de la casa* ‘at the back of the house’ and *enfrente* ‘opposite’.",
+        "muse": "Sometimes this addition takes place expressly, as in the Spanish *a las espaldas de la casa*, *enfrente*.",
+        "claude": "Sometimes this addition is made explicitly, as in the Spanish *a las espaldas de la casa*, *enfrente*."
+      },
+      "English": "Sometimes the addition is explicit, as in Spanish *a las espaldas de la casa* ‘behind the house’ and *enfrente* ‘in front’.",
+      "reason": "Retain the forms as cited. Added glosses explain their uses in English."
+    },
+    {
+      "source_id": "p143:s12",
+      "German": "Wenn also Chinesisch ’oû tsiâng wén tchí, ich bald frage ihn, für das einfache ich werde ihn fragen steht, so muss aus dem Ortsadverbium der Begriff der Zukunft genommen, und in das Verbum hineingedacht werden.",
+      "candidates": {
+        "sol": "Thus, when Chinese *’oû tsiâng wén tchí*, ‘I soon ask him’, stands for the simple ‘I shall ask him’, the concept of futurity must be taken from the adverb of place and supplied in thought as part of the verb.",
+        "muse": "If therefore in Chinese *’oû tsiâng wén tchí*, ‘I soon ask him’, stands for the simple ‘I shall ask him’, the concept of the future must be taken from the adverb of place and thought into the verb.",
+        "claude": "Thus when in Chinese *’oû tsiâng wén tchí*, 'I soon ask him', stands for the simple 'I shall ask him', the concept of the future must be taken from the adverb of place and thought into the verb."
+      },
+      "English": "Thus when the Chinese *’oû tsiâng wén tchí*, ‘I soon ask him’, stands for the simple ‘I shall ask him’, the concept of the future has to be taken from the adverb of place and supplied to the verb in thought.",
+      "reason": "Preserve Ortsadverbium. The printed label and temporal gloss are made visible together."
+    },
+    {
+      "source_id": "p145:s1",
+      "German": "Denn als unentbehrliches Hülfsmittel zum Verständniss, zur Erkennung der Redeverbindung, lässt sich die eigentliche grammatische Form auf mehr als Eine Weise ersetzen, vermittelst eingeführter bestimmter Stellung der Wörter, vermittelst des aus der materiellen Bedeutung hervorgehenden Zusammenhanges des Sinnes, vermittelst der Bezeichnung der grammatischen Verhältnisse durch Sachbegriffe, aus welchen, mit grösserer oder geringerer Klarheit, der Redende nur den Begriff des Verhältnisses herausnimmt, und mit dem Grundbegriff vereinigt.",
+      "candidates": {
+        "sol": "For as an indispensable aid to comprehension, to recognising how discourse is connected, grammatical form proper can be replaced in more than one way. Its place can be taken by established word order, by the coherence of sense arising from the substantive meanings, or by marking grammatical relations through substantive concepts, from which the speaker extracts, with greater or lesser clarity, only the concept of the relation and combines it with the basic concept.",
+        "muse": "For as an indispensable auxiliary to understanding, to the recognition of discourse-connection, grammatical form proper can be replaced in more than one way: by means of an introduced definite position of the words, by means of the coherence of sense arising from the material meaning, by means of the designation of grammatical relations through concepts of things, from which, with greater or lesser clearness, the speaker extracts only the concept of the relation and unites it with the fundamental concept.",
+        "claude": "For as an indispensable aid to comprehension, to recognizing the connection of discourse, grammatical form proper can be replaced in more than one way: by means of an established fixed position of the words; by means of the coherence of sense that arises from the material meaning; by means of the designation of the grammatical relations by concepts of things, from which the speaker, with greater or lesser clarity, extracts only the concept of the relation and unites it with the basic concept."
+      },
+      "English": "For as an indispensable aid to comprehension, to recognizing how discourse is connected, grammatical form proper can be replaced in more than one way. Its place can be taken by established word order, by the coherence of sense arising from the substantive meanings, or by marking grammatical relations through substantive concepts, from which the speaker extracts, with greater or lesser clarity, only the concept of the relation and combines it with the basic concept.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p145:s4",
+      "German": "Die subjective Wichtigkeit dieser Einwirkung kann nicht leicht jemand verkennen.",
+      "candidates": {
+        "sol": "One can hardly fail to recognise the importance of this effect for the thinking subject.",
+        "muse": "The subjective importance of this influence can hardly be misconceived by anyone.",
+        "claude": "No one can easily fail to recognize the subjective importance of this influence."
+      },
+      "English": "One can hardly fail to recognize the importance of this effect for the thinking subject.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "note:chinese-letter-26",
+      "German": "Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat. p. 26.",
+      "candidates": {
+        "sol": "*Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat* (*Letter to Monsieur Abel Remusat on the Genius of the Chinese Language*), p. 26.",
+        "muse": "*Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat*. p. 26.",
+        "claude": "*Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat*, p. 26."
+      },
+      "English": "*Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat*, p. 26.",
+      "reason": "Translate the complete note. Apply the attribution label in display metadata and preserve the checked historical forms and quotation distinctions."
+    },
+    {
+      "source_id": "note:collected-270",
+      "German": "Vgl. oben S. 270.",
+      "candidates": {
+        "sol": "Compare p. 270 above.",
+        "muse": "Cf. above, p. 270.",
+        "claude": "Cf. above, p. 270."
+      },
+      "English": "Compare above, p. 270 of this volume. The callout is attached to p. 26 in Humboldt’s citation.",
+      "reason": "Translate the complete note. Apply the attribution label in display metadata and preserve the checked historical forms and quotation distinctions."
+    },
+    {
+      "source_id": "p147:s5",
+      "German": "Ich verstehe daher unter grammatischer Form hier eine so feste und reine Andeutung des grammatischen Verhältnisses in dem vernehmbaren Theile der Sprache selbst, dass das angedeutete grammatische Verhältniss darin bestimmt erkannt wird, und die Art der Andeutung gar nicht für eine Begriffsbezeichnung genommen werden kann, sondern unmittelbar durch sich selbst den Unterschied zwischen Begriffs- und Verhältnissbezeichnung offenbar macht.",
+      "candidates": {
+        "sol": "By grammatical form, then, I mean here an indication of a grammatical relation in the audible part of language itself that is so fixed and pure that the relation it indicates can be recognised with certainty in it. The manner of indication cannot possibly be taken for the designation of a concept and of itself immediately reveals the difference between designating a concept and marking a relation.",
+        "muse": "I therefore understand here by grammatical form so firm and pure an indication of the grammatical relation in the audible part of language itself that the grammatical relation indicated is definitely recognized therein, and the kind of indication cannot at all be taken for a designation of a concept, but immediately through itself makes manifest the distinction between concept-designation and relation-designation.",
+        "claude": "By grammatical form I therefore understand here an indication of the grammatical relation, in the audible part of the language itself, so firm and pure that the grammatical relation indicated is definitely recognized in it, and that the manner of indication cannot be taken for the designation of a concept at all, but immediately by itself makes manifest the distinction between the designation of concepts and the designation of relations."
+      },
+      "English": "By *grammatical form* here, then, I mean an indication of the grammatical relation in the audible part of language itself that is so fixed and pure that one clearly recognizes the indicated relation in it. The way it indicates the relation cannot be taken for the designation of a concept. It immediately makes the difference between designating a concept and designating a relation manifest in its own right.",
+      "reason": "The earlier pilot uses the same structural contrast. Do not limit genuine indication to inflection or turn audible into visible."
+    },
+    {
+      "source_id": "p147:s7",
+      "German": "Nehme ich nun den Fall an, dass eine solche Andeutung einer grammatischen Form, wie die eben beschriebene, in einer Sprache ganz fehlt, oder nicht formal, sondern durch einen Sachbegriff geschieht, so wird sie darum dennoch in die Sprache hineingetragen, und wirkt also auch wieder aus der Sprache auf die Seele zurück.",
+      "candidates": {
+        "sol": "Suppose now that the kind of indication of a grammatical form just described is entirely absent from a language, or that the form is indicated through a substantive concept instead of being marked formally. The form is still brought into the language and so acts back on the mind through the language in turn.",
+        "muse": "If I now assume the case that such an indication of a grammatical form as that just described is wholly lacking in a language, or takes place not formally but through a concept of a thing, it is nevertheless carried into the language for that reason, and thus also reacts again from language upon the soul.",
+        "claude": "Now if I suppose the case that such an indication of a grammatical form as that just described is wholly lacking in a language, or is effected not formally but by the concept of a thing, the form is nonetheless carried into the language, and so also acts back out of the language upon the soul."
+      },
+      "English": "Now suppose that such an indication of grammatical form is wholly lacking in a language, or that it is supplied through a substantive concept, without formal expression. The grammatical form is still brought into the language and so acts back from the language upon the soul.",
+      "reason": "The pilot supplies the form as antecedent of sie. The indication is grammatically possible and that ambiguity is retained in a note. Seele is soul alongside the prevailing Geist/mind distinction in this division."
+    },
+    {
+      "source_id": "note:chinese-letter-22",
+      "German": "Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat. p. 22. 98.",
+      "candidates": {
+        "sol": "*Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat* (*Letter to Monsieur Abel Remusat on the Genius of the Chinese Language*), pp. 22 and 98.",
+        "muse": "*Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat*. p. 22. 98.",
+        "claude": "*Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat*, pp. 22, 98."
+      },
+      "English": "*Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat*, p. 22. 98.",
+      "reason": "Translate the complete note. Apply the attribution label in display metadata and preserve the checked historical forms and quotation distinctions."
+    },
+    {
+      "source_id": "note:collected-268",
+      "German": "Vgl. oben S. 268.",
+      "candidates": {
+        "sol": "Compare p. 268 above.",
+        "muse": "Cf. above, p. 268.",
+        "claude": "Cf. above, p. 268."
+      },
+      "English": "Compare above, p. 268 of this volume. The callout is attached to p. 22 in Humboldt’s citation.",
+      "reason": "Translate the complete note. Apply the attribution label in display metadata and preserve the checked historical forms and quotation distinctions."
+    },
+    {
+      "source_id": "p148:s2",
+      "German": "Der Sprechende legt immer den Begriff der grammatischen Verhältnisse in die Sprache hinein, aber die Sprache ist nicht immer auf den reinen und vollständigen Ausdruck derselben organisirt.",
+      "candidates": {
+        "sol": "The speaker always puts the concept of grammatical relations into the language, but the language is not always organised for their pure and complete expression.",
+        "muse": "The speaker always lays the concept of the grammatical relations into language, but language is not always organized for the pure and complete expression of them.",
+        "claude": "The speaker always puts the concept of the grammatical relations into the language, but the language is not always organized for their pure and complete expression."
+      },
+      "English": "The speaker always puts the concept of grammatical relations into the language, but the language is not always organized for their pure and complete expression.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p148:s4",
+      "German": "Denn da die grammatische Organisation des Denkens in allen Menschen dieselbe ist, so würde der grammatische Unterschied der Sprachen bloss auf die Verschiedenheit der Beugungslaute zurückgebracht.",
+      "candidates": {
+        "sol": "For since the grammatical organisation of thought is the same in all human beings, grammatical differences between languages would be reduced to differences in the sounds used for inflection.",
+        "muse": "For since the grammatical organization of thinking is the same in all men, the grammatical difference of languages would be reduced merely to the diversity of the inflexional sounds.",
+        "claude": "For since the grammatical organization of thinking is the same in all human beings, the grammatical difference of languages would be reduced merely to the diversity of the inflectional sounds."
+      },
+      "English": "For since the grammatical organization of thought is the same in all human beings, grammatical differences between languages would be reduced to differences in the sounds used for inflection.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p148:s12",
+      "German": "Es ist ein durchaus unglücklicher Gedanke, und es beweist, dass man die lebendige Individualität der Sprache gänzlich verkennt, wenn man die Sprachen in gewisse feste Classen einzuzwängen versucht.",
+      "candidates": {
+        "sol": "Trying to force languages into fixed classes is a thoroughly ill-judged idea and shows a complete failure to recognise the living individuality of language.",
+        "muse": "It is an altogether unfortunate idea, and it proves that one wholly misconceives the living individuality of language, if one attempts to force languages into certain fixed classes.",
+        "claude": "It is a thoroughly unfortunate idea, and it proves that one wholly misjudges the living individuality of language, to try to force languages into certain fixed classes."
+      },
+      "English": "Trying to force languages into fixed classes is a thoroughly ill-judged idea and shows a complete failure to recognize the living individuality of language.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p149:s1",
+      "German": "Ist nun der Unterschied zwischen der in die Sprache gelegten und der in ihr vorhandnen Grammatik festgestellt, so kommt es ferner darauf an, zu untersuchen, da die Sprache doch immer zur Auffindung der Redeverbindung und mithin zur Erkennung der grammatischen Verhältnisse mithelfen muss, inwieweit sie dies thut?",
+      "candidates": {
+        "sol": "Once the distinction between grammar supplied to a language and grammar present in it has been established, we must pursue a further question. Since the language itself must always help us discern the connection of discourse and thereby recognise grammatical relations, how far does it do so?",
+        "muse": "If the distinction between the grammar laid into language and that present in it is now established, the further task is to inquire, since language must after all always help towards finding the connection of discourse and consequently towards recognizing the grammatical relations, to what extent it does so.",
+        "claude": "Now once the distinction between the grammar put into the language and the grammar present in it has been established, the further task is to investigate — since the language must after all always help in finding the connection of discourse, and hence in recognizing the grammatical relations — how far it does this."
+      },
+      "English": "Once the distinction between grammar supplied to a language and grammar present in it has been established, we must pursue a further question. Since the language itself must always help us discern the connection of discourse and thereby recognize grammatical relations, how far does it do so?",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p149:s6",
+      "German": "Sein Geschäft ist es, die Sprachen nach allen ihren Eigenthümlichkeiten, auch unabhängig von dem Einfluss derselben auf den Geist, zu charakterisiren, und auf diesem Wege ist nun natürlich dasjenige das erste, was die Existenz selbst der Grammatik in der Sprache feststellt, oder zweifelhaft macht.",
+      "candidates": {
+        "sol": "Its task is to characterise languages by all their distinctive features, even independently of their influence on the mind. In proceeding this way, the first consideration is naturally what establishes or calls into question the very presence of grammar in the language.",
+        "muse": "Its business is to characterize languages according to all their peculiarities, independently also of the influence of those peculiarities on the mind, and on this path that is now naturally the first thing which establishes, or makes doubtful, even the existence of grammar in language.",
+        "claude": "Its business is to characterize languages according to all their peculiarities, even independently of their influence on the mind, and on this path the first thing is naturally that which establishes the very existence of grammar in the language, or renders it doubtful."
+      },
+      "English": "Its task is to characterize languages by all their distinctive features, even independently of their influence on the mind. In proceeding this way, the first consideration is naturally what establishes or calls into question the very presence of grammar in the language.",
+      "reason": "Regularize passage references, Oxford spelling and apostrophes."
+    },
+    {
+      "source_id": "p149:s7",
+      "German": "Die oben (142.) über die stillschweigende und ausdrückliche Grammatik in den Sprachen aufgeworfene Frage ist daher durch alles eben Ausgeführte bejahend entschieden, und der dort erwähnte grammatische Indifferentismus, wie es mir scheint, als unstatthaft erwiesen.",
+      "candidates": {
+        "sol": "Everything just set out therefore answers in the affirmative the question raised above (§142) about tacit and explicit grammar in languages and, it seems to me, shows the grammatical indifferentism mentioned there to be untenable.",
+        "muse": "The question raised above (142.) concerning tacit and explicit grammar in languages has therefore been decided in the affirmative by all that has just been set forth, and the grammatical indifferentism mentioned there has, as it seems to me, been proved inadmissible.",
+        "claude": "The question raised above (142.) concerning tacit and explicit grammar in languages is therefore decided in the affirmative by all that has just been set out, and the grammatical indifferentism mentioned there is, as it seems to me, shown to be inadmissible."
+      },
+      "English": "What has just been set out therefore answers the earlier question about tacit and explicit grammar in languages in the affirmative (§142). It also shows, it seems to me, that the grammatical indifferentism mentioned there cannot be maintained.",
+      "reason": "Keep the author’s modality and identify the issue in §142 as a question about the distinction."
+    }
+  ]
+}

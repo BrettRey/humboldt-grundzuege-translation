@@ -1,0 +1,159 @@
+{
+  "section": "Combination into discourse",
+  "candidate_runs": 6,
+  "audit_runs": 4,
+  "runs": [
+    {
+      "stage": "audit",
+      "block": 1,
+      "route": "astra",
+      "models": [
+        "gpt-6-astra"
+      ],
+      "prompt_sha256": "73f8a77a8232deca996451f62901acd901f5c1865107c411925d4fc715e5175d",
+      "receipt_sha256": "cfc8dce1c4ecd9afb76927f03f1a2ffa978b0239b81be9bd982bc95c406e1493",
+      "response_sha256": "36214fd507e7406993c8d436dbe3d8e3fd5c9354a98d5dbb316b31aa98437729",
+      "started_at": "2026-12-01T16:51:54.471765+00:00",
+      "elapsed_seconds": 516.66,
+      "stdout_bytes": 19739,
+      "exit_code": 0
+    },
+    {
+      "stage": "audit",
+      "block": 1,
+      "route": "muse",
+      "models": [
+        "muse-wonder-full-1.0"
+      ],
+      "prompt_sha256": "73f8a77a8232deca996451f62901acd901f5c1865107c411925d4fc715e5175d",
+      "receipt_sha256": "3e01066421f356c470ee55fe95f89058562bebd85b57d7d1ebca7e98ca5e1eed",
+      "response_sha256": "de68c07cc36c6395d9911d0bbe64950b74ac27883aca1885846bd94cdcaa9042",
+      "started_at": "2026-12-01T16:51:54.467092+00:00",
+      "elapsed_seconds": 315.09,
+      "stdout_bytes": 1609203,
+      "exit_code": 0
+    },
+    {
+      "stage": "audit",
+      "block": 2,
+      "route": "astra",
+      "models": [
+        "gpt-6-astra"
+      ],
+      "prompt_sha256": "0eee481078e2a881ab84ed75caf0484bd1c0373f4b369cb2dbda57017538175e",
+      "receipt_sha256": "a727e4cf56e9947f08056d7dcde350b2aa9355cd14e8e5c4eab31044d7a4cb5b",
+      "response_sha256": "1816f7da90206a98a067670d37ab5564bd31508e76e19c98b097b710d27a1a59",
+      "started_at": "2026-12-01T16:51:54.471645+00:00",
+      "elapsed_seconds": 310.18,
+      "stdout_bytes": 10491,
+      "exit_code": 0
+    },
+    {
+      "stage": "audit",
+      "block": 2,
+      "route": "muse",
+      "models": [
+        "muse-wonder-full-1.0"
+      ],
+      "prompt_sha256": "0eee481078e2a881ab84ed75caf0484bd1c0373f4b369cb2dbda57017538175e",
+      "receipt_sha256": "156c29c7692c8431ba79e840359aca62b54001def86b4af5b9b1d0f651ef3393",
+      "response_sha256": "2ac7d9ad4ffc05ee8357b3e159c115aa636b4f849f0437627135084e5a35fe91",
+      "started_at": "2026-12-01T16:51:54.465228+00:00",
+      "elapsed_seconds": 263.5,
+      "stdout_bytes": 1379201,
+      "exit_code": 0
+    },
+    {
+      "stage": "candidate",
+      "block": 1,
+      "route": "claude",
+      "models": [
+        "claude-fable-5-2"
+      ],
+      "prompt_sha256": "982ead04208f7941e6a22347455f1231cbc92c363b86b366edd080cd76dcd14c",
+      "receipt_sha256": "7a0967f0e1821919723da848a26ea498090d57ef0d0e6e8edf0668118e81212f",
+      "response_sha256": "98d968bbacb5c554d757c5ef127f0cd42e8ac557839ef819e627be7007365a8b",
+      "started_at": "2026-12-01T16:45:35.352119+00:00",
+      "elapsed_seconds": 350.43,
+      "stdout_bytes": 58804,
+      "exit_code": 0
+    },
+    {
+      "stage": "candidate",
+      "block": 1,
+      "route": "muse",
+      "models": [
+        "muse-wonder-full-1.0"
+      ],
+      "prompt_sha256": "982ead04208f7941e6a22347455f1231cbc92c363b86b366edd080cd76dcd14c",
+      "receipt_sha256": "1fe129c31e672cf6d3a4ebc54da21e353500d097778b206dc925b6064a676a36",
+      "response_sha256": "feebb16c3687fcaa774e62a5083213f3140270081be22873990e62bc40ad9a03",
+      "started_at": "2026-12-01T16:45:35.347149+00:00",
+      "elapsed_seconds": 130.29,
+      "stdout_bytes": 1878426,
+      "exit_code": 0
+    },
+    {
+      "stage": "candidate",
+      "block": 1,
+      "route": "sol",
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "prompt_sha256": "982ead04208f7941e6a22347455f1231cbc92c363b86b366edd080cd76dcd14c",
+      "receipt_sha256": "7eea9309f421dcfb951be343a51f2e76ad24fa6f521e10449d1f14b870c7aa17",
+      "response_sha256": "9bb2aa1e9eb26e3836470b31ad422917c0d9bd2bf21fec57d5760d2125bb6b87",
+      "started_at": "2026-12-01T16:45:35.356578+00:00",
+      "elapsed_seconds": 286.89,
+      "stdout_bytes": 52331,
+      "exit_code": 0
+    },
+    {
+      "stage": "candidate",
+      "block": 2,
+      "route": "claude",
+      "models": [
+        "claude-fable-5-2"
+      ],
+      "prompt_sha256": "4601cdabe6f6037c3da96111f7a2fb3b9c6c985869dda1a28af68e3560ed91f6",
+      "receipt_sha256": "323bd528b1e89c58f8f52b5f20c66d2df601ae0c02a13cf51d7ec64c5966b179",
+      "response_sha256": "cf69cee443e4171461768b82f6815e0f0dc93d324c0cead5f26d2d9ba573f249",
+      "started_at": "2026-12-01T16:45:35.354911+00:00",
+      "elapsed_seconds": 355.65,
+      "stdout_bytes": 45821,
+      "exit_code": 0
+    },
+    {
+      "stage": "candidate",
+      "block": 2,
+      "route": "muse",
+      "models": [
+        "muse-wonder-full-1.0"
+      ],
+      "prompt_sha256": "4601cdabe6f6037c3da96111f7a2fb3b9c6c985869dda1a28af68e3560ed91f6",
+      "receipt_sha256": "815b390f03751a2987ee6c9e598153308cbc2172eb114a57ca676b63ebf50002",
+      "response_sha256": "d88fac11166caae29c2098aa2780d88674ad5dfd3510f304ba1e9bcb20429842",
+      "started_at": "2026-12-01T16:45:35.349840+00:00",
+      "elapsed_seconds": 224.74,
+      "stdout_bytes": 1419943,
+      "exit_code": 0
+    },
+    {
+      "stage": "candidate",
+      "block": 2,
+      "route": "sol",
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "prompt_sha256": "4601cdabe6f6037c3da96111f7a2fb3b9c6c985869dda1a28af68e3560ed91f6",
+      "receipt_sha256": "2027603331985fbf40831c7265f7fc12018ebb35f896e20486c66703f6d0945f",
+      "response_sha256": "c105e7fc1de7347ab04e5e19b6570f3f1c7c61194f3dd25129d8bccb8e717481",
+      "started_at": "2026-12-01T16:45:35.356812+00:00",
+      "elapsed_seconds": 160.97,
+      "stdout_bytes": 35617,
+      "exit_code": 0
+    }
+  ],
+  "normalization": "Muse audit block 1 returned one unescaped internal quotation mark in finding F27. Normalize that mark to the matching curly quote before parsing; all finding text and IDs are retained. The response hash refers to the original bytes.",
+  "inputs": "Each route used an isolated read-only or tool-disabled invocation. Candidates received the checked target and whole-work German OCR. The audits received the target paired with the synthesis."
+}

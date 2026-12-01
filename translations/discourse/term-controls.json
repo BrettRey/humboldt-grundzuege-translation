@@ -1,0 +1,424 @@
+{
+  "section": "Combination into discourse",
+  "source": "sources/terminology/v2/termbase.json",
+  "controls": [
+    {
+      "source_id": "heading:discourse",
+      "source_span": "Redeverbindung",
+      "rule": {
+        "headword": "Redeverbindung",
+        "id": "lex:redeverbindung:s02",
+        "lexeme_id": "lex:redeverbindung",
+        "label": "Redeverbindung",
+        "definition": "The connection of words into articulated whole speech, treated as grammar’s subject.",
+        "rule": "Use speech-connection for the attested Redeverbindung here.",
+        "caution": "",
+        "decision_id": "D009.lex:redeverbindung:s02"
+      },
+      "renderings": [
+        "speech-connection",
+        "connection in discourse"
+      ],
+      "attestation_pages": [
+        445
+      ]
+    },
+    {
+      "source_id": "p127:s4",
+      "source_span": "zur Periode",
+      "rule": {
+        "headword": "Periode",
+        "id": "lex:periode:s01",
+        "lexeme_id": "lex:periode",
+        "label": "Periode",
+        "definition": "The grammatical whole in which thought-form and language-form unite: unity of thought-relations is joined by linguistic embodiment, the regulated resources of the language, and conditions of intelligibility and utterance.",
+        "rule": "Retain period or an explained sentence-period as distinct from Satz. The contrast concerns the whole’s principle of unity, not merely sentence length.",
+        "caution": "This is the local§136 distinction, not a fixed equation with modern clause/sentence terminology.",
+        "decision_id": "D009.lex:periode:s01"
+      },
+      "renderings": [
+        "period",
+        "sentence-period"
+      ],
+      "attestation_pages": [
+        445,
+        456
+      ]
+    },
+    {
+      "source_id": "p129:s2",
+      "source_span": "Die Rede",
+      "rule": {
+        "headword": "Rede",
+        "id": "lex:rede:s03",
+        "lexeme_id": "lex:rede",
+        "label": "Rede",
+        "definition": "Speech in which the unity of a thought is expressed as a connected whole.",
+        "rule": "Use connected speech where the unity and joining of an uttered thought are at issue.",
+        "caution": "Do not replace every Rede with one sentence or with an abstract system independent of speaking.",
+        "decision_id": "D009.lex:rede:s03"
+      },
+      "renderings": [
+        "speech",
+        "connected speech"
+      ],
+      "attestation_pages": [
+        445
+      ]
+    },
+    {
+      "source_id": "p129:s11",
+      "source_span": "Der Satz",
+      "rule": {
+        "headword": "Satz",
+        "id": "lex:satz:s04",
+        "lexeme_id": "lex:satz",
+        "label": "Satz",
+        "definition": "A simple or compound unit whose unity is supplied by relations of thought, distinguished from the Periode’s additional linguistic organization.",
+        "rule": "Default to sentence with an explicit local Satz/Periode explanation: thought-relations give Satz its unity, whereas Periode adds linguistic organization. Reserve proposition for an explicitly logical context.",
+        "caution": "Use proposition only where a logical-judgement use is explicitly at issue, such as the separately recorded assertion use;§136 itself supplies no modern truth-condition definition. Preserve the contrast with Periode, and do not infer a new sense from printed448’s unresolved same-Satz phrase.",
+        "decision_id": "D009.lex:satz:s04"
+      },
+      "renderings": [
+        "sentence"
+      ],
+      "attestation_pages": [
+        456
+      ]
+    },
+    {
+      "source_id": "p128:s15",
+      "source_span": "Redensarten",
+      "rule": {
+        "headword": "Redensart",
+        "id": "lex:redensart:s02",
+        "lexeme_id": "lex:redensart",
+        "label": "habitual expression",
+        "definition": "A habitual expression reproduced as one without attending to its component construction.",
+        "rule": "Use fixed expression for the attested Redensart here.",
+        "caution": "",
+        "decision_id": "D009.lex:redensart:s02"
+      },
+      "renderings": [
+        "fixed expression",
+        "conventional expression"
+      ],
+      "attestation_pages": [
+        446
+      ]
+    },
+    {
+      "source_id": "p135:s8",
+      "source_span": "Constructionstypus",
+      "rule": {
+        "headword": "Constructionstypus",
+        "id": "lex:constructionstypus:s01",
+        "lexeme_id": "lex:constructionstypus",
+        "label": "Constructionstypus",
+        "definition": "A regulated pattern permitting some connections as lawful and usual and excluding others.",
+        "rule": "Keep the governing pattern distinct from the individual licensed constructions.",
+        "caution": "",
+        "decision_id": "D009.lex:constructionstypus:s01"
+      },
+      "renderings": [
+        "constructional pattern"
+      ],
+      "attestation_pages": [
+        455
+      ]
+    },
+    {
+      "source_id": "p136:s17",
+      "source_span": "Gedankenform",
+      "rule": {
+        "headword": "Gedankenform",
+        "id": "lex:gedankenform:s01",
+        "lexeme_id": "lex:gedankenform",
+        "label": "Gedankenform",
+        "definition": "Thought-form, directed toward the unity of the simple or compound Satz rather than the specifically linguistic Periode.",
+        "rule": "Retain its contrast with Sprachform while keeping their union in actual language.",
+        "caution": "",
+        "decision_id": "D009.lex:gedankenform:s01"
+      },
+      "renderings": [
+        "thought-form",
+        "form of thought"
+      ],
+      "attestation_pages": [
+        456
+      ]
+    },
+    {
+      "source_id": "p136:s17",
+      "source_span": "Sprachform",
+      "rule": {
+        "headword": "Sprachform",
+        "id": "lex:sprachform:s01",
+        "lexeme_id": "lex:sprachform",
+        "label": "form of a language and its expression",
+        "definition": "Language’s form(s), considered as shared patterns admitting individual use and, in§136, as specifically linguistic organization distinct in analysis from thought-form.",
+        "rule": "In§50 preserve general forms and individualized use; in§136 preserve the extra linguistic conditions directed toward the Periode. Use the local bearer rather than counting plurality alone as a new lexical sense.",
+        "caution": "Do not insert inner where the source does not say it, or reduce Sprachform to morphology. The local thought/language distinction does not make two separable substances.",
+        "decision_id": "D009.lex:sprachform:s01"
+      },
+      "renderings": [
+        "language-form",
+        "linguistic form"
+      ],
+      "attestation_pages": [
+        396,
+        456
+      ]
+    },
+    {
+      "source_id": "p139:s3",
+      "source_span": "Denkform",
+      "rule": {
+        "headword": "Denkform",
+        "id": "lex:denkform:s01",
+        "lexeme_id": "lex:denkform",
+        "label": "Denkform",
+        "definition": "Thought-form as contrasted with what specifically linguistic constructions add.",
+        "rule": "Keep the contrast with Sprachform; do not create an unsupported technical distinction from Gedankenform.",
+        "caution": "",
+        "decision_id": "D009.lex:denkform:s01"
+      },
+      "renderings": [
+        "thought-form",
+        "form of thought"
+      ],
+      "attestation_pages": [
+        459
+      ]
+    },
+    {
+      "source_id": "p140:s12",
+      "source_span": "Redefügung",
+      "rule": {
+        "headword": "Redefügung",
+        "id": "lex:redefuegung:s01",
+        "lexeme_id": "lex:redefuegung",
+        "label": "Redefügung",
+        "definition": "The grammatical joining of speech apprehended as a living inward pattern.",
+        "rule": "Keep the joining distinct from a taxonomic type of languages.",
+        "caution": "",
+        "decision_id": "D009.lex:redefuegung:s01"
+      },
+      "renderings": [
+        "joining of speech",
+        "discourse construction"
+      ],
+      "attestation_pages": [
+        461
+      ]
+    },
+    {
+      "source_id": "p142:s8",
+      "source_span": "ausdrückliche Grammatik",
+      "rule": {
+        "headword": "ausdrückliche Grammatik",
+        "id": "lex:ausdrueckliche-grammatik:s01",
+        "lexeme_id": "lex:ausdrueckliche-grammatik",
+        "label": "ausdrückliche Grammatik",
+        "definition": "Grammar expressly represented in language, contrasted with tacit grammar; the examples indicate degrees.",
+        "rule": "Not necessarily explicitly learned grammatical theory, and not an absolute all-or-none division.",
+        "caution": "",
+        "decision_id": "D009.lex:ausdrueckliche-grammatik:s01"
+      },
+      "renderings": [
+        "explicit grammar",
+        "express grammar"
+      ],
+      "attestation_pages": [
+        462
+      ]
+    },
+    {
+      "source_id": "p142:s8",
+      "source_span": "stillschweigende",
+      "rule": {
+        "headword": "stillschweigende Grammatik",
+        "id": "lex:stillschweigende-grammatik:s01",
+        "lexeme_id": "lex:stillschweigende-grammatik",
+        "label": "stillschweigende Grammatik",
+        "definition": "Tacit grammar supplied or operative in users, contrasted with express grammar in language.",
+        "rule": "Not lack of thought-relations, nor a claim of conscious inference; the noun Grammatik is shared by coordination in the quotation.",
+        "caution": "",
+        "decision_id": "D009.lex:stillschweigende-grammatik:s01"
+      },
+      "renderings": [
+        "tacit grammar",
+        "silent grammar"
+      ],
+      "attestation_pages": [
+        462
+      ]
+    },
+    {
+      "source_id": "p142:s9",
+      "source_span": "Indifferentismus",
+      "rule": {
+        "headword": "Indifferentismus",
+        "id": "lex:indifferentismus:s01",
+        "lexeme_id": "lex:indifferentismus",
+        "label": "grammatischer Indifferentismus",
+        "definition": "The position that contrasting modes of grammatical designation deserve equal grammatical valuation simply because relations can be understood.",
+        "rule": "Keep this a position being tested and rejected, not a statement that grammar is unimportant.",
+        "caution": "",
+        "decision_id": "D009.lex:indifferentismus:s01"
+      },
+      "renderings": [
+        "grammatical indifferentism"
+      ],
+      "attestation_pages": [
+        463
+      ]
+    },
+    {
+      "source_id": "p143:s10",
+      "source_span": "Hinzudenken",
+      "rule": {
+        "headword": "Hinzudenken",
+        "id": "lex:hinzudenken:s01",
+        "lexeme_id": "lex:hinzudenken",
+        "label": "Hinzudenken",
+        "definition": "Mentally supplying what is required to complete an expression, here the verb be.",
+        "rule": "Use supplying in thought for an intended grammatical relation not indicated in the sounds; distinguish operation, relation and overt expression.",
+        "caution": "Translator caution: do not assume a consciously performed inference, a historically deleted spoken word, or license to insert an overt word. These negatives are safeguards against added assumptions, not separately asserted historical facts.",
+        "decision_id": "D009.lex:hinzudenken:s01"
+      },
+      "renderings": [
+        "mental supplementation",
+        "supplying in thought"
+      ],
+      "attestation_pages": [
+        463
+      ]
+    },
+    {
+      "source_id": "p143:s12",
+      "source_span": "Ortsadverbium",
+      "rule": {
+        "headword": "Ortsadverbium",
+        "id": "lex:ortsadverbium:s01",
+        "lexeme_id": "lex:ortsadverbium",
+        "label": "Ortsadverbium",
+        "definition": "The adverb called spatial in the source, from which futurity must be extracted for the Chinese verb.",
+        "rule": "The print does say Ortsadverbium. Do not silently emend to temporal adverb merely because the German gloss is bald.",
+        "caution": "",
+        "decision_id": "D009.lex:ortsadverbium:s01"
+      },
+      "renderings": [
+        "spatial adverb",
+        "adverb of place"
+      ],
+      "attestation_pages": [
+        464
+      ]
+    },
+    {
+      "source_id": "p143:s13",
+      "source_span": "existentielle Setzen",
+      "rule": {
+        "headword": "existentielles Setzen",
+        "id": "lex:existentielles-setzen:s01",
+        "lexeme_id": "lex:existentielles-setzen",
+        "label": "existentielles Setzen",
+        "definition": "Existential positing added by grammar to the impersonal conceptual relations treated by logic.",
+        "rule": "Keep the positing distinct from any particular audible sign or auxiliary used to express it.",
+        "caution": "",
+        "decision_id": "D009.lex:existentielles-setzen:s01"
+      },
+      "renderings": [
+        "existential positing"
+      ],
+      "attestation_pages": [
+        452
+      ]
+    },
+    {
+      "source_id": "p146:s3",
+      "source_span": "Urtypus",
+      "rule": {
+        "headword": "Urtypus",
+        "id": "lex:urtypus:s02",
+        "lexeme_id": "lex:urtypus",
+        "label": "Urtypus",
+        "definition": "The original pattern of a language’s period construction resting in the mind and becoming conscious through use.",
+        "rule": "Not a reconstructed proto-language or a natural class of languages; preserve the mental pattern and its realization.",
+        "caution": "",
+        "decision_id": "D009.lex:urtypus:s02"
+      },
+      "renderings": [
+        "original pattern",
+        "fundamental pattern"
+      ],
+      "attestation_pages": [
+        467
+      ]
+    },
+    {
+      "source_id": "p147:s5",
+      "source_span": "eine Begriffsbezeichnung",
+      "rule": {
+        "headword": "Begriffsbezeichnung",
+        "id": "lex:begriffsbezeichnung:s02",
+        "lexeme_id": "lex:begriffsbezeichnung",
+        "label": "Begriffsbezeichnung",
+        "definition": "Designation of a concept, from which pure grammatical relation-indication must be distinguishable.",
+        "rule": "Keep concept designation separate from relation designation and do not infer that all concepts are concrete things.",
+        "caution": "",
+        "decision_id": "D009.lex:begriffsbezeichnung:s02"
+      },
+      "renderings": [
+        "concept designation",
+        "designation of a concept"
+      ],
+      "attestation_pages": [
+        469
+      ]
+    },
+    {
+      "source_id": "p147:s5",
+      "source_span": "Verhältnissbezeichnung",
+      "rule": {
+        "headword": "Verhältnissbezeichnung",
+        "id": "lex:verhaeltnissbezeichnung:s01",
+        "lexeme_id": "lex:verhaeltnissbezeichnung",
+        "label": "Verhältnissbezeichnung",
+        "definition": "Designation of a relation as relation, visibly distinct in the argument from designating a substantive concept.",
+        "rule": "Do not equate the relation, its designation and the sound that carries the designation.",
+        "caution": "",
+        "decision_id": "D009.lex:verhaeltnissbezeichnung:s01"
+      },
+      "renderings": [
+        "relation designation",
+        "designation of a relation"
+      ],
+      "attestation_pages": [
+        469
+      ]
+    },
+    {
+      "source_id": "p147:s7",
+      "source_span": "Sachbegriff",
+      "rule": {
+        "headword": "Sachbegriff",
+        "id": "lex:sachbegriff:s02",
+        "lexeme_id": "lex:sachbegriff",
+        "label": "Sachbegriff",
+        "definition": "A content-bearing concept used to express a grammatical relation, as in the back/behind illustration.",
+        "rule": "Not necessarily a concrete physical object; keep conceptual content distinct from relation indicated as relation.",
+        "caution": "",
+        "decision_id": "D009.lex:sachbegriff:s02"
+      },
+      "renderings": [
+        "substantive concept",
+        "content concept"
+      ],
+      "attestation_pages": [
+        463
+      ]
+    }
+  ]
+}

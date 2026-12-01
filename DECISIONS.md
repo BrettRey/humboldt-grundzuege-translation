@@ -323,3 +323,15 @@ The edition records 396 text versions, 20 selected term associations and 14 decl
 ## D042 — Vocabulary review completed
 
 Brett approved the English reading and annotations for passages 72–126 in Roughdraft on 18 November 2026 and confirmed completion in the conversation. The review requested no changes. The reader now records the approval. The translation continues to follow the provisional 1906 printed base. [Review record](translations/vocabulary/review.json)
+
+## D043 — Discourse division scope
+
+On 1 December 2026 Brett’s “proceed” authorized the next scheduled unit, *γ. Redeverbindung.*, passages 127–149. The division runs from printed p. 445 to the end of the surviving exposition on p. 473. The contents on pp. 474–475 fall outside the translation. Internal blocks 127–141 and 142–149 retain one editorial delivery and one English-reading checkpoint.
+
+## D044 — Discourse translation
+
+The [reading of the full division](translations/discourse/reading.md) completes the surviving main text in the provisional 1906 printed base. It preserves the heading, nine source notes and original callouts. D029 governs the shared Arabic note sequence, with explicit authorship. The two nested editor notes follow their parent citations in the English display and retain their exact printed anchors in the edition.
+
+Three independent drafts and two fresh audits each cover all 304 blocks. The [record](translations/discourse/record.json) preserves the candidates, frozen synthesis and all 79 dispositions. The revision restores the case-inflection example in passage 143, preserves the conflicting Quechua glosses in passage 129, and records the uncertainty about the pronoun and citation in passage 147. The source checks record five print corrections after the candidate freeze and a line-break correction after the audit freeze.
+
+The section’s contextual passage 147 is the reading default. The separately versioned [pilot](translations/difficult-147/revised.md), its notes and its published page remain available. The English reading and annotations await Brett’s review. The edition continues to await manuscript collation and specialist human German review. Publication follows the existing repository and website approvals.

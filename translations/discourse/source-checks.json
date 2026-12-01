@@ -1,0 +1,579 @@
+{
+  "format": "humboldt.print-source-checks",
+  "source_sha256": "4b9227f0d1ec7065a8c80df11031581399bef1962d085a4e267ba466ac58e17f",
+  "method": "Provisional 1906 printed base. The 29 target pages and the succeeding printed contents were inspected, compared with two OCR streams, and enlarged for the words and examples most vulnerable to OCR. Manuscript collation and specialist German review remain outstanding.",
+  "printed_pages": [
+    445,
+    446,
+    447,
+    448,
+    449,
+    450,
+    451,
+    452,
+    453,
+    454,
+    455,
+    456,
+    457,
+    458,
+    459,
+    460,
+    461,
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472,
+    473
+  ],
+  "pdf_pages": [
+    455,
+    456,
+    457,
+    458,
+    459,
+    460,
+    461,
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472,
+    473,
+    474,
+    475,
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483
+  ],
+  "boundary_printed_pages": [
+    474,
+    475
+  ],
+  "typographic_details": [
+    {
+      "printed_page": 448,
+      "description": "The two Quechua display rows retain the paired German glosses, parenthesized groups, historical spelling and join marks. A vertical bar marks column grouping in the reflowed record. Words described as underlined are not reliably distinguishable as such in the supplied scan. The image governs the display typography."
+    },
+    {
+      "printed_page": 470,
+      "description": "Retain the italic Chinese form ì as in the earlier pilot. The ending 98. in the author’s note remains of uncertain function. The editor’s 1) is attached after p. 22. within that note."
+    },
+    {
+      "printed_page": 466,
+      "description": "The editor’s 1) is attached after p. 26. inside Humboldt’s note."
+    },
+    {
+      "printed_page": 462,
+      "description": "The marginal 42. omits the leading 1. Running head and contents identify the passage as 142."
+    },
+    {
+      "printed_page": 457,
+      "description": "The Guarani reference reads p. 2. in the scan."
+    }
+  ],
+  "ocr_corrections": {
+    "127": [
+      [
+        "W^eise",
+        "Weise"
+      ],
+      [
+        "W^o",
+        "Wo"
+      ]
+    ],
+    "128": [
+      [
+        "den - redenden",
+        "den redenden"
+      ],
+      [
+        "V^erstande",
+        "Verstande"
+      ],
+      [
+        "W^örter",
+        "Wörter"
+      ],
+      [
+        "Unregelm.ässigkeiten",
+        "Unregelmässigkeiten"
+      ],
+      [
+        "hoiv",
+        "how"
+      ],
+      [
+        "Siethun?",
+        "Sie thun?"
+      ],
+      [
+        "Lab sian seng",
+        "Laò sian seng"
+      ],
+      [
+        "sind,*)",
+        "sind,"
+      ],
+      [
+        "\"\\^erbindungsmittel",
+        "Verbindungsmittel"
+      ]
+    ],
+    "129": [
+      [
+        "verw^andten",
+        "verwandten"
+      ],
+      [
+        "w^elches",
+        "welches"
+      ],
+      [
+        ":reicheHerren",
+        ": reiche Herren"
+      ],
+      [
+        "schiebt.^)",
+        "schiebt."
+      ]
+    ],
+    "130": [
+      [
+        "T}^us",
+        "Typus"
+      ]
+    ],
+    "131": [
+      [
+        "herv^or",
+        "hervor"
+      ]
+    ],
+    "132": [],
+    "133": [
+      [
+        "Begriftsableitung",
+        "Begriffsableitung"
+      ],
+      [
+        "Lmfange",
+        "Umfange"
+      ],
+      [
+        "wiridich",
+        "wirklich"
+      ],
+      [
+        "Begriife",
+        "Begriffe"
+      ],
+      [
+        "V^erbindenden",
+        "Verbindenden"
+      ],
+      [
+        "WechseKvirkung",
+        "Wechselwirkung"
+      ],
+      [
+        "viodi",
+        "modi"
+      ],
+      [
+        "1 1 .",
+        "11."
+      ]
+    ],
+    "134": [
+      [
+        "Wichtiglceit",
+        "Wichtigkeit"
+      ]
+    ],
+    "135": [
+      [
+        "v/enigstens",
+        "wenigstens"
+      ],
+      [
+        "immef'nur",
+        "immer nur"
+      ],
+      [
+        "Einfiuss",
+        "Einfluss"
+      ],
+      [
+        "A^erbum",
+        "Verbum"
+      ]
+    ],
+    "136": [
+      [
+        "V^errichtung",
+        "Verrichtung"
+      ],
+      [
+        "sow^ohl",
+        "sowohl"
+      ],
+      [
+        "w^eniger",
+        "weniger"
+      ],
+      [
+        "wxnn",
+        "wenn"
+      ],
+      [
+        "Hegt.",
+        "liegt."
+      ],
+      [
+        "W^orte",
+        "Worte"
+      ]
+    ],
+    "137": [
+      [
+        "Begrifte",
+        "Begriffe"
+      ]
+    ],
+    "138": [
+      [
+        "bezeichnet.*)",
+        "bezeichnet."
+      ],
+      [
+        "Schilf",
+        "Schiff"
+      ],
+      [
+        "W^olken",
+        "Wolken"
+      ],
+      [
+        "{tJie man of ivar)",
+        "(the man of war)"
+      ],
+      [
+        "wird.*)",
+        "wird."
+      ]
+    ],
+    "139": [
+      [
+        "Form ^)",
+        "Form"
+      ],
+      [
+        "Dase3'n",
+        "Daseyn"
+      ]
+    ],
+    "140": [
+      [
+        "Begrift'.",
+        "Begriff."
+      ],
+      [
+        "ghederungen",
+        "gliederungen"
+      ],
+      [
+        "W'Crden",
+        "werden"
+      ],
+      [
+        "T3^pus",
+        "Typus"
+      ]
+    ],
+    "141": [
+      [
+        "modilicirender",
+        "modificirender"
+      ],
+      [
+        "w^as",
+        "was"
+      ]
+    ],
+    "142": [
+      [
+        "Indifterentismus",
+        "Indifferentismus"
+      ]
+    ],
+    "143": [
+      [
+        "aedü Junonis deteda",
+        "aedis Junonis detecta"
+      ],
+      [
+        "/ saw",
+        "I saw"
+      ],
+      [
+        "SachbegrifF",
+        "Sachbegriff"
+      ],
+      [
+        "antare und antarä",
+        "antarê und antarâ"
+      ],
+      [
+        "rite,",
+        "ṛitê,"
+      ],
+      [
+        "agre,",
+        "agrê,"
+      ],
+      [
+        "ä, ät und e",
+        "â, ât und ê"
+      ],
+      [
+        "eigenthch",
+        "eigentlich"
+      ],
+      [
+        "\"oü tsiäng",
+        "’oû tsiâng"
+      ],
+      [
+        "tlectirten",
+        "flectirten"
+      ],
+      [
+        "Stammbegrilf",
+        "Stammbegriff"
+      ],
+      [
+        "dasSeyn",
+        "das Seyn"
+      ],
+      [
+        "Sachbegriff'e",
+        "Sachbegriffe"
+      ]
+    ],
+    "144": [
+      [
+        "Sachbegrifif",
+        "Sachbegriff"
+      ],
+      [
+        "Begriffne",
+        "Begriffe"
+      ],
+      [
+        "fiectirte",
+        "flectirte"
+      ],
+      [
+        "as^z, ygacfsi, amaf",
+        "asti, γράφει, amat"
+      ],
+      [
+        "zusam ensetzung",
+        "zusammensetzung"
+      ],
+      [
+        "Sachbegriflfs",
+        "Sachbegriffs"
+      ]
+    ],
+    "145": [
+      [
+        "V^erständniss",
+        "Verständniss"
+      ],
+      [
+        "SachbegrifTe",
+        "Sachbegriffe"
+      ],
+      [
+        "Einv^drkung",
+        "Einwirkung"
+      ],
+      [
+        "andren Orte*)",
+        "andren Orte"
+      ],
+      [
+        "w^iedergeben",
+        "wiedergeben"
+      ],
+      [
+        "unendHch",
+        "unendlich"
+      ],
+      [
+        "forden.",
+        "fordert,"
+      ]
+    ],
+    "146": [
+      [
+        "Urt3^pus",
+        "Urtypus"
+      ],
+      [
+        "Rücivwirkung",
+        "Rückwirkung"
+      ],
+      [
+        "Uniäugbar",
+        "Unläugbar"
+      ],
+      [
+        "zurüclvwirkt",
+        "zurückwirkt"
+      ],
+      [
+        "eigentUch",
+        "eigentlich"
+      ],
+      [
+        "Begriflfsbezeichnung",
+        "Begriffsbezeichnung"
+      ],
+      [
+        "St}^l",
+        "Styl"
+      ]
+    ],
+    "147": [
+      [
+        "(1 34.)",
+        "(134.)"
+      ],
+      [
+        "W^ortstellung",
+        "Wortstellung"
+      ],
+      [
+        "Abel-Remusat *)",
+        "Abel-Remusat"
+      ],
+      [
+        "W^ort",
+        "Wort"
+      ],
+      [
+        "Chinesischen ist t ein",
+        "Chinesischen ist ì ein"
+      ]
+    ],
+    "148": [
+      [
+        "Begritf",
+        "Begriff"
+      ],
+      [
+        "V^ölker",
+        "Völker"
+      ],
+      [
+        "iener",
+        "jener"
+      ]
+    ],
+    "149": [
+      [
+        "Schvv^ung",
+        "Schwung"
+      ]
+    ]
+  },
+  "further_corrections": [
+    [
+      "143",
+      "’oû tsiâng wen tchi",
+      "’oû tsiâng wén tchí",
+      "Checked romanization on p. 464."
+    ],
+    [
+      "145",
+      "Daseyn acht grammatischer",
+      "Daseyn ächt grammatischer",
+      "Checked umlaut on p. 466."
+    ],
+    [
+      "148",
+      "alles acht historisch",
+      "alles ächt historisch",
+      "Restore image-checked umlaut."
+    ],
+    [
+      "149",
+      "an die acht grammatische",
+      "an die ächt grammatische",
+      "The scan type retains ächt."
+    ]
+  ],
+  "after_candidate_packet_freeze": [
+    {
+      "source_id": "p127:s2",
+      "before": "werden y- dies",
+      "after": "werden dies",
+      "printed_page": 445
+    },
+    {
+      "source_id": "p142:s9",
+      "before": "Glaubt man nun. dass",
+      "after": "Glaubt man nun, dass",
+      "printed_page": 463
+    },
+    {
+      "source_id": "p145:s15",
+      "before": "an ihn fordert, Es",
+      "after": "an ihn fordert. Es",
+      "printed_page": 467
+    },
+    {
+      "source_id": "p147:s5",
+      "before": "Begriffsund",
+      "after": "Begriffs- und",
+      "printed_page": 469
+    },
+    {
+      "source_id": "p147:s15",
+      "before": "Herr Abel-Remusat",
+      "after": "Herr Abel-Rémusat",
+      "printed_page": 470
+    }
+  ],
+  "after_audit_packet_freeze": [
+    {
+      "source_id": "p133:s8",
+      "before": "hinausund",
+      "after": "hinaus- und",
+      "printed_page": 452,
+      "reason": "The scan has hinaus- at the end of a print line followed by und. Here the hyphen marks the shared verb stem. The frozen packets had the OCR join; all three candidates resolve the conjunction in their English."
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "notes": [
+    {
+      "id": "figurative-chinese",
+      "source_id": "p128:s15",
+      "source_note_id": "note:figurative-chinese",
+      "source_ids": [
+        "p128:s15",
+        "note:figurative-chinese"
+      ],
+      "attribution": "Humboldt",
+      "text": "*Recherches sur les langues Tartares par Monsieur Abel-Remusat*, p. 124.",
+      "evidence": [],
+      "reason": "Translate the printed note and retain its original callout, including the parent note for a nested citation.",
+      "source_unit": "disc:p128:de:s15",
+      "target_unit": "disc:p128:revised:s15",
+      "source_version": "grundzuege-128-v1",
+      "target_version": "en128-revised-v2",
+      "source_body_sha256": "5530036932d0585cf3e84d08d225f89b578a3ed8268816d314a3409c5a8ea3eb",
+      "target_body_sha256": "081e951d8c57a79308ef8cab0a94b24421260968d15969d5ff7824388a66c025",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 225
+      },
+      "authorship": "humboldt",
+      "original_marker": "*)",
+      "original_anchor": "After viele dieser Redensarten figürliche sind, on printed p. 447",
+      "source_text": "Recherches sur les langues Tartares par Monsieur Abel-Remusat. p. 124.",
+      "source_note_target_unit": "disc:note:figurative-chinese:revised:s1",
+      "original_source_unit": "disc:p128:de:s15",
+      "display_number": 1
+    },
+    {
+      "id": "quechua-gloss",
+      "source_id": "p129:s14",
+      "source_ids": [
+        "p129:s14",
+        "p129:s11",
+        "p129:s12"
+      ],
+      "attribution": "Trans.",
+      "text": "The two glosses in the print differ. The sentence has *reiche*, ‘rich’, for the houses, and the display has *schöne*, ‘beautiful’. The print also refers to underlining that is difficult to make out in the scan. The display follows the grouping and glosses of the printed example.",
+      "evidence": [
+        "gs-v-448"
+      ],
+      "reason": "Keep the mismatch visible and distinguish the author’s description of the typography from what can be read securely.",
+      "source_unit": "disc:p129:de:s14",
+      "target_unit": "disc:p129:revised:s14",
+      "source_version": "grundzuege-129-v1",
+      "target_version": "en129-revised-v2",
+      "source_body_sha256": "6eef2ff82d17b80d29c4a33191ad09aaf59df785890f5cb10f7f7339231d04fa",
+      "target_body_sha256": "e5decaeff947406a7657d3b115c61c4ff01cd0e2b53a27c2bf88af4970fc9945",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 149
+      },
+      "authorship": "translator",
+      "display_number": 2
+    },
+    {
+      "id": "tagalog-deletion",
+      "source_id": "p129:s16",
+      "source_note_id": "note:tagalog-deletion",
+      "source_ids": [
+        "p129:s16",
+        "note:tagalog-deletion"
+      ],
+      "attribution": "1906 Ed.",
+      "text": "After *schiebt*, the editor reports the deletion of “without the latter appearing to merge into a single word.”",
+      "evidence": [],
+      "reason": "Translate the printed note and retain its original callout, including the parent note for a nested citation.",
+      "source_unit": "disc:p129:de:s16",
+      "target_unit": "disc:p129:revised:s16",
+      "source_version": "grundzuege-129-v1",
+      "target_version": "en129-revised-v2",
+      "source_body_sha256": "6eef2ff82d17b80d29c4a33191ad09aaf59df785890f5cb10f7f7339231d04fa",
+      "target_body_sha256": "e5decaeff947406a7657d3b115c61c4ff01cd0e2b53a27c2bf88af4970fc9945",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 245
+      },
+      "authorship": "editor1906",
+      "original_marker": "1)",
+      "original_anchor": "After Buchstaben und Sylben schiebt. on printed p. 448",
+      "source_text": "Nach „schiebt“ gestrichen: „ohne dass die letzteren zu Einem Worte zusammenschmelzen scheinen“.",
+      "source_note_target_unit": "disc:note:tagalog-deletion:revised:s1",
+      "original_source_unit": "disc:p129:de:s16",
+      "display_number": 3
+    },
+    {
+      "id": "guarani-grammar",
+      "source_id": "p138:s4",
+      "source_note_id": "note:guarani-grammar",
+      "source_ids": [
+        "p138:s4",
+        "note:guarani-grammar"
+      ],
+      "attribution": "Humboldt",
+      "text": "*Arte de la lengua Guarani por el P. Antonio Ruiz*, p. 2.",
+      "evidence": [],
+      "reason": "Translate the printed note and retain its original callout, including the parent note for a nested citation.",
+      "source_unit": "disc:p138:de:s4",
+      "target_unit": "disc:p138:revised:s4",
+      "source_version": "grundzuege-138-v1",
+      "target_version": "en138-revised-v2",
+      "source_body_sha256": "4c380bc7336d68e8d5e49089a7f402253afc9060760608daefcbf3141a6d9f47",
+      "target_body_sha256": "b4af9207b2ba7c14a3f779ef11540bac43e90fb8b6799424961ab3b37f4ec4f8",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 175
+      },
+      "authorship": "humboldt",
+      "original_marker": "*)",
+      "original_anchor": "After viel am Substantivum bezeichnet. on printed p. 457",
+      "source_text": "Arte de la lengua Guarani por el P. Antonio Ruiz. p. 2.",
+      "source_note_target_unit": "disc:note:guarani-grammar:revised:s1",
+      "original_source_unit": "disc:p138:de:s4",
+      "display_number": 4
+    },
+    {
+      "id": "named-ships",
+      "source_id": "p138:s12",
+      "source_note_id": "note:named-ships",
+      "source_ids": [
+        "p138:s12",
+        "note:named-ships"
+      ],
+      "attribution": "Humboldt",
+      "text": "As is well known, this also happens when a warship or other vessel bears a man’s name, such as *Hercules*, *Lord Nelson*, and so on.",
+      "evidence": [],
+      "reason": "Translate the printed note and retain its original callout, including the parent note for a nested citation.",
+      "source_unit": "disc:p138:de:s12",
+      "target_unit": "disc:p138:revised:s12",
+      "source_version": "grundzuege-138-v1",
+      "target_version": "en138-revised-v2",
+      "source_body_sha256": "4c380bc7336d68e8d5e49089a7f402253afc9060760608daefcbf3141a6d9f47",
+      "target_body_sha256": "b4af9207b2ba7c14a3f779ef11540bac43e90fb8b6799424961ab3b37f4ec4f8",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 441
+      },
+      "authorship": "humboldt",
+      "original_marker": "*)",
+      "original_anchor": "After mit dem weiblichen Pronomen verbunden wird. on printed p. 458",
+      "source_text": "Bekanntlich geschieht dies auch dann, wann ein Kriegs- oder andres Schiff einen Mannsnamen: Herkules, Lord Nelson u. s. w. führt.",
+      "source_note_target_unit": "disc:note:named-ships:revised:s1",
+      "original_source_unit": "disc:p138:de:s12",
+      "display_number": 5
+    },
+    {
+      "id": "form-deletion",
+      "source_id": "p139:s8",
+      "source_note_id": "note:form-deletion",
+      "source_ids": [
+        "p139:s8",
+        "note:form-deletion"
+      ],
+      "attribution": "1906 Ed.",
+      "text": "After *Form*, the editor reports the deletion of “are not without influence on its formation.”",
+      "evidence": [],
+      "reason": "Translate the printed note and retain its original callout, including the parent note for a nested citation.",
+      "source_unit": "disc:p139:de:s8",
+      "target_unit": "disc:p139:revised:s8",
+      "source_version": "grundzuege-139-v1",
+      "target_version": "en139-revised-v2",
+      "source_body_sha256": "72daa320b3ebd74dbfaff61b7e4fecc39c6ef937d33aeca216b92060c0dd35f5",
+      "target_body_sha256": "31cc429a923c16d4d42313eef0c57bc58b2463ef8b221bed67586a06e021fc48",
+      "anchor": {
+        "after": "feeling for this form",
+        "offset_in_rendering": 130
+      },
+      "authorship": "editor1906",
+      "original_marker": "1)",
+      "original_anchor": "After das Gefühl dieser Form on printed p. 459",
+      "source_text": "Nach „Form“ gestrichen: „bleiben für ihre Bildung nicht gleichgültig“.",
+      "source_note_target_unit": "disc:note:form-deletion:revised:s1",
+      "original_source_unit": "disc:p139:de:s8",
+      "display_number": 6
+    },
+    {
+      "id": "adverb-of-place",
+      "source_id": "p143:s12",
+      "source_ids": [
+        "p143:s12"
+      ],
+      "attribution": "Trans.",
+      "text": "The print calls this an *Ortsadverbium*, ‘adverb of place’. Its gloss, *bald*, means ‘soon’, and Humboldt’s example uses it to supply future time.",
+      "evidence": [
+        "gs-v-464"
+      ],
+      "reason": "The descriptive label and the function in the example diverge.",
+      "source_unit": "disc:p143:de:s12",
+      "target_unit": "disc:p143:revised:s12",
+      "source_version": "grundzuege-143-v1",
+      "target_version": "en143-revised-v2",
+      "source_body_sha256": "851bceddbd37109ccef96f8bd10fb5eceda9a30c43b7a59baab225edcd5c69c2",
+      "target_body_sha256": "bb13973ffb6fb722cb1386462cf2114ce7a75225b4b8396b8d28e489c5ca9738",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 207
+      },
+      "authorship": "translator",
+      "display_number": 7
+    },
+    {
+      "id": "chinese-letter-26",
+      "source_id": "p145:s12",
+      "source_note_id": "note:chinese-letter-26",
+      "source_ids": [
+        "p145:s12",
+        "note:chinese-letter-26"
+      ],
+      "attribution": "Humboldt",
+      "text": "*Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat*, p. 26.",
+      "evidence": [],
+      "reason": "Translate the printed note and retain its original callout, including the parent note for a nested citation.",
+      "source_unit": "disc:p145:de:s12",
+      "target_unit": "disc:p145:revised:s12",
+      "source_version": "grundzuege-145-v1",
+      "target_version": "en145-revised-v2",
+      "source_body_sha256": "f71334a33ad03d6c90df7aa96b86483b785e178a7d0ce9c8afeff5e9cced5a1b",
+      "target_body_sha256": "6a31048a5e6e2964d3d13c38595bd222a0842f08c40893b246b636bbe768312c",
+      "anchor": {
+        "after": "elsewhere",
+        "offset_in_rendering": 22
+      },
+      "authorship": "humboldt",
+      "original_marker": "*)",
+      "original_anchor": "After an einem andren Orte on printed p. 466",
+      "source_text": "Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat. p. 26.",
+      "source_note_target_unit": "disc:note:chinese-letter-26:revised:s1",
+      "original_source_unit": "disc:p145:de:s12",
+      "display_number": 8
+    },
+    {
+      "id": "collected-270",
+      "source_id": "p145:s12",
+      "source_note_id": "note:collected-270",
+      "source_ids": [
+        "p145:s12",
+        "note:chinese-letter-26",
+        "note:collected-270"
+      ],
+      "attribution": "1906 Ed.",
+      "text": "Compare above, p. 270.",
+      "evidence": [
+        "gs-v-270"
+      ],
+      "reason": "Translate the printed note and retain its original callout, including the parent note for a nested citation.",
+      "source_unit": "disc:p145:de:s12",
+      "target_unit": "disc:p145:revised:s12",
+      "source_version": "grundzuege-145-v1",
+      "target_version": "en145-revised-v2",
+      "source_body_sha256": "f71334a33ad03d6c90df7aa96b86483b785e178a7d0ce9c8afeff5e9cced5a1b",
+      "target_body_sha256": "6a31048a5e6e2964d3d13c38595bd222a0842f08c40893b246b636bbe768312c",
+      "anchor": {
+        "after": "elsewhere",
+        "offset_in_rendering": 22
+      },
+      "authorship": "editor1906",
+      "original_marker": "1)",
+      "original_anchor": "After p. 26. on printed p. 466 in note chinese-letter-26",
+      "source_text": "Vgl. oben S. 270.",
+      "source_note_target_unit": "disc:note:collected-270:revised:s1",
+      "original_source_unit": "disc:note:chinese-letter-26:de:s1",
+      "display_number": 9
+    },
+    {
+      "id": "form-or-indication",
+      "source_id": "p147:s7",
+      "source_ids": [
+        "p147:s7",
+        "p147:s5"
+      ],
+      "attribution": "Trans.",
+      "text": "The German *sie* can refer to either the grammatical form or its indication. The English takes it to refer to the form, which speakers supply in understanding the language.",
+      "evidence": [],
+      "reason": "The alternative makes the indication itself the thing introduced by the speaker.",
+      "source_unit": "disc:p147:de:s7",
+      "target_unit": "disc:p147:revised:s7",
+      "source_version": "grundzuege-147-discourse-v1",
+      "target_version": "en147-discourse-revised-v2",
+      "source_body_sha256": "53187054e4588cdfbc609e602de79cca47924929dff0920df0e939db2e2f695d",
+      "target_body_sha256": "1f710d68ef65bd793468085cf85d8537a8dbf1d88fe25aafed1305aa3c9ab2ce",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 275
+      },
+      "authorship": "translator",
+      "display_number": 10
+    },
+    {
+      "id": "chinese-letter-22",
+      "source_id": "p147:s15",
+      "source_note_id": "note:chinese-letter-22",
+      "source_ids": [
+        "p147:s15",
+        "note:chinese-letter-22"
+      ],
+      "attribution": "Humboldt",
+      "text": "*Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat*, p. 22. 98.",
+      "evidence": [],
+      "reason": "Translate the printed note and retain its original callout, including the parent note for a nested citation.",
+      "source_unit": "disc:p147:de:s15",
+      "target_unit": "disc:p147:revised:s15",
+      "source_version": "grundzuege-147-discourse-v1",
+      "target_version": "en147-discourse-revised-v2",
+      "source_body_sha256": "53187054e4588cdfbc609e602de79cca47924929dff0920df0e939db2e2f695d",
+      "target_body_sha256": "1f710d68ef65bd793468085cf85d8537a8dbf1d88fe25aafed1305aa3c9ab2ce",
+      "anchor": {
+        "after": "Abel-Remusat",
+        "offset_in_rendering": 58
+      },
+      "authorship": "humboldt",
+      "original_marker": "*)",
+      "original_anchor": "After Herr Abel-Rémusat on printed p. 470",
+      "source_text": "Lettre sur le génie de la langue Chinoise à Monsieur Abel Remusat. p. 22. 98.",
+      "source_note_target_unit": "disc:note:chinese-letter-22:revised:s1",
+      "original_source_unit": "disc:p147:de:s15",
+      "display_number": 11
+    },
+    {
+      "id": "collected-268",
+      "source_id": "p147:s15",
+      "source_note_id": "note:collected-268",
+      "source_ids": [
+        "p147:s15",
+        "note:chinese-letter-22",
+        "note:collected-268"
+      ],
+      "attribution": "1906 Ed.",
+      "text": "Compare above, p. 268.",
+      "evidence": [
+        "gs-v-268"
+      ],
+      "reason": "Translate the printed note and retain its original callout, including the parent note for a nested citation.",
+      "source_unit": "disc:p147:de:s15",
+      "target_unit": "disc:p147:revised:s15",
+      "source_version": "grundzuege-147-discourse-v1",
+      "target_version": "en147-discourse-revised-v2",
+      "source_body_sha256": "53187054e4588cdfbc609e602de79cca47924929dff0920df0e939db2e2f695d",
+      "target_body_sha256": "1f710d68ef65bd793468085cf85d8537a8dbf1d88fe25aafed1305aa3c9ab2ce",
+      "anchor": {
+        "after": "Abel-Remusat",
+        "offset_in_rendering": 58
+      },
+      "authorship": "editor1906",
+      "original_marker": "1)",
+      "original_anchor": "After p. 22. on printed p. 470 in note chinese-letter-22",
+      "source_text": "Vgl. oben S. 268.",
+      "source_note_target_unit": "disc:note:collected-268:revised:s1",
+      "original_source_unit": "disc:note:chinese-letter-22:de:s1",
+      "display_number": 12
+    },
+    {
+      "id": "citation-number-context",
+      "source_id": "p147:s15",
+      "source_ids": [
+        "p147:s15",
+        "note:chinese-letter-22",
+        "note:collected-268"
+      ],
+      "attribution": "Trans.",
+      "text": "The terminal “98.” is unexplained in Humboldt’s printed citation. The editor’s page 268 refers to the reprint in the same volume. [GS V, p. 268](https://archive.org/download/gesammelteschrif05humbuoft/gesammelteschrif05humbuoft.pdf#page=278).",
+      "evidence": [
+        "gs-v-268"
+      ],
+      "reason": "Keep the unexplained number and resolve the editor’s page reference.",
+      "source_unit": "disc:p147:de:s15",
+      "target_unit": "disc:p147:revised:s15",
+      "source_version": "grundzuege-147-discourse-v1",
+      "target_version": "en147-discourse-revised-v2",
+      "source_body_sha256": "53187054e4588cdfbc609e602de79cca47924929dff0920df0e939db2e2f695d",
+      "target_body_sha256": "1f710d68ef65bd793468085cf85d8537a8dbf1d88fe25aafed1305aa3c9ab2ce",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 196
+      },
+      "authorship": "translator",
+      "display_number": 13
+    },
+    {
+      "id": "end-of-print",
+      "source_id": "p149:s9",
+      "source_ids": [
+        "p149:s9"
+      ],
+      "attribution": "Trans.",
+      "text": "The surviving text in this edition ends here. The next page begins the contents of the volume. [GS V, pp. 473–474](https://archive.org/download/gesammelteschrif05humbuoft/gesammelteschrif05humbuoft.pdf#page=483).",
+      "evidence": [
+        "gs-v-473",
+        "gs-v-474"
+      ],
+      "reason": "Distinguish the investigation promised by the final sentence from the surviving text.",
+      "source_unit": "disc:p149:de:s9",
+      "target_unit": "disc:p149:revised:s9",
+      "source_version": "grundzuege-149-v1",
+      "target_version": "en149-revised-v2",
+      "source_body_sha256": "10215d38b4d62f39e6a6e841b0310acec484facdabab0b0c80487f2311b8b21f",
+      "target_body_sha256": "104a967be9ae09e9b946cbe74902f25d601f50d9624e8ec637d03bef0cc83b8f",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 134
+      },
+      "authorship": "translator",
+      "display_number": 14
+    }
+  ],
+  "term_guide": [
+    {
+      "id": "discourse-and-period",
+      "term": "Discourse, period and sentence",
+      "German": [
+        "Rede",
+        "Redeverbindung",
+        "Periode",
+        "Satz"
+      ],
+      "source_ids": [
+        "p127:s1",
+        "p127:s4",
+        "p129:s1",
+        "p136:s17",
+        "p137:s1"
+      ],
+      "text": "A *period* is the grammatical whole of discourse. It brings together the way a thought forms a simple or composite *sentence* and the way a particular language gives that thought a connected expression. Humboldt begins the analysis with this whole and asks how words are distinguished within it. The *ideal view* of a relation in §134 concerns how it is conceived before the technical means and sounds that express it are considered."
+    },
+    {
+      "id": "form-of-thought-and-language",
+      "term": "Form of thought and form of language",
+      "German": [
+        "Gedankenform",
+        "Denkform",
+        "Sprachform"
+      ],
+      "source_ids": [
+        "p136:s8",
+        "p136:s17",
+        "p137:s1",
+        "p139:s3",
+        "p146:s11"
+      ],
+      "text": "The *form of thought* concerns the relations that make a thought one. The *form of language* concerns how a language shapes the expression of that thought. They come together in the period, and the linguistic shaping can itself affect how thought proceeds."
+    },
+    {
+      "id": "construction-type",
+      "term": "Construction type",
+      "German": [
+        "Constructionstypus",
+        "Redefügung"
+      ],
+      "source_ids": [
+        "p135:s8",
+        "p137:s1",
+        "p140:s12"
+      ],
+      "text": "A language’s construction type permits variation while regulating which combinations are available. Humboldt compares the speaker’s grasp of it to the artist’s grasp of the possible forms of a body or spatial arrangement."
+    },
+    {
+      "id": "tacit-and-explicit-grammar",
+      "term": "Tacit and explicit grammar",
+      "German": [
+        "stillschweigende Grammatik",
+        "ausdrückliche Grammatik",
+        "Hinzudenken"
+      ],
+      "source_ids": [
+        "p142:s5",
+        "p142:s8",
+        "p143:s10",
+        "p147:s2",
+        "p149:s8"
+      ],
+      "text": "Speakers can supply grammatical relations in understanding an utterance. Explicit grammar expresses those relations in the perceptible form of the utterance. Humboldt allows degrees between them. Supplying a relation in thought can be implicit in ordinary comprehension."
+    },
+    {
+      "id": "substantive-and-relational",
+      "term": "Substantive content and grammatical relations",
+      "German": [
+        "Sachbegriff",
+        "Sachwort",
+        "Verhältnisswort",
+        "Begriffsbezeichnung",
+        "Verhältnissbezeichnung"
+      ],
+      "source_ids": [
+        "p143:s4",
+        "p144:s1",
+        "p147:s5",
+        "p147:s7",
+        "p147:s14",
+        "p147:s17"
+      ],
+      "text": "A *substantive concept* has content of its own, such as the verbal meaning ‘use’ or ‘employ’ in Humboldt’s Chinese example. He contrasts this with designating a grammatical relation. A word may come to express a relation after losing its earlier substantive meaning."
+    },
+    {
+      "id": "fixed-word-order",
+      "term": "Word order and grammatical form",
+      "German": [
+        "Wortstellung",
+        "ächte grammatische Form"
+      ],
+      "source_ids": [
+        "p147:s5",
+        "p147:s6",
+        "p147:s12",
+        "p149:s8"
+      ],
+      "text": "Humboldt allows word order to express grammatical form if the order is fixed and refers to a point recognizable by more than its position alone. He judges the Chinese constructions discussed here against that condition."
+    },
+    {
+      "id": "underlying-form",
+      "term": "Underlying type",
+      "German": [
+        "Urtypus",
+        "Sprachform"
+      ],
+      "source_ids": [
+        "p146:s3",
+        "p146:s4",
+        "p146:s8",
+        "p146:s9"
+      ],
+      "text": "Humboldt calls the form underlying the structure of the period a type present in the mind. As a language develops, the form can become more distinct from its material. A language already in use acts back on the speaker."
+    }
+  ],
+  "format": "humboldt.reader-notes",
+  "version": 1,
+  "status": "provisional; English and annotation review pending",
+  "policy": "docs/footnoting-policy.md",
+  "policy_sha256": "f31503d00281d2c18aaf29fa52ebe1e6a41713ffd07dab128c08254378ffe89f",
+  "source_checks": "translations/discourse/annotation-sources.json"
+}
