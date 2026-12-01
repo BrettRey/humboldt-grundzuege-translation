@@ -1,0 +1,44 @@
+{
+  "format": "humboldt.reader-review",
+  "version": 1,
+  "reviewer": "Brett Reynolds",
+  "completed": true,
+  "scope": "English readability and annotations for passages 127–149",
+  "completion": {
+    "roughdraft_event_count": 1,
+    "event_path": "translations/discourse/reviews/2026-12-01T170615Z/completion-event.json",
+    "event_sha256": "de3092e5f9c7c63100fa55bc17bbc12a58e940678c3b783714b86371a32dc288"
+  },
+  "opened": {
+    "path": "translations/discourse/reading.md",
+    "git_commit": "14ae72707ed226d5918e831dec2903be06ad3f44",
+    "sha256": "1832e8a6ed2997ecab0f68c9aaa17925e08dad364135248b3d6cf1689cdb3678",
+    "bytes": 69906
+  },
+  "returned": {
+    "path": "translations/discourse/reviews/2026-12-01T170615Z/returned.md",
+    "sha256": "cf46d749101b45bb8b3291f8f99b5fbed85455f2c1cdfb3b3da9cf1265e0e27f",
+    "bytes": 69998
+  },
+  "comments": [
+    {
+      "id": "c1",
+      "kind": "overall",
+      "body": "approved as is",
+      "by": "user",
+      "at": "2026-12-01T17:06:15.504Z",
+      "disposition": "Recorded approval. No edits requested."
+    }
+  ],
+  "inline_comments": 0,
+  "suggestions": 0,
+  "main_text_unchanged": true,
+  "footnotes_and_guide_unchanged": true,
+  "fidelity_status": "The source and translation remain provisional.",
+  "reading_status_text": "**Review:** Brett approved the English reading and annotations on 1 December 2026. The translation follows the provisional 1906 printed base. [Source, alternatives and audit decisions](comparison.md) are available for closer inspection.",
+  "clean_reading": {
+    "path": "translations/discourse/reading.md",
+    "sha256": "afaa204e8d0e6a23ef943d19d2db470d3efbdb9b0df263dc309edf81b9d688a1",
+    "only_edit": "Update the review-status paragraph."
+  }
+}

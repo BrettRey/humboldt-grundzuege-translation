@@ -335,3 +335,7 @@ The [reading of the full division](translations/discourse/reading.md) completes 
 Three independent drafts and two fresh audits each cover all 304 blocks. The [record](translations/discourse/record.json) preserves the candidates, frozen synthesis and all 79 dispositions. The revision restores the case-inflection example in passage 143, preserves the conflicting Quechua glosses in passage 129, and records the uncertainty about the pronoun and citation in passage 147. The source checks record five print corrections after the candidate freeze and a line-break correction after the audit freeze.
 
 The section’s contextual passage 147 is the reading default. The separately versioned [pilot](translations/difficult-147/revised.md), its notes and its published page remain available. The English reading and annotations await Brett’s review. The edition continues to await manuscript collation and specialist human German review. Publication follows the existing repository and website approvals.
+
+## D045 — Discourse review completed
+
+Brett approved the English reading and annotations for passages 127–149 as is in Roughdraft on 1 December 2026. The completion event and exact saved return are preserved. The reader’s status paragraph records the approval. The English, notes and terminology guide are unchanged. [Review record](translations/discourse/review.json)

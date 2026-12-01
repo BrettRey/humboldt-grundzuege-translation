@@ -1,9 +1,11 @@
 # Project handoff
-<!-- SUMMARY: Complete discourse division through audit and revision · status: English and annotation review pending · updated: 2026-12-01 -->
+<!-- SUMMARY: Complete discourse division through audit and revision · status: English and annotation review completed · updated: 2026-12-01 -->
+
+**Discourse review — D045.** Roughdraft returned “approved as is” for passages 127–149. The saved return adds only the overall comment. The [review record](../translations/discourse/review.json) preserves the exact return and completion event. English text, footnotes and terminology guide are unchanged. Source and translation fidelity remain provisional.
 
 **Current result — D043–D044.** The [discourse reading](../translations/discourse/reading.md) comprises passages 127–149, its heading and nine source notes from GS V, pp. 445–473. It completes the surviving 1906 text. The [record](../translations/discourse/record.json) gives the three independent candidates, frozen synthesis, two audits of 304 blocks each, all 79 dispositions and the resulting revision. The note sequence retains the difference between two glosses of the Quechua example, the printed adverb label in the Chinese example and the alternative reading of the pronoun in passage 147.
 
-The contextual 147 is now the edition’s reading default. The earlier pilot remains separately queryable and has its own web reading. Use `./humboldt passage 147` to inspect both versions and `./humboldt trace disc:span:11:right` to inspect the word-order qualification. Rebuild with `./humboldt build --force`. Regenerate the reading with `python3 tools/render_section_reading_v2.py translations/discourse --write`. The contents on pp. 474–475 lie outside the translation. English and annotation review is pending. The provisional printed base and the lack of manuscript collation apply throughout.
+The contextual 147 is now the edition’s reading default. The earlier pilot remains separately queryable and has its own web reading. Use `./humboldt passage 147` to inspect both versions and `./humboldt trace disc:span:11:right` to inspect the word-order qualification. Rebuild with `./humboldt build --force`. Regenerate the reading with `python3 tools/render_section_reading_v2.py translations/discourse --write`. The contents on pp. 474–475 lie outside the translation. The provisional printed base and the lack of manuscript collation apply throughout.
 
 **Vocabulary review — D042.** Brett approved the English and annotations, with no inline comments or suggestions. The review record preserves the exact Roughdraft return and links to the opened version. [Review record](../translations/vocabulary/review.json)
 
