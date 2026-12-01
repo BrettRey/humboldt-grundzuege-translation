@@ -38,10 +38,6 @@
     ["“fixed form”", "*fixed form*"],
     ["“thoughts”", "‘thoughts’"]
   ],
-  "EFootnotes.note:period": [
-    ["A “period” here", "A *period* here"],
-    ["is an extended, articulated sentence, rather than a full stop. Periodenbau", "means ‘an extended, articulated sentence’, rather than ‘a full stop’. *Periodenbau*"]
-  ],
   "EFootnotes.note:basic-sounds": [
     ["“Basic sounds” (Grundlaute)", "*Basic sounds* (*Grundlaute*)"],
     ["modern term phonemes.", "modern term *phonemes*."]

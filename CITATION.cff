@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite this project and identify the commit or version consulted."
+message: "Please cite the edition version and the numbered passage consulted."
 title: "Humboldt Grundzüge: provisional English translation and linked research apparatus"
 type: dataset
 authors:
   - family-names: Reynolds
     given-names: Brett
-version: 0.2.1
-date-released: 2026-11-15
-url: "https://github.com/BrettRey/humboldt-grundzuege-translation"
+version: "2026.12.01"
+date-released: 2026-12-01
+url: "https://github.com/BrettRey/humboldt-grundzuege-translation/tree/edition-2026-12-01"
 repository-code: "https://github.com/BrettRey/humboldt-grundzuege-translation"
 abstract: "An AI-assisted provisional research translation, contextual termbase, source-linked editorial records and standard-library Python edition tools. Source and validation limits are recorded in the repository."
 license:

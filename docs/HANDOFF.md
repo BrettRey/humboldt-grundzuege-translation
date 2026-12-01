@@ -1,5 +1,7 @@
 # Project handoff
-<!-- SUMMARY: Complete discourse division through audit and revision · status: English and annotation review completed · updated: 2026-12-01 -->
+<!-- SUMMARY: Complete provisional edition · status: whole-book revisions approved and incorporated · updated: 2026-12-01 -->
+
+**First complete edition — D046–D048.** The [edition dated 1 December 2026](edition-2026-12-01.md) fixes all 151 passage labels in the surviving 1906 text, including 62a and 62b. The recovered sound-system [review event](../translations/sound-system/review.json) completes the record of English-reading reviews. The release uses the checked 1906 printed basis. A whole-book terminology check evaluated the distinctions among *Rede*, *Satz*, *Periode*, *Sprachform* and related terms. Brett approved the [whole-book revisions](../translations/complete-edition-2026-12-01/audit.md) in Roughdraft, and the release records the ten revised passages, amended note and amended guide entry.
 
 **Discourse review — D045.** Roughdraft returned “approved as is” for passages 127–149. The saved return adds only the overall comment. The [review record](../translations/discourse/review.json) preserves the exact return and completion event. English text, footnotes and terminology guide are unchanged. Source and translation fidelity remain provisional.
 

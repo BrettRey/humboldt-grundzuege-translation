@@ -10,7 +10,7 @@ The provisional source is the 1906 printed edition. The coordinator checked ever
 
 Three independent candidates, two fresh audits of all 120 source blocks and one source-based revision underlie this text. Historical judgments about languages and peoples remain Humboldt’s. Footnotes distinguish his notes (Humboldt), the 1906 editor’s deletion reports (1906 Ed.) and our explanations or qualifications (Trans.), in one Arabic sequence. Recurring terms are explained in the guide below.
 
-**Review:** English readability and annotation review is pending. This review does not certify German fidelity. The [comparison and dispositions](comparison.md), [linked note records](notes.json) and [verification](verification.json) preserve alternatives, source limits and checks.
+**Review:** The English reading and annotation review was completed on 17 November 2026. The translation follows the provisional 1906 printed base. The [comparison and dispositions](comparison.md), [linked note records](notes.json) and [verification](verification.json) document the source checks and alternatives.
 
 ## b. The procedure of language in forming discourse.
 

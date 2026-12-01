@@ -123,6 +123,10 @@ def model():
             paragraphs = [dict(number=147, sentences=[dict(source_id='p147:' + s['id'], english=s['text']) for s in final['sentences']], typographic_groups=[list(range(1, len(final['sentences']) + 1))])]
         else:
             paragraphs = final['paragraphs']
+        if 'reading_update' in spec:
+            update = read(ROOT / spec['reading_update'])[spec['folder']]
+            paragraphs = [update['paragraphs'].get(str(p['number']), p) for p in paragraphs]
+            annotation['notes'] = [update['notes'].get(n['id'], n) for n in annotation['notes']]
         wanted = {str(p['number']) for p in paragraphs}
         heading_ids = {h['id'] for h in source.get('headings', [])}
         selected = [n.copy() for n in annotation['notes']

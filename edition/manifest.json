@@ -79,6 +79,10 @@
     {
       "path": "passages/discourse-127-149/records.json",
       "sha256": "5a543a966356f27eea70d80541b0d9cd53d939f80e075294417ef3c228d59d21"
+    },
+    {
+      "path": "passages/complete-edition-2026-12-01/records.json",
+      "sha256": "0ea7903c8f4436c99aeb2181ac946a94a4e78344c793bda87b1a72721940d2e6"
     }
   ],
   "format": "humboldt.edition",
@@ -452,7 +456,7 @@
     {
       "section": "72",
       "source_id": "grundzuege-072-v1",
-      "target_id": "en72-revised-v2"
+      "target_id": "revision-text-22e3b34c-8b9e-5f5f-9973-093fe9af47c9"
     },
     {
       "section": "73",
@@ -462,7 +466,7 @@
     {
       "section": "74",
       "source_id": "grundzuege-074-v1",
-      "target_id": "en74-revised-v2"
+      "target_id": "revision-text-b62beca4-aaf0-55ac-ae4c-cd5573c0fa2b"
     },
     {
       "section": "75",
@@ -697,7 +701,7 @@
     {
       "section": "121",
       "source_id": "grundzuege-121-v1",
-      "target_id": "en121-revised-v2"
+      "target_id": "revision-text-dd3ed8b2-71c7-5c4a-b14e-cd2273c6aa82"
     },
     {
       "section": "122",
@@ -772,22 +776,22 @@
     {
       "section": "136",
       "source_id": "grundzuege-136-v1",
-      "target_id": "en136-revised-v2"
+      "target_id": "revision-text-8255ce28-d8d7-5318-85b2-9e847afbf02f"
     },
     {
       "section": "137",
       "source_id": "grundzuege-137-v1",
-      "target_id": "en137-revised-v2"
+      "target_id": "revision-text-52c61a1a-ab29-5ceb-947a-0bfde4e176c9"
     },
     {
       "section": "138",
       "source_id": "grundzuege-138-v1",
-      "target_id": "en138-revised-v2"
+      "target_id": "revision-text-937cc7a3-66ab-587c-9156-4f794cf35ea7"
     },
     {
       "section": "139",
       "source_id": "grundzuege-139-v1",
-      "target_id": "en139-revised-v2"
+      "target_id": "revision-text-6a45313a-222c-5f42-b39f-e89107363e86"
     },
     {
       "section": "140",
@@ -797,12 +801,12 @@
     {
       "section": "141",
       "source_id": "grundzuege-141-v1",
-      "target_id": "en141-revised-v2"
+      "target_id": "revision-text-5f1346d1-5675-5eed-a563-cd055f2d7300"
     },
     {
       "section": "142",
       "source_id": "grundzuege-142-v1",
-      "target_id": "en142-revised-v2"
+      "target_id": "revision-text-e4e11660-952d-5917-b935-b6ddbb4ee231"
     },
     {
       "section": "143",
@@ -822,7 +826,7 @@
     {
       "section": "146",
       "source_id": "grundzuege-146-v1",
-      "target_id": "en146-revised-v2"
+      "target_id": "revision-text-170bc0d4-882d-570b-b43f-36636a83bf36"
     },
     {
       "section": "147",

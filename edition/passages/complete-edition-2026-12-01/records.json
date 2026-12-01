@@ -1,0 +1,2035 @@
+{
+  "format": "humboldt.passage",
+  "id": "complete-edition-2026-12-01",
+  "layouts": [
+    {
+      "analysis_id": "complete:p72:layout",
+      "label": "§72",
+      "paragraph_id": "complete:p72:p",
+      "segments": [
+        {
+          "id": "complete:p72:s1",
+          "kind": "rendering",
+          "label": "§72 rendering 1",
+          "source_units": [
+            "p72:de:s1"
+          ],
+          "text": "A word is a sound that designates a concept."
+        },
+        {
+          "id": "complete:p72:s2",
+          "kind": "rendering",
+          "label": "§72 rendering 2",
+          "source_units": [
+            "p72:de:s2"
+          ],
+          "text": "Every word therefore has a unity of sound and a unity of concept. Where sounds are combined, accent produces their unity."
+        },
+        {
+          "id": "complete:p72:s3",
+          "kind": "rendering",
+          "label": "§72 rendering 3",
+          "source_units": [
+            "p72:de:s3"
+          ],
+          "text": "The simple word is the true individual in language."
+        },
+        {
+          "id": "complete:p72:s4",
+          "kind": "rendering",
+          "label": "§72 rendering 4",
+          "source_units": [
+            "p72:de:s4"
+          ],
+          "text": "It contains the entire operation of the understanding in language. It is itself the form in which the mind takes what it has transformed into its own subjectivity and sets it outside itself again as an object (§39). Analysing the word in turn yields the syllable and the letter. These are only elements of language and are no longer language."
+        },
+        {
+          "id": "complete:p72:s5",
+          "kind": "rendering",
+          "label": "§72 rendering 5",
+          "source_units": [
+            "p72:de:s5"
+          ],
+          "text": "All words, including compound words, are the constituents and material of discourse, and the vocabulary of a language therefore contains the entire material of a nation’s thought."
+        },
+        {
+          "id": "complete:p72:s6",
+          "kind": "rendering",
+          "label": "§72 rendering 6",
+          "source_units": [
+            "p72:de:s6"
+          ],
+          "text": "The word shares the whole nature of language described above. It has the same objectivity and subjectivity (§40), exercises the same power over human beings (§42) and is equally subject to their freedom (§51). It shapes objects into the distinctive ideal world that language as a whole puts in place of the actual world (§39)."
+        },
+        {
+          "id": "complete:p72:s7",
+          "kind": "rendering",
+          "label": "§72 rendering 7",
+          "source_units": [
+            "p72:de:s7"
+          ],
+          "text": "The distinctive way in which language apprehends things consists chiefly in this, that individual subjectivity, remaining constant, takes and treats all the constituents of language in the same way and attaches itself to each of them. This way of apprehending things arises more from the ideal than from the material part of languages, more from the mode of presentation they provide than from the sounds used in them."
+        },
+        {
+          "id": "complete:p72:s8",
+          "kind": "rendering",
+          "label": "§72 rendering 8",
+          "source_units": [
+            "p72:de:s8"
+          ],
+          "text": "Words that pass from generation to generation and from nation to nation, with little change in sound and designating definite objects, can therefore bear this distinctive character only faintly on their face. It emerges only in their use and in the way they supplement, limit, and determine one another."
+        },
+        {
+          "id": "complete:p72:s9",
+          "kind": "rendering",
+          "label": "§72 rendering 9",
+          "source_units": [
+            "p72:de:s9"
+          ],
+          "text": "Where this use is known only from scanty samples, as with the languages of uncultivated nations, mere knowledge of the words, which for that very reason is also incomplete, is insufficient to get to the bottom of what is distinctive about the language in its most important respect."
+        }
+      ],
+      "source_version": "grundzuege-072-v1",
+      "version_id": "revision-text-22e3b34c-8b9e-5f5f-9973-093fe9af47c9"
+    },
+    {
+      "analysis_id": "complete:p74:layout",
+      "label": "§74",
+      "paragraph_id": "complete:p74:p",
+      "segments": [
+        {
+          "id": "complete:p74:s1",
+          "kind": "rendering",
+          "label": "§74 rendering 1",
+          "source_units": [
+            "p74:de:s1"
+          ],
+          "text": "When these languages are grouped together as a class of their own, however, one must be clear about the basis on which this is done."
+        },
+        {
+          "id": "complete:p74:s2",
+          "kind": "rendering",
+          "label": "§74 rendering 2",
+          "source_units": [
+            "p74:de:s2"
+          ],
+          "text": "This classification cannot be called purely factual."
+        },
+        {
+          "id": "complete:p74:s3",
+          "kind": "rendering",
+          "label": "§74 rendering 3",
+          "source_units": [
+            "p74:de:s3"
+          ],
+          "text": "For a large proportion of languages, however polysyllabic they may be, can be traced back by analysis to monosyllabic roots, and if one goes back in thought to the origin of languages, the most natural thing is to assign just one simple sound to a simple concept."
+        },
+        {
+          "id": "complete:p74:s4",
+          "kind": "rendering",
+          "label": "§74 rendering 4",
+          "source_units": [
+            "p74:de:s4"
+          ],
+          "text": "This should not, however, be taken to mean that every stem word must necessarily be monosyllabic."
+        },
+        {
+          "id": "complete:p74:s5",
+          "kind": "rendering",
+          "label": "§74 rendering 5",
+          "source_units": [
+            "p74:de:s5"
+          ],
+          "text": "Our investigation of language can never go back to the beginning. In it a stem word is a relative concept, defined by its relation to other words. Any of our languages may have begun with many polysyllabic words alongside monosyllabic ones."
+        },
+        {
+          "id": "complete:p74:s6",
+          "kind": "rendering",
+          "label": "§74 rendering 6",
+          "source_units": [
+            "p74:de:s6"
+          ],
+          "text": "Conversely, even monosyllabic languages do not exhibit this property in its pure form. When two words in them come together to form a compound concept, it is solely the accent that either binds them together or still keeps them apart by bringing each out separately."
+        },
+        {
+          "id": "complete:p74:s7",
+          "kind": "rendering",
+          "label": "§74 rendering 7",
+          "source_units": [
+            "p74:de:s7"
+          ],
+          "text": "It would probably be all but impossible to decide whether this separation also keeps the concepts further apart in the understanding, or whether their connection leads one to regard the peculiarity of pronunciation as merely that, without taking it to mark a division between words."
+        },
+        {
+          "id": "complete:p74:s8",
+          "kind": "rendering",
+          "label": "§74 rendering 8",
+          "source_units": [
+            "p74:de:s8"
+          ],
+          "text": "There is good reason, however, to maintain that keeping the sounds separate where the close connection makes the concepts one interferes with the effect on the mind of dividing discourse into proper and appropriate units, each forming a whole word."
+        },
+        {
+          "id": "complete:p74:s9",
+          "kind": "rendering",
+          "label": "§74 rendering 9",
+          "source_units": [
+            "p74:de:s9"
+          ],
+          "text": "In any individual case it may make no difference whether the division of sounds keeps pace with the division of thought."
+        },
+        {
+          "id": "complete:p74:s10",
+          "kind": "rendering",
+          "label": "§74 rendering 10",
+          "source_units": [
+            "p74:de:s10"
+          ],
+          "text": "Taken together, however, the cases are unmistakably important, and the systematic breaking up of sounds into separate syllables must adversely affect the flow of thought."
+        },
+        {
+          "id": "complete:p74:s11",
+          "kind": "rendering",
+          "label": "§74 rendering 11",
+          "source_units": [
+            "p74:de:s11"
+          ],
+          "text": "Yet these subtler effects of language on the mind have probably never been investigated in China itself. In nature, other circumstances that arise alongside an imbalance usually compensate for it, so that on the whole the result is the same as where the imbalance does not occur."
+        }
+      ],
+      "source_version": "grundzuege-074-v1",
+      "version_id": "revision-text-b62beca4-aaf0-55ac-ae4c-cd5573c0fa2b"
+    },
+    {
+      "analysis_id": "complete:p121:layout",
+      "label": "§121",
+      "paragraph_id": "complete:p121:p",
+      "segments": [
+        {
+          "id": "complete:p121:s1",
+          "kind": "rendering",
+          "label": "§121 rendering 1",
+          "source_units": [
+            "p121:de:s1"
+          ],
+          "text": "This gives us no reason to require a language to possess a set of root words that can be regarded as the source of all the rest."
+        },
+        {
+          "id": "complete:p121:s2",
+          "kind": "rendering",
+          "label": "§121 rendering 2",
+          "source_units": [
+            "p121:de:s2"
+          ],
+          "text": "Even where such words exist, derived words are also used, and used most frequently, to designate new concepts."
+        },
+        {
+          "id": "complete:p121:s3",
+          "kind": "rendering",
+          "label": "§121 rendering 3",
+          "source_units": [
+            "p121:de:s3"
+          ],
+          "text": "But the root words cannot be passed over here."
+        },
+        {
+          "id": "complete:p121:s4",
+          "kind": "rendering",
+          "label": "§121 rendering 4",
+          "source_units": [
+            "p121:de:s4"
+          ],
+          "text": "For they plainly have a twofold significance, grammatical and lexical."
+        },
+        {
+          "id": "complete:p121:s5",
+          "kind": "rendering",
+          "label": "§121 rendering 5",
+          "source_units": [
+            "p121:de:s5"
+          ],
+          "text": "In connected discourse they can appear without grammatical alteration either not at all or only under certain conditions, and they serve as stem words for derivation and compounding."
+        },
+        {
+          "id": "complete:p121:s6",
+          "kind": "rendering",
+          "label": "§121 rendering 6",
+          "source_units": [
+            "p121:de:s6"
+          ],
+          "text": "In some languages, such as Sanskrit and Welsh, it has become customary in lexicography to trace every word back to one of the posited roots."
+        },
+        {
+          "id": "complete:p121:s7",
+          "kind": "rendering",
+          "label": "§121 rendering 7",
+          "source_units": [
+            "p121:de:s7"
+          ],
+          "text": "Yet there is probably no language of this structure in which striking examples could not be found to show how unfounded such a procedure is."
+        },
+        {
+          "id": "complete:p121:s8",
+          "kind": "rendering",
+          "label": "§121 rendering 8",
+          "source_units": [
+            "p121:de:s8"
+          ],
+          "text": "Alongside the majority of words that lend themselves readily and easily to derivation from the roots, there are always many that can be brought under them only by forced and fanciful contrivance."
+        }
+      ],
+      "source_version": "grundzuege-121-v1",
+      "version_id": "revision-text-dd3ed8b2-71c7-5c4a-b14e-cd2273c6aa82"
+    },
+    {
+      "analysis_id": "complete:p136:layout",
+      "label": "§136",
+      "paragraph_id": "complete:p136:p",
+      "segments": [
+        {
+          "id": "complete:p136:s1",
+          "kind": "rendering",
+          "label": "§136 rendering 1",
+          "source_units": [
+            "disc:p136:de:s1"
+          ],
+          "text": "It is difficult to ascertain how a particular grammatical view exists in a people, what it rests on in the mind, and how its deficiency or perfection affects the way people think and feel."
+        },
+        {
+          "id": "complete:p136:s2",
+          "kind": "rendering",
+          "label": "§136 rendering 2",
+          "source_units": [
+            "disc:p136:de:s2"
+          ],
+          "text": "The design of our philosophical grammar to date, and indeed of all grammar that has so far been treated scientifically, does not really lead to a solution. It treats language far more as a finished and lifeless product of the mind than as an internal, living activity of the mind."
+        },
+        {
+          "id": "complete:p136:s3",
+          "kind": "rendering",
+          "label": "§136 rendering 3",
+          "source_units": [
+            "disc:p136:de:s3"
+          ],
+          "text": "Yet every deeper understanding of language depends on this point."
+        },
+        {
+          "id": "complete:p136:s4",
+          "kind": "rendering",
+          "label": "§136 rendering 4",
+          "source_units": [
+            "disc:p136:de:s4"
+          ],
+          "text": "The difficulty lies chiefly in what must be separated here. We must separate form from form, rather than form from matter. The form of thought, equally indispensable to language, must be distinguished from the form peculiar to language itself."
+        },
+        {
+          "id": "complete:p136:s5",
+          "kind": "rendering",
+          "label": "§136 rendering 5",
+          "source_units": [
+            "disc:p136:de:s5"
+          ],
+          "text": "By *form* we can mean only law, direction and manner of proceeding."
+        },
+        {
+          "id": "complete:p136:s6",
+          "kind": "rendering",
+          "label": "§136 rendering 6",
+          "source_units": [
+            "disc:p136:de:s6"
+          ],
+          "text": "As celestial bodies follow an orbit and organic forces act in determinate ways, so our thinking and speaking move along tracks that are in part given from the outset and in part established by habit."
+        },
+        {
+          "id": "complete:p136:s7",
+          "kind": "rendering",
+          "label": "§136 rendering 7",
+          "source_units": [
+            "disc:p136:de:s7"
+          ],
+          "text": "Language completes thinking. At the same time it is a means of putting a thought outside oneself and facing it, both to communicate it to others and to let it act back on the subject."
+        },
+        {
+          "id": "complete:p136:s8",
+          "kind": "rendering",
+          "label": "§136 rendering 8",
+          "source_units": [
+            "disc:p136:de:s8"
+          ],
+          "text": "Language therefore contains the form of completed thinking. It also contains another form, more peculiar to language itself, which concerns the symbol into which language shapes thought more than the essence of the thought."
+        },
+        {
+          "id": "complete:p136:s9",
+          "kind": "rendering",
+          "label": "§136 rendering 9",
+          "source_units": [
+            "disc:p136:de:s9"
+          ],
+          "text": "Both lie within the domain of grammar and are inseparable, since language fuses them synthetically into one. Yet the latter must be given its due, for it is all too often overlooked and misconstrued."
+        },
+        {
+          "id": "complete:p136:s10",
+          "kind": "rendering",
+          "label": "§136 rendering 10",
+          "source_units": [
+            "disc:p136:de:s10"
+          ],
+          "text": "What is pure thinking in language rests on judgement and understanding. What language adds in lending thought a body requires the creative imagination, the same faculty that places a whole world of sounds between human beings and reality."
+        },
+        {
+          "id": "complete:p136:s11",
+          "kind": "rendering",
+          "label": "§136 rendering 11",
+          "source_units": [
+            "disc:p136:de:s11"
+          ],
+          "text": "Because this faculty can be more or less active and generative, and can leave thought more or less in its nakedness, if the expression may be permitted, we are led to try to separate thought and language, which properly speaking are inseparable."
+        },
+        {
+          "id": "complete:p136:s12",
+          "kind": "rendering",
+          "label": "§136 rendering 12",
+          "source_units": [
+            "disc:p136:de:s12"
+          ],
+          "text": "Indeed, since language in turn is also a limitation, a condition of finite beings, one tends to picture pure thinking, of which one can form no concept at all, as an immeasurable magnitude. One can then compare with it thinking coloured by language in different ways and to different degrees."
+        },
+        {
+          "id": "complete:p136:s13",
+          "kind": "rendering",
+          "label": "§136 rendering 13",
+          "source_units": [
+            "disc:p136:de:s13"
+          ],
+          "text": "Grammatical form, with which alone we are concerned here, is the form of a combination, and every combination must strive towards a whole in which the ground of its combination lies."
+        },
+        {
+          "id": "complete:p136:s14",
+          "kind": "rendering",
+          "label": "§136 rendering 14",
+          "source_units": [
+            "disc:p136:de:s14"
+          ],
+          "text": "Thinking in itself allows wholes to be formed with great freedom and on an almost unlimited scale."
+        },
+        {
+          "id": "complete:p136:s15",
+          "kind": "rendering",
+          "label": "§136 rendering 15",
+          "source_units": [
+            "disc:p136:de:s15"
+          ],
+          "text": "Grammatical form has more narrowly defined limits. A whole is complete in it when every word in a chain of words depends directly or indirectly on governing words and this dependence conditions comprehension."
+        },
+        {
+          "id": "complete:p136:s16",
+          "kind": "rendering",
+          "label": "§136 rendering 16",
+          "source_units": [
+            "disc:p136:de:s16"
+          ],
+          "text": "Where dependence on other governing words begins, a new whole begins."
+        },
+        {
+          "id": "complete:p136:s17",
+          "kind": "rendering",
+          "label": "§136 rendering 17",
+          "source_units": [
+            "disc:p136:de:s17"
+          ],
+          "text": "This is common to both forms present in language. But they differ in the whole towards which each tends. The form of thought tends towards the unity of the sentence, simple or composite. The form of language tends towards the unity of the period."
+        },
+        {
+          "id": "complete:p136:s18",
+          "kind": "rendering",
+          "label": "§136 rendering 18",
+          "source_units": [
+            "disc:p136:de:s18"
+          ],
+          "text": "In the sentence the principle of unity consists solely in the relations of thought among its parts. In the period the relations of language are added, with constant regard for intelligibility and what is being stated. This applies both to language as the embodiment of thought in sensible form and to language as a definitely regulated and limited organ."
+        }
+      ],
+      "source_version": "grundzuege-136-v1",
+      "version_id": "revision-text-8255ce28-d8d7-5318-85b2-9e847afbf02f"
+    },
+    {
+      "analysis_id": "complete:p137:layout",
+      "label": "§137",
+      "paragraph_id": "complete:p137:p",
+      "segments": [
+        {
+          "id": "complete:p137:s1",
+          "kind": "rendering",
+          "label": "§137 rendering 1",
+          "source_units": [
+            "disc:p137:de:s1"
+          ],
+          "text": "The period, then, unites the form of thought and the form of language and is the whole at which grammar aims. Its structural framework, together with the shaping of the individual grammatical parts to fit it, constitutes the grammatical form of the language. In that form lies the distinctiveness of its grammatical view."
+        },
+        {
+          "id": "complete:p137:s2",
+          "kind": "rendering",
+          "label": "§137 rendering 2",
+          "source_units": [
+            "disc:p137:de:s2"
+          ],
+          "text": "If we are to ascertain how human beings bring about the combination of discourse, as I said at the beginning of this section, we must first attend to the points touched on here, even though the actual course by which language is invented is naturally quite different."
+        },
+        {
+          "id": "complete:p137:s3",
+          "kind": "rendering",
+          "label": "§137 rendering 3",
+          "source_units": [
+            "disc:p137:de:s3"
+          ],
+          "text": "What matters first and foremost is how speakers relate expression to thought, how they give scope to thought, how far they make thought fruitful through language, how they treat the individual word classes in keeping with this, how they understand grammatical concepts where these admit of different conceptions, and whether they assign forms that correspond directly to those concepts or make do with substitutes."
+        },
+        {
+          "id": "complete:p137:s4",
+          "kind": "rendering",
+          "label": "§137 rendering 4",
+          "source_units": [
+            "disc:p137:de:s4"
+          ],
+          "text": "This part of grammar can also be demonstrated in languages by means of concepts alone, without going into their technical means, let alone their sounds."
+        },
+        {
+          "id": "complete:p137:s5",
+          "kind": "rendering",
+          "label": "§137 rendering 5",
+          "source_units": [
+            "disc:p137:de:s5"
+          ],
+          "text": "Since we have also distinguished the form of thought from the form of language within language itself, and since the period belongs quite specifically to the form of language, the supreme guiding principle here is that grammatical form exists wholly for and through language. In other words, grammatical form must itself lead and guide comprehension, with the meaning of the words and their connection in thought playing at most a supporting role."
+        },
+        {
+          "id": "complete:p137:s6",
+          "kind": "rendering",
+          "label": "§137 rendering 6",
+          "source_units": [
+            "disc:p137:de:s6"
+          ],
+          "text": "For the effect of grammatical form rests on concentration upon language, on its permeating thought so completely that it stands out on every side."
+        }
+      ],
+      "source_version": "grundzuege-137-v1",
+      "version_id": "revision-text-52c61a1a-ab29-5ceb-947a-0bfde4e176c9"
+    },
+    {
+      "analysis_id": "complete:p138:layout",
+      "label": "§138",
+      "paragraph_id": "complete:p138:p",
+      "segments": [
+        {
+          "id": "complete:p138:s1",
+          "kind": "rendering",
+          "label": "§138 rendering 1",
+          "source_units": [
+            "disc:p138:de:s1"
+          ],
+          "text": "The distinctions attempted here are so fine that they must be illustrated by examples if they are to escape the charge of hairsplitting."
+        },
+        {
+          "id": "complete:p138:s2",
+          "kind": "rendering",
+          "label": "§138 rendering 2",
+          "source_units": [
+            "disc:p138:de:s2"
+          ],
+          "text": "In any language every verb can be regarded either as the designation of an action or as the means of linking the sentence together."
+        },
+        {
+          "id": "complete:p138:s3",
+          "kind": "rendering",
+          "label": "§138 rendering 3",
+          "source_units": [
+            "disc:p138:de:s3"
+          ],
+          "text": "Only the latter is the grammatical view. Only those trained in grammar hold it with perfectly clear awareness, but if a language’s verb has a definite form that always presents itself as distinct from every other part of speech, that view belongs to its speakers as the organic organization of their language. This holds whether we regard the people’s distinctive cast of mind as producing their language, as being produced by it, or as both at once."
+        },
+        {
+          "id": "complete:p138:s4",
+          "kind": "rendering",
+          "label": "§138 rendering 4",
+          "source_units": [
+            "disc:p138:de:s4"
+          ],
+          "text": "In Guarani, as in many other languages, the plural is indicated only by a specific numeral used with the noun, by the sense of the expression, or by adding ‘many’ to the noun."
+        },
+        {
+          "id": "complete:p138:s5",
+          "kind": "rendering",
+          "label": "§138 rendering 5",
+          "source_units": [
+            "disc:p138:de:s5"
+          ],
+          "text": "Other languages, notably Quechua, do have plural marking but use it only where an added numeral or some other indication does not already make it clear that the plural is meant. Even when noun and verb occur together, the noun alone bears the marking."
+        },
+        {
+          "id": "complete:p138:s6",
+          "kind": "rendering",
+          "label": "§138 rendering 6",
+          "source_units": [
+            "disc:p138:de:s6"
+          ],
+          "text": "In all these cases the plural is therefore marked solely for comprehension, for the sake of thought. It is not marked for the sake of language itself, for the fitness of making sound correspond to concept in each instance."
+        },
+        {
+          "id": "complete:p138:s7",
+          "kind": "rendering",
+          "label": "§138 rendering 7",
+          "source_units": [
+            "disc:p138:de:s7"
+          ],
+          "text": "Delaware, Mexican, Totonac and other languages distinguish in several respects, especially in plural marking, between words for animate and inanimate things. Some even restrict plural marking proper to the former."
+        },
+        {
+          "id": "complete:p138:s8",
+          "kind": "rendering",
+          "label": "§138 rendering 8",
+          "source_units": [
+            "disc:p138:de:s8"
+          ],
+          "text": "In this way they introduce into language a distinction taken from nature and foreign to grammar."
+        },
+        {
+          "id": "complete:p138:s9",
+          "kind": "rendering",
+          "label": "§138 rendering 9",
+          "source_units": [
+            "disc:p138:de:s9"
+          ],
+          "text": "The same can be said of gender in languages that treat as genderless all words for things that have no actual sex in nature."
+        },
+        {
+          "id": "complete:p138:s10",
+          "kind": "rendering",
+          "label": "§138 rendering 10",
+          "source_units": [
+            "disc:p138:de:s10"
+          ],
+          "text": "By contrast, languages that assign a gender to every word elevate the gender distinction into a truly grammatical one, peculiar to language and made by and for it, by altering the nature of things for the purposes of grammatical usage."
+        },
+        {
+          "id": "complete:p138:s11",
+          "kind": "rendering",
+          "label": "§138 rendering 11",
+          "source_units": [
+            "disc:p138:de:s11"
+          ],
+          "text": "Admittedly, languages that follow a different method do this too. English classes the ship with female beings, and Mexican classes stars and clouds with animate beings."
+        },
+        {
+          "id": "complete:p138:s12",
+          "kind": "rendering",
+          "label": "§138 rendering 12",
+          "source_units": [
+            "disc:p138:de:s12"
+          ],
+          "text": "In the first of these exceptions, the choice of the feminine is itself expressive and is in turn meaningfully modified by the name *Kriegsmann* (*the man of war*) for *Kriegsschiff* ‘warship’. The beauty of this exception is that gender alone, feminine or neuter, indicates whether the ship is under sail and thus alive or at rest. The oddity is that even *Kriegsmann* (*the man of war*) is then incongruously joined to the feminine pronoun."
+        },
+        {
+          "id": "complete:p138:s13",
+          "kind": "rendering",
+          "label": "§138 rendering 13",
+          "source_units": [
+            "disc:p138:de:s13"
+          ],
+          "text": "Through the other exception, the Mexican language leaves its people a monument to what the childish, undeveloped sensibility of humankind in its beginnings regarded as alive in lifeless nature."
+        },
+        {
+          "id": "complete:p138:s14",
+          "kind": "rendering",
+          "label": "§138 rendering 14",
+          "source_units": [
+            "disc:p138:de:s14"
+          ],
+          "text": "Neither exception, however, arises out of a grammatical view or passes into one."
+        },
+        {
+          "id": "complete:p138:s15",
+          "kind": "rendering",
+          "label": "§138 rendering 15",
+          "source_units": [
+            "disc:p138:de:s15"
+          ],
+          "text": "Greek and Latin have the accusative-and-infinitive construction, and they, along with Sanskrit and other languages, have the construction with participles used absolutely."
+        },
+        {
+          "id": "complete:p138:s16",
+          "kind": "rendering",
+          "label": "§138 rendering 16",
+          "source_units": [
+            "disc:p138:de:s16"
+          ],
+          "text": "These constructions, however, do not arise from the functions of thinking alone in language. A systematic enumeration of all composite sentences would never yield them. Only once given can they be explained and justified logically."
+        },
+        {
+          "id": "complete:p138:s17",
+          "kind": "rendering",
+          "label": "§138 rendering 17",
+          "source_units": [
+            "disc:p138:de:s17"
+          ],
+          "text": "They therefore belong properly to the form of language and, as they are peculiar to certain languages, to a particular view of that form."
+        }
+      ],
+      "source_version": "grundzuege-138-v1",
+      "version_id": "revision-text-937cc7a3-66ab-587c-9156-4f794cf35ea7"
+    },
+    {
+      "analysis_id": "complete:p139:layout",
+      "label": "§139",
+      "paragraph_id": "complete:p139:p",
+      "segments": [
+        {
+          "id": "complete:p139:s1",
+          "kind": "rendering",
+          "label": "§139 rendering 1",
+          "source_units": [
+            "disc:p139:de:s1"
+          ],
+          "text": "If we look more closely at the examples just given, we are led to a further distinction."
+        },
+        {
+          "id": "complete:p139:s2",
+          "kind": "rendering",
+          "label": "§139 rendering 2",
+          "source_units": [
+            "disc:p139:de:s2"
+          ],
+          "text": "When animacy is taken into account, something from the living perception of nature is brought into language and produces a grammatical distinction that in no way concerns the form of thinking."
+        },
+        {
+          "id": "complete:p139:s3",
+          "kind": "rendering",
+          "label": "§139 rendering 3",
+          "source_units": [
+            "disc:p139:de:s3"
+          ],
+          "text": "In discussing constructions, we set the form of language squarely against the form of thought."
+        },
+        {
+          "id": "complete:p139:s4",
+          "kind": "rendering",
+          "label": "§139 rendering 4",
+          "source_units": [
+            "disc:p139:de:s4"
+          ],
+          "text": "The form of language can, however, be distinguished from both sources of influence. In the one case something foreign to it was imposed upon it, while in the other it added something peculiar to itself."
+        },
+        {
+          "id": "complete:p139:s5",
+          "kind": "rendering",
+          "label": "§139 rendering 5",
+          "source_units": [
+            "disc:p139:de:s5"
+          ],
+          "text": "A threefold principle does indeed act on language, precisely in the manner that becomes apparent here."
+        },
+        {
+          "id": "complete:p139:s6",
+          "kind": "rendering",
+          "label": "§139 rendering 6",
+          "source_units": [
+            "disc:p139:de:s6"
+          ],
+          "text": "Language is governed by the laws of thinking, and thinking is possible only with the aid of language."
+        },
+        {
+          "id": "complete:p139:s7",
+          "kind": "rendering",
+          "label": "§139 rendering 7",
+          "source_units": [
+            "disc:p139:de:s7"
+          ],
+          "text": "But insofar as language symbolizes reality, and discourse is an image of the objects and events with which it deals, our perception of the world acts upon language. Whatever in reality most strongly stirs the senses is readily carried over into it."
+        },
+        {
+          "id": "complete:p139:s8",
+          "kind": "rendering",
+          "label": "§139 rendering 8",
+          "source_units": [
+            "disc:p139:de:s8"
+          ],
+          "text": "Finally, as the organ of thinking and of the representation of the world, language has its own form. Where a feeling for this form and an intimation of it are strong, they stamp language with an unmistakable character."
+        },
+        {
+          "id": "complete:p139:s9",
+          "kind": "rendering",
+          "label": "§139 rendering 9",
+          "source_units": [
+            "disc:p139:de:s9"
+          ],
+          "text": "I believe that in this way I have shown that the pure form of language exists in human beings and secured its place among the tendencies of the mind."
+        },
+        {
+          "id": "complete:p139:s10",
+          "kind": "rendering",
+          "label": "§139 rendering 10",
+          "source_units": [
+            "disc:p139:de:s10"
+          ],
+          "text": "But since a people’s linguistic capacity and the perfection of its language depend above all on how its sense for language stands in relation to this form, we must dwell on it longer."
+        }
+      ],
+      "source_version": "grundzuege-139-v1",
+      "version_id": "revision-text-6a45313a-222c-5f42-b39f-e89107363e86"
+    },
+    {
+      "analysis_id": "complete:p141:layout",
+      "label": "§141",
+      "paragraph_id": "complete:p141:p",
+      "segments": [
+        {
+          "id": "complete:p141:s1",
+          "kind": "rendering",
+          "label": "§141 rendering 1",
+          "source_units": [
+            "disc:p141:de:s1"
+          ],
+          "text": "We see this pure, unconditional and pervasive predominance of the form of language most perfectly in the structure of Greek discourse."
+        },
+        {
+          "id": "complete:p141:s2",
+          "kind": "rendering",
+          "label": "§141 rendering 2",
+          "source_units": [
+            "disc:p141:de:s2"
+          ],
+          "text": "Old Indic exhibits it to a lesser degree, owing to a tendency to compress concepts in ways that are not always apt and to a lack of particles that divide up discourse and modify the relation of its parts."
+        },
+        {
+          "id": "complete:p141:s3",
+          "kind": "rendering",
+          "label": "§141 rendering 3",
+          "source_units": [
+            "disc:p141:de:s3"
+          ],
+          "text": "Latin too, though perhaps more dignified and at least more visibly solemn, is less supple in this respect."
+        },
+        {
+          "id": "complete:p141:s4",
+          "kind": "rendering",
+          "label": "§141 rendering 4",
+          "source_units": [
+            "disc:p141:de:s4"
+          ],
+          "text": "Yet in all three, the form of language takes the same course. All the parts of discourse are grammatically formed and combine with a freedom that is wide and ample while remaining subject to law."
+        },
+        {
+          "id": "complete:p141:s5",
+          "kind": "rendering",
+          "label": "§141 rendering 5",
+          "source_units": [
+            "disc:p141:de:s5"
+          ],
+          "text": "That grammatical formation and this freedom are less pervasive in the more recent Sanskrit-related languages, and the pure form of language consequently has less sway in them."
+        },
+        {
+          "id": "complete:p141:s6",
+          "kind": "rendering",
+          "label": "§141 rendering 6",
+          "source_units": [
+            "disc:p141:de:s6"
+          ],
+          "text": "In Chinese it seems, if the metaphor is not too bold, almost to have disappeared."
+        },
+        {
+          "id": "complete:p141:s7",
+          "kind": "rendering",
+          "label": "§141 rendering 7",
+          "source_units": [
+            "disc:p141:de:s7"
+          ],
+          "text": "No word is grammatically formed. Position, particles and context make comprehension possible and hold the intended combination of concepts together."
+        },
+        {
+          "id": "complete:p141:s8",
+          "kind": "rendering",
+          "label": "§141 rendering 8",
+          "source_units": [
+            "disc:p141:de:s8"
+          ],
+          "text": "But the more the form of language recedes, the more the form of thought comes forward."
+        },
+        {
+          "id": "complete:p141:s9",
+          "kind": "rendering",
+          "label": "§141 rendering 9",
+          "source_units": [
+            "disc:p141:de:s9"
+          ],
+          "text": "Nothing is more instructive for the philosophical study of language than the immense contrast between Chinese and Sanskrit. The opposition is itself instructive, and so is the admirable consistency with which each language carries through its system. Their contrast is confined entirely to what is most subtle and most intellectual in language."
+        },
+        {
+          "id": "complete:p141:s10",
+          "kind": "rendering",
+          "label": "§141 rendering 10",
+          "source_units": [
+            "disc:p141:de:s10"
+          ],
+          "text": "For Chinese seems to gain in pure intellectuality what it gives up in grammatical richness."
+        },
+        {
+          "id": "complete:p141:s11",
+          "kind": "rendering",
+          "label": "§141 rendering 11",
+          "source_units": [
+            "disc:p141:de:s11"
+          ],
+          "text": "Finally come the languages that so often put a concept in the place of a form, what is signified in the place of the empty sign. They do not abandon grammatical form, but supply a substitute in a manner unsuited to it."
+        },
+        {
+          "id": "complete:p141:s12",
+          "kind": "rendering",
+          "label": "§141 rendering 12",
+          "source_units": [
+            "disc:p141:de:s12"
+          ],
+          "text": "I shall go no further into this variation here, since the grammatical structures of different languages must be compared with one another only by taking all the considerations specified above (§134) into account at once, whereas my sole concern here is to establish the concept of the form of language."
+        }
+      ],
+      "source_version": "grundzuege-141-v1",
+      "version_id": "revision-text-5f1346d1-5675-5eed-a563-cd055f2d7300"
+    },
+    {
+      "analysis_id": "complete:p142:layout",
+      "label": "§142",
+      "paragraph_id": "complete:p142:p",
+      "segments": [
+        {
+          "id": "complete:p142:s1",
+          "kind": "rendering",
+          "label": "§142 rendering 1",
+          "source_units": [
+            "disc:p142:de:s1"
+          ],
+          "text": "Here, however, we must first discuss a fundamental question. Unless it is answered precisely, some obscurity and ambiguity will always remain in the treatment of these matters."
+        },
+        {
+          "id": "complete:p142:s2",
+          "kind": "rendering",
+          "label": "§142 rendering 2",
+          "source_units": [
+            "disc:p142:de:s2"
+          ],
+          "text": "In §134 we identified the ideal view of grammatical relations embodied in a language as the first thing one must examine to understand its grammar thoroughly."
+        },
+        {
+          "id": "complete:p142:s3",
+          "kind": "rendering",
+          "label": "§142 rendering 3",
+          "source_units": [
+            "disc:p142:de:s3"
+          ],
+          "text": "We had in mind from the outset that this view might vary both in the treatment of particular parts of grammar, such as the passive, the marking of gender distinctions in the verb, the dual, and so forth, and in grammatical procedure as a whole."
+        },
+        {
+          "id": "complete:p142:s4",
+          "kind": "rendering",
+          "label": "§142 rendering 4",
+          "source_units": [
+            "disc:p142:de:s4"
+          ],
+          "text": "We began with the latter in §§137–141, since it necessarily had to come first. But if the term *grammar* is to be used precisely and spared continual misunderstanding and ambiguity, we must distinguish the grammar that resides as a pattern in the speaker’s understanding, or more precisely acts within the speaker as a law of language, from the grammar that inheres in the language."
+        },
+        {
+          "id": "complete:p142:s5",
+          "kind": "rendering",
+          "label": "§142 rendering 5",
+          "source_units": [
+            "disc:p142:de:s5"
+          ],
+          "text": "This distinction is required partly for clarity of conception and partly because we must always regard language both as an inner human function and as material that confronts the human being as something alien."
+        },
+        {
+          "id": "complete:p142:s6",
+          "kind": "rendering",
+          "label": "§142 rendering 6",
+          "source_units": [
+            "disc:p142:de:s6"
+          ],
+          "text": "Under what circumstances, then, can we maintain that grammar is actually present in a language? How can its presence there be recognized? Is grammar necessarily in the language simply because the speaker carries it within, so that the whole distinction rests on an idle subtlety?"
+        },
+        {
+          "id": "complete:p142:s7",
+          "kind": "rendering",
+          "label": "§142 rendering 7",
+          "source_units": [
+            "disc:p142:de:s7"
+          ],
+          "text": "Since grammar belongs to the very laws of thought, its operation can never be absent from the mind and would necessarily be carried over into a language even if that language possessed no grammar inherent in itself. The foregoing questions can therefore be put in another, perhaps clearer and simpler way. Must we distinguish between tacit and explicit grammar in languages, and where is the line that divides them?"
+        },
+        {
+          "id": "complete:p142:s8",
+          "kind": "rendering",
+          "label": "§142 rendering 8",
+          "source_units": [
+            "disc:p142:de:s8"
+          ],
+          "text": "To have definite examples before us from the start, I would point out that Chinese possesses almost exclusively tacit grammar, while Sanskrit, for which Greek could also be substituted here, possesses explicit grammar to the highest degree."
+        },
+        {
+          "id": "complete:p142:s9",
+          "kind": "rendering",
+          "label": "§142 rendering 9",
+          "source_units": [
+            "disc:p142:de:s9"
+          ],
+          "text": "If we nevertheless believe that these two languages, despite this difference, deserve the same grammatical estimate because grammar, in the usual sense of the word, is equally predominant in both, we arrive at a grammatical indifferentism that must stand or fall with the answers to those questions."
+        }
+      ],
+      "source_version": "grundzuege-142-v1",
+      "version_id": "revision-text-e4e11660-952d-5917-b935-b6ddbb4ee231"
+    },
+    {
+      "analysis_id": "complete:p146:layout",
+      "label": "§146",
+      "paragraph_id": "complete:p146:p",
+      "segments": [
+        {
+          "id": "complete:p146:s1",
+          "kind": "rendering",
+          "label": "§146 rendering 1",
+          "source_units": [
+            "disc:p146:de:s1"
+          ],
+          "text": "I cannot, however, be content with this general pronouncement. However subtle the inquiries it may lead to, we must determine exactly what a nation lacks when its language has failed to bring grammatical forms to full development, and where this deficiency is felt most keenly."
+        },
+        {
+          "id": "complete:p146:s2",
+          "kind": "rendering",
+          "label": "§146 rendering 2",
+          "source_units": [
+            "disc:p146:de:s2"
+          ],
+          "text": "Following the course laid out above, we may state this deficiency briefly and precisely. The distinctive form of language, whose concept we have just developed (§§136–141), does not present itself to intuition in a pure and complete way through such a language."
+        },
+        {
+          "id": "complete:p146:s3",
+          "kind": "rendering",
+          "label": "§146 rendering 3",
+          "source_units": [
+            "disc:p146:de:s3"
+          ],
+          "text": "It remains active, of course, since every language has its own way of constructing periods, whose form resides in the mind as a fundamental pattern and enters consciousness in the use of the language."
+        },
+        {
+          "id": "complete:p146:s4",
+          "kind": "rendering",
+          "label": "§146 rendering 4",
+          "source_units": [
+            "disc:p146:de:s4"
+          ],
+          "text": "Yet without genuine grammatical forms in the language itself, this formal pattern is imperfectly separated from the matter and fails to develop all the delicate grammatical ramifications it contains."
+        },
+        {
+          "id": "complete:p146:s5",
+          "kind": "rendering",
+          "label": "§146 rendering 5",
+          "source_units": [
+            "disc:p146:de:s5"
+          ],
+          "text": "For all grammatical form in the mind unfolds only through language as a sensory instrument, and remains undeveloped to the extent that this instrument fails it."
+        },
+        {
+          "id": "complete:p146:s6",
+          "kind": "rendering",
+          "label": "§146 rendering 6",
+          "source_units": [
+            "disc:p146:de:s6"
+          ],
+          "text": "Form consists solely in direction and law, and is therefore nothing without matter that conforms to it."
+        },
+        {
+          "id": "complete:p146:s7",
+          "kind": "rendering",
+          "label": "§146 rendering 7",
+          "source_units": [
+            "disc:p146:de:s7"
+          ],
+          "text": "I am far from attributing to language unconditional sway over the faculty that forms it in the mind, or regarding language as it comes to us from without as the cause of its pattern within."
+        },
+        {
+          "id": "complete:p146:s8",
+          "kind": "rendering",
+          "label": "§146 rendering 8",
+          "source_units": [
+            "disc:p146:de:s8"
+          ],
+          "text": "The whole course of these inquiries shows, however, that although the mind gives language its first impulse and language issues from within, language in its turn continually generates as it is generated, and action and reaction are always joined in it with vigour. Moreover, once formed independently of the individual, language imposes itself on that individual as an alien and external power."
+        },
+        {
+          "id": "complete:p146:s9",
+          "kind": "rendering",
+          "label": "§146 rendering 9",
+          "source_units": [
+            "disc:p146:de:s9"
+          ],
+          "text": "It is undeniable that even the finest gradations of grammatical forms belong to the fundamental pattern of language present in everyone, insofar as a sound philosophical procedure can derive them from the more general laws of thought."
+        },
+        {
+          "id": "complete:p146:s10",
+          "kind": "rendering",
+          "label": "§146 rendering 10",
+          "source_units": [
+            "disc:p146:de:s10"
+          ],
+          "text": "If these gradations are absent from expression and for that very reason do not enter consciousness with equal vividness, part of the inner faculty of language remains undeveloped. This necessarily affects the rest of that faculty in turn, since each member of an organic form depends reciprocally on the others for its particular shape."
+        },
+        {
+          "id": "complete:p146:s11",
+          "kind": "rendering",
+          "label": "§146 rendering 11",
+          "source_units": [
+            "disc:p146:de:s11"
+          ],
+          "text": "The pure form of language, as we saw above (§140), is the properly artistic element in language. It regards even thought itself as matter to be distinguished from it and takes as its own domain only the course of thought’s interweavings as marked by language."
+        },
+        {
+          "id": "complete:p146:s12",
+          "kind": "rendering",
+          "label": "§146 rendering 12",
+          "source_units": [
+            "disc:p146:de:s12"
+          ],
+          "text": "This already brings out more clearly where the less perfect development of linguistic form will be felt most keenly."
+        },
+        {
+          "id": "complete:p146:s13",
+          "kind": "rendering",
+          "label": "§146 rendering 13",
+          "source_units": [
+            "disc:p146:de:s13"
+          ],
+          "text": "Wherever the colour of expression has no essential effect on thought, and clarity and precision in the connection of discourse suffice, apart from the requirements of designating concepts, which are outside our present concern, a shortfall in the development of grammatical forms will cause no significant disturbance. This is so in many practical and scientific matters."
+        },
+        {
+          "id": "complete:p146:s14",
+          "kind": "rendering",
+          "label": "§146 rendering 14",
+          "source_units": [
+            "disc:p146:de:s14"
+          ],
+          "text": "But in all domains that engage the whole person, and in which thought therefore clings closely to language, such as philosophy, poetry and style, a language imperfect in this respect must either leave deficiencies there as well or produce in other ways excellences different from those that are missing."
+        },
+        {
+          "id": "complete:p146:s15",
+          "kind": "rendering",
+          "label": "§146 rendering 15",
+          "source_units": [
+            "disc:p146:de:s15"
+          ],
+          "text": "For poetry and style are art through language and need every resource afforded by its richest, liveliest, and subtlest development."
+        },
+        {
+          "id": "complete:p146:s16",
+          "kind": "rendering",
+          "label": "§146 rendering 16",
+          "source_units": [
+            "disc:p146:de:s16"
+          ],
+          "text": "The whole imaginative faculty directed towards the production of language must lose some of its power wherever the form of language presents itself to intuition less purely, vividly, and variously. In this imaginative faculty lies the power of all poetry and all art of delivery."
+        },
+        {
+          "id": "complete:p146:s17",
+          "kind": "rendering",
+          "label": "§146 rendering 17",
+          "source_units": [
+            "disc:p146:de:s17"
+          ],
+          "text": "In this way language also reaches into the very centre of the individuality of the human mind."
+        },
+        {
+          "id": "complete:p146:s18",
+          "kind": "rendering",
+          "label": "§146 rendering 18",
+          "source_units": [
+            "disc:p146:de:s18"
+          ],
+          "text": "For this individuality rests above all on those aspects of life in which thought, grown most intimately together with language, seems even to depend on it."
+        },
+        {
+          "id": "complete:p146:s19",
+          "kind": "rendering",
+          "label": "§146 rendering 19",
+          "source_units": [
+            "disc:p146:de:s19"
+          ],
+          "text": "In daily life a person can only think, feel, speak, and act with their whole being, which lies entirely open to being shaped by every gradation of language."
+        },
+        {
+          "id": "complete:p146:s20",
+          "kind": "rendering",
+          "label": "§146 rendering 20",
+          "source_units": [
+            "disc:p146:de:s20"
+          ],
+          "text": "A person’s clarity and precision, as well as their liveliness, agility, delicacy and even their degree of mental refinement, depend on language. They surely depend, then, on that aspect of language which allows a fuller development of the faculty for language in general."
+        }
+      ],
+      "source_version": "grundzuege-146-v1",
+      "version_id": "revision-text-170bc0d4-882d-570b-b43f-36636a83bf36"
+    }
+  ],
+  "requires_versions": [
+    "revision-text-22e3b34c-8b9e-5f5f-9973-093fe9af47c9",
+    "revision-text-b62beca4-aaf0-55ac-ae4c-cd5573c0fa2b",
+    "revision-text-dd3ed8b2-71c7-5c4a-b14e-cd2273c6aa82",
+    "revision-text-8255ce28-d8d7-5318-85b2-9e847afbf02f",
+    "revision-text-52c61a1a-ab29-5ceb-947a-0bfde4e176c9",
+    "revision-text-937cc7a3-66ab-587c-9156-4f794cf35ea7",
+    "revision-text-6a45313a-222c-5f42-b39f-e89107363e86",
+    "revision-text-5f1346d1-5675-5eed-a563-cd055f2d7300",
+    "revision-text-e4e11660-952d-5917-b935-b6ddbb4ee231",
+    "revision-text-170bc0d4-882d-570b-b43f-36636a83bf36"
+  ],
+  "schema_version": 1,
+  "tables": {
+    "alignment": [
+      {
+        "id": "complete:p72:phrase-align:1",
+        "left_version": "grundzuege-072-v1",
+        "note": "Accent joins sounds",
+        "relation": "provisional_translation_correspondence",
+        "right_version": "revision-text-22e3b34c-8b9e-5f5f-9973-093fe9af47c9",
+        "status": "proposed"
+      },
+      {
+        "id": "complete:p136:phrase-align:1",
+        "left_version": "grundzuege-136-v1",
+        "note": "Thought and sentence",
+        "relation": "provisional_translation_correspondence",
+        "right_version": "revision-text-8255ce28-d8d7-5318-85b2-9e847afbf02f",
+        "status": "proposed"
+      },
+      {
+        "id": "complete:p136:phrase-align:2",
+        "left_version": "grundzuege-136-v1",
+        "note": "Language and period",
+        "relation": "provisional_translation_correspondence",
+        "right_version": "revision-text-8255ce28-d8d7-5318-85b2-9e847afbf02f",
+        "status": "proposed"
+      },
+      {
+        "id": "complete:p137:phrase-align:1",
+        "left_version": "grundzuege-137-v1",
+        "note": "Scope of expression or thought",
+        "relation": "provisional_translation_correspondence",
+        "right_version": "revision-text-52c61a1a-ab29-5ceb-947a-0bfde4e176c9",
+        "status": "proposed"
+      },
+      {
+        "id": "complete:p137:phrase-align:2",
+        "left_version": "grundzuege-137-v1",
+        "note": "What has the effect",
+        "relation": "provisional_translation_correspondence",
+        "right_version": "revision-text-52c61a1a-ab29-5ceb-947a-0bfde4e176c9",
+        "status": "proposed"
+      },
+      {
+        "id": "complete:p138:phrase-align:1",
+        "left_version": "grundzuege-138-v1",
+        "note": "Grammatical view in the structure of a language",
+        "relation": "provisional_translation_correspondence",
+        "right_version": "revision-text-937cc7a3-66ab-587c-9156-4f794cf35ea7",
+        "status": "proposed"
+      },
+      {
+        "id": "complete:p139:phrase-align:1",
+        "left_version": "grundzuege-139-v1",
+        "note": "What makes thinking possible",
+        "relation": "provisional_translation_correspondence",
+        "right_version": "revision-text-6a45313a-222c-5f42-b39f-e89107363e86",
+        "status": "proposed"
+      },
+      {
+        "id": "complete:p141:phrase-align:1",
+        "left_version": "grundzuege-141-v1",
+        "note": "Historical Sanskrit-related group",
+        "relation": "provisional_translation_correspondence",
+        "right_version": "revision-text-5f1346d1-5675-5eed-a563-cd055f2d7300",
+        "status": "proposed"
+      },
+      {
+        "id": "complete:p142:phrase-align:1",
+        "left_version": "grundzuege-142-v1",
+        "note": "Tacit grammar",
+        "relation": "provisional_translation_correspondence",
+        "right_version": "revision-text-e4e11660-952d-5917-b935-b6ddbb4ee231",
+        "status": "proposed"
+      },
+      {
+        "id": "complete:p146:phrase-align:1",
+        "left_version": "grundzuege-146-v1",
+        "note": "Pattern of the period",
+        "relation": "provisional_translation_correspondence",
+        "right_version": "revision-text-170bc0d4-882d-570b-b43f-36636a83bf36",
+        "status": "proposed"
+      }
+    ],
+    "alignment_member": [
+      {
+        "alignment_id": "complete:p72:phrase-align:1",
+        "side": "left",
+        "unit_id": "vocab:span:1:left"
+      },
+      {
+        "alignment_id": "complete:p72:phrase-align:1",
+        "side": "right",
+        "unit_id": "complete:p72:phrase:1"
+      },
+      {
+        "alignment_id": "complete:p136:phrase-align:1",
+        "side": "left",
+        "unit_id": "disc:span:4:left"
+      },
+      {
+        "alignment_id": "complete:p136:phrase-align:1",
+        "side": "right",
+        "unit_id": "complete:p136:phrase:1"
+      },
+      {
+        "alignment_id": "complete:p136:phrase-align:2",
+        "side": "left",
+        "unit_id": "disc:span:5:left"
+      },
+      {
+        "alignment_id": "complete:p136:phrase-align:2",
+        "side": "right",
+        "unit_id": "complete:p136:phrase:2"
+      },
+      {
+        "alignment_id": "complete:p137:phrase-align:1",
+        "side": "left",
+        "unit_id": "disc:span:16:left"
+      },
+      {
+        "alignment_id": "complete:p137:phrase-align:1",
+        "side": "right",
+        "unit_id": "complete:p137:phrase:1"
+      },
+      {
+        "alignment_id": "complete:p137:phrase-align:2",
+        "side": "left",
+        "unit_id": "disc:span:19:left"
+      },
+      {
+        "alignment_id": "complete:p137:phrase-align:2",
+        "side": "right",
+        "unit_id": "complete:p137:phrase:2"
+      },
+      {
+        "alignment_id": "complete:p138:phrase-align:1",
+        "side": "left",
+        "unit_id": "disc:span:20:left"
+      },
+      {
+        "alignment_id": "complete:p138:phrase-align:1",
+        "side": "right",
+        "unit_id": "complete:p138:phrase:1"
+      },
+      {
+        "alignment_id": "complete:p139:phrase-align:1",
+        "side": "left",
+        "unit_id": "disc:span:17:left"
+      },
+      {
+        "alignment_id": "complete:p139:phrase-align:1",
+        "side": "right",
+        "unit_id": "complete:p139:phrase:1"
+      },
+      {
+        "alignment_id": "complete:p141:phrase-align:1",
+        "side": "left",
+        "unit_id": "disc:span:18:left"
+      },
+      {
+        "alignment_id": "complete:p141:phrase-align:1",
+        "side": "right",
+        "unit_id": "complete:p141:phrase:1"
+      },
+      {
+        "alignment_id": "complete:p142:phrase-align:1",
+        "side": "left",
+        "unit_id": "disc:span:6:left"
+      },
+      {
+        "alignment_id": "complete:p142:phrase-align:1",
+        "side": "right",
+        "unit_id": "complete:p142:phrase:1"
+      },
+      {
+        "alignment_id": "complete:p146:phrase-align:1",
+        "side": "left",
+        "unit_id": "disc:span:9:left"
+      },
+      {
+        "alignment_id": "complete:p146:phrase-align:1",
+        "side": "right",
+        "unit_id": "complete:p146:phrase:1"
+      }
+    ],
+    "unit": [
+      {
+        "analysis_id": "complete:p72:layout",
+        "end": 136,
+        "id": "complete:p72:phrase:1",
+        "kind": "phrase",
+        "label": "Accent joins sounds",
+        "note": "Exact phrase carried into the checked rendering after review.",
+        "parent_id": "complete:p72:s2",
+        "start": 111,
+        "version_id": "revision-text-22e3b34c-8b9e-5f5f-9973-093fe9af47c9"
+      },
+      {
+        "analysis_id": "complete:p136:layout",
+        "end": 3159,
+        "id": "complete:p136:phrase:1",
+        "kind": "phrase",
+        "label": "Thought and sentence",
+        "note": "Exact phrase carried into the checked rendering after review.",
+        "parent_id": "complete:p136:s17",
+        "start": 3100,
+        "version_id": "revision-text-8255ce28-d8d7-5318-85b2-9e847afbf02f"
+      },
+      {
+        "analysis_id": "complete:p136:layout",
+        "end": 3240,
+        "id": "complete:p136:phrase:2",
+        "kind": "phrase",
+        "label": "Language and period",
+        "note": "Exact phrase carried into the checked rendering after review.",
+        "parent_id": "complete:p136:s17",
+        "start": 3182,
+        "version_id": "revision-text-8255ce28-d8d7-5318-85b2-9e847afbf02f"
+      },
+      {
+        "analysis_id": "complete:p137:layout",
+        "end": 698,
+        "id": "complete:p137:phrase:1",
+        "kind": "phrase",
+        "label": "Scope of expression or thought",
+        "note": "Exact phrase carried into the checked rendering after review.",
+        "parent_id": "complete:p137:s3",
+        "start": 668,
+        "version_id": "revision-text-52c61a1a-ab29-5ceb-947a-0bfde4e176c9"
+      },
+      {
+        "analysis_id": "complete:p137:layout",
+        "end": 1640,
+        "id": "complete:p137:phrase:2",
+        "kind": "phrase",
+        "label": "What has the effect",
+        "note": "Exact phrase carried into the checked rendering after review.",
+        "parent_id": "complete:p137:s6",
+        "start": 1610,
+        "version_id": "revision-text-52c61a1a-ab29-5ceb-947a-0bfde4e176c9"
+      },
+      {
+        "analysis_id": "complete:p138:layout",
+        "end": 577,
+        "id": "complete:p138:phrase:1",
+        "kind": "phrase",
+        "label": "Grammatical view in the structure of a language",
+        "note": "Exact phrase carried into the checked rendering after review.",
+        "parent_id": "complete:p138:s3",
+        "start": 532,
+        "version_id": "revision-text-937cc7a3-66ab-587c-9156-4f794cf35ea7"
+      },
+      {
+        "analysis_id": "complete:p139:layout",
+        "end": 783,
+        "id": "complete:p139:phrase:1",
+        "kind": "phrase",
+        "label": "What makes thinking possible",
+        "note": "Exact phrase carried into the checked rendering after review.",
+        "parent_id": "complete:p139:s6",
+        "start": 733,
+        "version_id": "revision-text-6a45313a-222c-5f42-b39f-e89107363e86"
+      },
+      {
+        "analysis_id": "complete:p141:layout",
+        "end": 751,
+        "id": "complete:p141:phrase:1",
+        "kind": "phrase",
+        "label": "Historical Sanskrit-related group",
+        "note": "Exact phrase carried into the checked rendering after review.",
+        "parent_id": "complete:p141:s5",
+        "start": 725,
+        "version_id": "revision-text-5f1346d1-5675-5eed-a563-cd055f2d7300"
+      },
+      {
+        "analysis_id": "complete:p142:layout",
+        "end": 1996,
+        "id": "complete:p142:phrase:1",
+        "kind": "phrase",
+        "label": "Tacit grammar",
+        "note": "Exact phrase carried into the checked rendering after review.",
+        "parent_id": "complete:p142:s8",
+        "start": 1964,
+        "version_id": "revision-text-e4e11660-952d-5917-b935-b6ddbb4ee231"
+      },
+      {
+        "analysis_id": "complete:p146:layout",
+        "end": 687,
+        "id": "complete:p146:phrase:1",
+        "kind": "phrase",
+        "label": "Pattern of the period",
+        "note": "Exact phrase carried into the checked rendering after review.",
+        "parent_id": "complete:p146:s3",
+        "start": 663,
+        "version_id": "revision-text-170bc0d4-882d-570b-b43f-36636a83bf36"
+      }
+    ],
+    "unit_decision": [
+      {
+        "decision_id": "D044.note:guarani-grammar",
+        "unit_id": "complete:p138:s4"
+      },
+      {
+        "decision_id": "D044.note:named-ships",
+        "unit_id": "complete:p138:s12"
+      },
+      {
+        "decision_id": "D044.note:form-deletion",
+        "unit_id": "complete:p139:s8"
+      }
+    ],
+    "unit_evidence": [
+      {
+        "evidence_id": "EVocab.source:p72:s1",
+        "unit_id": "complete:p72:s1"
+      },
+      {
+        "evidence_id": "EVocab.source:p72:s2",
+        "unit_id": "complete:p72:s2"
+      },
+      {
+        "evidence_id": "EVocab.source:p72:s3",
+        "unit_id": "complete:p72:s3"
+      },
+      {
+        "evidence_id": "EVocab.source:p72:s4",
+        "unit_id": "complete:p72:s4"
+      },
+      {
+        "evidence_id": "EVocab.source:p72:s5",
+        "unit_id": "complete:p72:s5"
+      },
+      {
+        "evidence_id": "EVocab.source:p72:s6",
+        "unit_id": "complete:p72:s6"
+      },
+      {
+        "evidence_id": "EVocab.source:p72:s7",
+        "unit_id": "complete:p72:s7"
+      },
+      {
+        "evidence_id": "EVocab.source:p72:s8",
+        "unit_id": "complete:p72:s8"
+      },
+      {
+        "evidence_id": "EVocab.source:p72:s9",
+        "unit_id": "complete:p72:s9"
+      },
+      {
+        "evidence_id": "EVocab.source:p72:s2",
+        "unit_id": "complete:p72:phrase:1"
+      },
+      {
+        "evidence_id": "EVocab.source:p74:s1",
+        "unit_id": "complete:p74:s1"
+      },
+      {
+        "evidence_id": "EVocab.source:p74:s2",
+        "unit_id": "complete:p74:s2"
+      },
+      {
+        "evidence_id": "EVocab.source:p74:s3",
+        "unit_id": "complete:p74:s3"
+      },
+      {
+        "evidence_id": "EVocab.source:p74:s4",
+        "unit_id": "complete:p74:s4"
+      },
+      {
+        "evidence_id": "EVocab.source:p74:s5",
+        "unit_id": "complete:p74:s5"
+      },
+      {
+        "evidence_id": "EVocab.source:p74:s6",
+        "unit_id": "complete:p74:s6"
+      },
+      {
+        "evidence_id": "EVocab.source:p74:s7",
+        "unit_id": "complete:p74:s7"
+      },
+      {
+        "evidence_id": "EVocab.source:p74:s8",
+        "unit_id": "complete:p74:s8"
+      },
+      {
+        "evidence_id": "EVocab.source:p74:s9",
+        "unit_id": "complete:p74:s9"
+      },
+      {
+        "evidence_id": "EVocab.source:p74:s10",
+        "unit_id": "complete:p74:s10"
+      },
+      {
+        "evidence_id": "EVocab.source:p74:s11",
+        "unit_id": "complete:p74:s11"
+      },
+      {
+        "evidence_id": "EVocab.source:p121:s1",
+        "unit_id": "complete:p121:s1"
+      },
+      {
+        "evidence_id": "EVocab.source:p121:s2",
+        "unit_id": "complete:p121:s2"
+      },
+      {
+        "evidence_id": "EVocab.source:p121:s3",
+        "unit_id": "complete:p121:s3"
+      },
+      {
+        "evidence_id": "EVocab.source:p121:s4",
+        "unit_id": "complete:p121:s4"
+      },
+      {
+        "evidence_id": "EVocab.source:p121:s5",
+        "unit_id": "complete:p121:s5"
+      },
+      {
+        "evidence_id": "EVocab.source:p121:s6",
+        "unit_id": "complete:p121:s6"
+      },
+      {
+        "evidence_id": "EVocab.source:p121:s7",
+        "unit_id": "complete:p121:s7"
+      },
+      {
+        "evidence_id": "EVocab.source:p121:s8",
+        "unit_id": "complete:p121:s8"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s1",
+        "unit_id": "complete:p136:s1"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s2",
+        "unit_id": "complete:p136:s2"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s3",
+        "unit_id": "complete:p136:s3"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s4",
+        "unit_id": "complete:p136:s4"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s5",
+        "unit_id": "complete:p136:s5"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s6",
+        "unit_id": "complete:p136:s6"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s7",
+        "unit_id": "complete:p136:s7"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s8",
+        "unit_id": "complete:p136:s8"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s9",
+        "unit_id": "complete:p136:s9"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s10",
+        "unit_id": "complete:p136:s10"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s11",
+        "unit_id": "complete:p136:s11"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s12",
+        "unit_id": "complete:p136:s12"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s13",
+        "unit_id": "complete:p136:s13"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s14",
+        "unit_id": "complete:p136:s14"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s15",
+        "unit_id": "complete:p136:s15"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s16",
+        "unit_id": "complete:p136:s16"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s17",
+        "unit_id": "complete:p136:s17"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s18",
+        "unit_id": "complete:p136:s18"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s17",
+        "unit_id": "complete:p136:phrase:1"
+      },
+      {
+        "evidence_id": "EDisc.source:p136:s17",
+        "unit_id": "complete:p136:phrase:2"
+      },
+      {
+        "evidence_id": "EDisc.source:p137:s1",
+        "unit_id": "complete:p137:s1"
+      },
+      {
+        "evidence_id": "EDisc.source:p137:s2",
+        "unit_id": "complete:p137:s2"
+      },
+      {
+        "evidence_id": "EDisc.source:p137:s3",
+        "unit_id": "complete:p137:s3"
+      },
+      {
+        "evidence_id": "EDisc.source:p137:s4",
+        "unit_id": "complete:p137:s4"
+      },
+      {
+        "evidence_id": "EDisc.source:p137:s5",
+        "unit_id": "complete:p137:s5"
+      },
+      {
+        "evidence_id": "EDisc.source:p137:s6",
+        "unit_id": "complete:p137:s6"
+      },
+      {
+        "evidence_id": "EDisc.source:p137:s3",
+        "unit_id": "complete:p137:phrase:1"
+      },
+      {
+        "evidence_id": "EDisc.source:p137:s6",
+        "unit_id": "complete:p137:phrase:2"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s1",
+        "unit_id": "complete:p138:s1"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s2",
+        "unit_id": "complete:p138:s2"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s3",
+        "unit_id": "complete:p138:s3"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s4",
+        "unit_id": "complete:p138:s4"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s5",
+        "unit_id": "complete:p138:s5"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s6",
+        "unit_id": "complete:p138:s6"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s7",
+        "unit_id": "complete:p138:s7"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s8",
+        "unit_id": "complete:p138:s8"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s9",
+        "unit_id": "complete:p138:s9"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s10",
+        "unit_id": "complete:p138:s10"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s11",
+        "unit_id": "complete:p138:s11"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s12",
+        "unit_id": "complete:p138:s12"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s13",
+        "unit_id": "complete:p138:s13"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s14",
+        "unit_id": "complete:p138:s14"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s15",
+        "unit_id": "complete:p138:s15"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s16",
+        "unit_id": "complete:p138:s16"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s17",
+        "unit_id": "complete:p138:s17"
+      },
+      {
+        "evidence_id": "EDisc.note:guarani-grammar",
+        "unit_id": "complete:p138:s4"
+      },
+      {
+        "evidence_id": "EDisc.note:named-ships",
+        "unit_id": "complete:p138:s12"
+      },
+      {
+        "evidence_id": "EDisc.source:p138:s3",
+        "unit_id": "complete:p138:phrase:1"
+      },
+      {
+        "evidence_id": "EDisc.source:p139:s1",
+        "unit_id": "complete:p139:s1"
+      },
+      {
+        "evidence_id": "EDisc.source:p139:s2",
+        "unit_id": "complete:p139:s2"
+      },
+      {
+        "evidence_id": "EDisc.source:p139:s3",
+        "unit_id": "complete:p139:s3"
+      },
+      {
+        "evidence_id": "EDisc.source:p139:s4",
+        "unit_id": "complete:p139:s4"
+      },
+      {
+        "evidence_id": "EDisc.source:p139:s5",
+        "unit_id": "complete:p139:s5"
+      },
+      {
+        "evidence_id": "EDisc.source:p139:s6",
+        "unit_id": "complete:p139:s6"
+      },
+      {
+        "evidence_id": "EDisc.source:p139:s7",
+        "unit_id": "complete:p139:s7"
+      },
+      {
+        "evidence_id": "EDisc.source:p139:s8",
+        "unit_id": "complete:p139:s8"
+      },
+      {
+        "evidence_id": "EDisc.source:p139:s9",
+        "unit_id": "complete:p139:s9"
+      },
+      {
+        "evidence_id": "EDisc.source:p139:s10",
+        "unit_id": "complete:p139:s10"
+      },
+      {
+        "evidence_id": "EDisc.note:form-deletion",
+        "unit_id": "complete:p139:s8"
+      },
+      {
+        "evidence_id": "EDisc.source:p139:s6",
+        "unit_id": "complete:p139:phrase:1"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s1",
+        "unit_id": "complete:p141:s1"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s2",
+        "unit_id": "complete:p141:s2"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s3",
+        "unit_id": "complete:p141:s3"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s4",
+        "unit_id": "complete:p141:s4"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s5",
+        "unit_id": "complete:p141:s5"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s6",
+        "unit_id": "complete:p141:s6"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s7",
+        "unit_id": "complete:p141:s7"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s8",
+        "unit_id": "complete:p141:s8"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s9",
+        "unit_id": "complete:p141:s9"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s10",
+        "unit_id": "complete:p141:s10"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s11",
+        "unit_id": "complete:p141:s11"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s12",
+        "unit_id": "complete:p141:s12"
+      },
+      {
+        "evidence_id": "EDisc.source:p141:s5",
+        "unit_id": "complete:p141:phrase:1"
+      },
+      {
+        "evidence_id": "EDisc.source:p142:s1",
+        "unit_id": "complete:p142:s1"
+      },
+      {
+        "evidence_id": "EDisc.source:p142:s2",
+        "unit_id": "complete:p142:s2"
+      },
+      {
+        "evidence_id": "EDisc.source:p142:s3",
+        "unit_id": "complete:p142:s3"
+      },
+      {
+        "evidence_id": "EDisc.source:p142:s4",
+        "unit_id": "complete:p142:s4"
+      },
+      {
+        "evidence_id": "EDisc.source:p142:s5",
+        "unit_id": "complete:p142:s5"
+      },
+      {
+        "evidence_id": "EDisc.source:p142:s6",
+        "unit_id": "complete:p142:s6"
+      },
+      {
+        "evidence_id": "EDisc.source:p142:s7",
+        "unit_id": "complete:p142:s7"
+      },
+      {
+        "evidence_id": "EDisc.source:p142:s8",
+        "unit_id": "complete:p142:s8"
+      },
+      {
+        "evidence_id": "EDisc.source:p142:s9",
+        "unit_id": "complete:p142:s9"
+      },
+      {
+        "evidence_id": "EDisc.source:p142:s8",
+        "unit_id": "complete:p142:phrase:1"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s1",
+        "unit_id": "complete:p146:s1"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s2",
+        "unit_id": "complete:p146:s2"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s3",
+        "unit_id": "complete:p146:s3"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s4",
+        "unit_id": "complete:p146:s4"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s5",
+        "unit_id": "complete:p146:s5"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s6",
+        "unit_id": "complete:p146:s6"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s7",
+        "unit_id": "complete:p146:s7"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s8",
+        "unit_id": "complete:p146:s8"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s9",
+        "unit_id": "complete:p146:s9"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s10",
+        "unit_id": "complete:p146:s10"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s11",
+        "unit_id": "complete:p146:s11"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s12",
+        "unit_id": "complete:p146:s12"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s13",
+        "unit_id": "complete:p146:s13"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s14",
+        "unit_id": "complete:p146:s14"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s15",
+        "unit_id": "complete:p146:s15"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s16",
+        "unit_id": "complete:p146:s16"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s17",
+        "unit_id": "complete:p146:s17"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s18",
+        "unit_id": "complete:p146:s18"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s19",
+        "unit_id": "complete:p146:s19"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s20",
+        "unit_id": "complete:p146:s20"
+      },
+      {
+        "evidence_id": "EDisc.source:p146:s3",
+        "unit_id": "complete:p146:phrase:1"
+      }
+    ]
+  }
+}

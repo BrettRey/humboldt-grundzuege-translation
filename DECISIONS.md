@@ -339,3 +339,17 @@ The section’s contextual passage 147 is the reading default. The separately ve
 ## D045 — Discourse review completed
 
 Brett approved the English reading and annotations for passages 127–149 as is in Roughdraft on 1 December 2026. The completion event and exact saved return are preserved. The reader’s status paragraph records the approval. The English, notes and terminology guide are unchanged. [Review record](translations/discourse/review.json)
+
+## D046 — Sound-system review completion recovered
+
+On 1 December 2026 the coordinator replayed the retained Roughdraft event for passages 56–71, including 62a and 62b. Sequence 14 records completion on 17 November 2026 with zero comments or suggestions. The event fingerprint and the saved file both match the opened reading. The review status changes to completed. The source and translated text remain provisional. [Review record](translations/sound-system/review.json)
+
+## D047 — First complete provisional edition
+
+Brett authorized the whole-book check and a citable snapshot. The edition version 2026.12.01 fixes the English and German readings for the complete surviving main text of the 1906 print, passages 1–149 with 62a and 62b. Its repository tag is `edition-2026-12-01`. The separate passage 147 pilot is kept for comparison. The edition incorporates the approved whole-book revisions in D048. [Release description](docs/edition-2026-12-01.md)
+
+## D048 — Whole-book editorial revisions approved
+
+The completed Roughdraft review on 1 December 2026 returned “approved without change”. The [audit](translations/complete-edition-2026-12-01/audit.md) checked the active reading versions across the printed divisions. It identifies the places where English terminology obscured a connection and records the contextual differences that are retained.
+
+The approved revision explains *period* at its first use, restores *discourse* in three passages about the parts of connected discourse, standardizes *form of language* and *grammatical view* in the argument in passages 136–146, and connects *presentation* with the earlier *representation* in the vocabulary guide. The [record](translations/complete-edition-2026-12-01/record.json) links the exact review return, accepted proposals, earlier versions and new sentence, phrase and note targets. The German text remains on the provisional 1906 printed basis.

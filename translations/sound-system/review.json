@@ -1,0 +1,39 @@
+{
+  "format": "humboldt.reader-review",
+  "version": 1,
+  "reviewer": "Brett Reynolds",
+  "completed": true,
+  "scope": "English readability and annotations for passages 56–71, including 62a and 62b",
+  "completion": {
+    "roughdraft_event_count": 1,
+    "record_recovered_by": "Roughdraft retained-event replay",
+    "event_path": "translations/sound-system/reviews/2026-11-17T104558Z/completion-event.json",
+    "event_sha256": "c68fe61f931782ff401e21f3edc86cd9009170d5452e87f2e456fef65e654e2f"
+  },
+  "opened": {
+    "path": "translations/sound-system/reviews/2026-11-17T104558Z/opened.md",
+    "git_commit": "31645fd8d041ab6abce7e539cff4e25bb3ab07ea",
+    "sha256": "deacb913448f593a30e7efeec07c73a90bce18c7e2421c21873230ea8e04ce74",
+    "bytes": 36331,
+    "git_path": "translations/sound-system/reading.md"
+  },
+  "returned": {
+    "path": "translations/sound-system/reviews/2026-11-17T104558Z/opened.md",
+    "git_commit": "31645fd8d041ab6abce7e539cff4e25bb3ab07ea",
+    "sha256": "deacb913448f593a30e7efeec07c73a90bce18c7e2421c21873230ea8e04ce74",
+    "bytes": 36331,
+    "git_path": "translations/sound-system/reading.md"
+  },
+  "comments": [],
+  "inline_comments": 0,
+  "suggestions": 0,
+  "main_text_unchanged": true,
+  "footnotes_and_guide_unchanged": true,
+  "fidelity_status": "Provisional 1906 printed base and provisional German fidelity.",
+  "reading_status_text": "**Review:** The English reading and annotation review was completed on 17 November 2026. The translation follows the provisional 1906 printed base. The [comparison and dispositions](comparison.md), [linked note records](notes.json) and [verification](verification.json) document the source checks and alternatives.",
+  "clean_reading": {
+    "path": "translations/sound-system/reading.md",
+    "sha256": "d64fef37cb4fad9aef2d94af43c51881c1bf3f7d1620452e83c11c5617480a2b",
+    "only_edit": "Update the review-status paragraph."
+  }
+}

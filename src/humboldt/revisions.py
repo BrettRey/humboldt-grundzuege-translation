@@ -543,8 +543,11 @@ def _new_text(tables, proposal, decision, old):
                           "analysis_id": analysis_id, "version_id": version_id, "kind": "word",
                           "label": f"p{number} word {word_number}", "start": x, "end": y,
                           "parent_id": paragraph_id, "note": "Mechanical written token; no linguistic segmentation review claimed."})
-    for unit in units:
-        _append(tables, "unit", unit)
+    current_units = tables.setdefault("unit", [])
+    new_unit_ids = {unit["id"] for unit in units}
+    if len(new_unit_ids) != len(units) or any(unit.get("id") in new_unit_ids for unit in current_units):
+        raise RevisionConflict("new unit identity already exists")
+    current_units.extend(units)
     metadata = {"previous_version_id": old["id"], "new_version_id": version_id,
                 "new_analysis_id": analysis_id, "previous_analysis_ids": original_analyses,
                 "new_unit_count": len(units), "old_units_and_links_preserved": True,

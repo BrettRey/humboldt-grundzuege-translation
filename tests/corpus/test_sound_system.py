@@ -65,8 +65,13 @@ class SoundSystemRecord(unittest.TestCase):
                     self.assertEqual(run['prompt_sha256'], digest)
         self.assertEqual(len(read('record.json')['failed_runs']), 1)
         self.assertNotEqual(read('record.json')['failed_runs'][0]['exit_code'], 0)
+        review = read('review.json')
         for entry in read('record.json')['artifacts']:
-            self.assertEqual(entry['sha256'], sha(ROOT / entry['path']))
+            path = ROOT / entry['path']
+            if path == P / 'reading.md':
+                self.assertEqual(review['clean_reading']['sha256'], sha(path))
+                path = ROOT / review['opened']['path']
+            self.assertEqual(entry['sha256'], sha(path))
 
     def test_print_boundaries_ancillary_versions_and_trace(self):
         source, final, mapping = read('source.json'), read('revised.json'), read('source-unit-map.json')

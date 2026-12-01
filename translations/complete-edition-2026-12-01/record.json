@@ -1,0 +1,399 @@
+{
+  "audit_sha256": "33e915f100c346f3c7563b7fd0b9fd734fb3923d7445858bba676a43470467ac",
+  "authorization": "D048",
+  "completion_sha256": "c916c55e7de3e037edaf6f61504c37dbec02640f481d0230708ba4e7cb7949f9",
+  "format": "humboldt.complete-edition-review",
+  "paragraphs": [
+    {
+      "changed_renderings": [
+        {
+          "current": "All words, including compound words, are the constituents and material of discourse, and the vocabulary of a language therefore contains the entire material of a nation’s thought.",
+          "previous": "All words, including compound words, are the constituents and material of speech, and the vocabulary of a language therefore contains the entire material of a nation’s thought.",
+          "source_id": "p72:s5",
+          "source_unit": "p72:de:s5",
+          "target_unit": "complete:p72:s5"
+        }
+      ],
+      "current_version": "revision-text-22e3b34c-8b9e-5f5f-9973-093fe9af47c9",
+      "folder": "vocabulary",
+      "previous_version": "en72-revised-v2",
+      "reattached_notes": [],
+      "reattached_phrase_pairs": [
+        {
+          "current": "complete:p72:phrase-align:1",
+          "previous": "vocab:correspondence:1"
+        }
+      ],
+      "section": "72",
+      "source_version": "grundzuege-072-v1"
+    },
+    {
+      "changed_renderings": [
+        {
+          "current": "There is good reason, however, to maintain that keeping the sounds separate where the close connection makes the concepts one interferes with the effect on the mind of dividing discourse into proper and appropriate units, each forming a whole word.",
+          "previous": "There is good reason, however, to maintain that keeping the sounds separate where the close connection makes the concepts one interferes with the effect on the mind of dividing speech into proper and appropriate units, each forming a whole word.",
+          "source_id": "p74:s8",
+          "source_unit": "p74:de:s8",
+          "target_unit": "complete:p74:s8"
+        }
+      ],
+      "current_version": "revision-text-b62beca4-aaf0-55ac-ae4c-cd5573c0fa2b",
+      "folder": "vocabulary",
+      "previous_version": "en74-revised-v2",
+      "reattached_notes": [],
+      "reattached_phrase_pairs": [],
+      "section": "74",
+      "source_version": "grundzuege-074-v1"
+    },
+    {
+      "changed_renderings": [
+        {
+          "current": "In connected discourse they can appear without grammatical alteration either not at all or only under certain conditions, and they serve as stem words for derivation and compounding.",
+          "previous": "In connected speech they can appear without grammatical alteration either not at all or only under certain conditions, and they serve as stem words for derivation and compounding.",
+          "source_id": "p121:s5",
+          "source_unit": "p121:de:s5",
+          "target_unit": "complete:p121:s5"
+        }
+      ],
+      "current_version": "revision-text-dd3ed8b2-71c7-5c4a-b14e-cd2273c6aa82",
+      "folder": "vocabulary",
+      "previous_version": "en121-revised-v2",
+      "reattached_notes": [],
+      "reattached_phrase_pairs": [],
+      "section": "121",
+      "source_version": "grundzuege-121-v1"
+    },
+    {
+      "changed_renderings": [
+        {
+          "current": "It is difficult to ascertain how a particular grammatical view exists in a people, what it rests on in the mind, and how its deficiency or perfection affects the way people think and feel.",
+          "previous": "It is difficult to ascertain how a particular grammatical conception exists in a people, what it rests on in the mind, and how its deficiency or perfection affects the way people think and feel.",
+          "source_id": "p136:s1",
+          "source_unit": "disc:p136:de:s1",
+          "target_unit": "complete:p136:s1"
+        }
+      ],
+      "current_version": "revision-text-8255ce28-d8d7-5318-85b2-9e847afbf02f",
+      "folder": "discourse",
+      "previous_version": "en136-revised-v2",
+      "reattached_notes": [],
+      "reattached_phrase_pairs": [
+        {
+          "current": "complete:p136:phrase-align:1",
+          "previous": "disc:correspondence:4"
+        },
+        {
+          "current": "complete:p136:phrase-align:2",
+          "previous": "disc:correspondence:5"
+        }
+      ],
+      "section": "136",
+      "source_version": "grundzuege-136-v1"
+    },
+    {
+      "changed_renderings": [
+        {
+          "current": "Since we have also distinguished the form of thought from the form of language within language itself, and since the period belongs quite specifically to the form of language, the supreme guiding principle here is that grammatical form exists wholly for and through language. In other words, grammatical form must itself lead and guide comprehension, with the meaning of the words and their connection in thought playing at most a supporting role.",
+          "previous": "Since we have also distinguished the form of thought from linguistic form within language itself, and since the period belongs quite specifically to linguistic form, the supreme guiding principle here is that grammatical form exists wholly for and through language. In other words, grammatical form must itself lead and guide comprehension, with the meaning of the words and their connection in thought playing at most a supporting role.",
+          "source_id": "p137:s5",
+          "source_unit": "disc:p137:de:s5",
+          "target_unit": "complete:p137:s5"
+        }
+      ],
+      "current_version": "revision-text-52c61a1a-ab29-5ceb-947a-0bfde4e176c9",
+      "folder": "discourse",
+      "previous_version": "en137-revised-v2",
+      "reattached_notes": [],
+      "reattached_phrase_pairs": [
+        {
+          "current": "complete:p137:phrase-align:1",
+          "previous": "disc:correspondence:16"
+        },
+        {
+          "current": "complete:p137:phrase-align:2",
+          "previous": "disc:correspondence:19"
+        }
+      ],
+      "section": "137",
+      "source_version": "grundzuege-137-v1"
+    },
+    {
+      "changed_renderings": [
+        {
+          "current": "Neither exception, however, arises out of a grammatical view or passes into one.",
+          "previous": "Neither exception, however, arises out of a grammatical conception or passes into one.",
+          "source_id": "p138:s14",
+          "source_unit": "disc:p138:de:s14",
+          "target_unit": "complete:p138:s14"
+        },
+        {
+          "current": "They therefore belong properly to the form of language and, as they are peculiar to certain languages, to a particular view of that form.",
+          "previous": "They therefore belong properly to linguistic form and, as they are peculiar to certain languages, to a particular conception of that form.",
+          "source_id": "p138:s17",
+          "source_unit": "disc:p138:de:s17",
+          "target_unit": "complete:p138:s17"
+        }
+      ],
+      "current_version": "revision-text-937cc7a3-66ab-587c-9156-4f794cf35ea7",
+      "folder": "discourse",
+      "previous_version": "en138-revised-v2",
+      "reattached_notes": [
+        {
+          "current_unit": "complete:p138:s4",
+          "fragment": "complete rendering block",
+          "id": "guarani-grammar",
+          "previous_unit": "disc:p138:revised:s4"
+        },
+        {
+          "current_unit": "complete:p138:s12",
+          "fragment": "complete rendering block",
+          "id": "named-ships",
+          "previous_unit": "disc:p138:revised:s12"
+        }
+      ],
+      "reattached_phrase_pairs": [
+        {
+          "current": "complete:p138:phrase-align:1",
+          "previous": "disc:correspondence:20"
+        }
+      ],
+      "section": "138",
+      "source_version": "grundzuege-138-v1"
+    },
+    {
+      "changed_renderings": [
+        {
+          "current": "The form of language can, however, be distinguished from both sources of influence. In the one case something foreign to it was imposed upon it, while in the other it added something peculiar to itself.",
+          "previous": "Linguistic form can, however, be distinguished from both sources of influence. In the one case something foreign to it was imposed upon it, while in the other it added something peculiar to itself.",
+          "source_id": "p139:s4",
+          "source_unit": "disc:p139:de:s4",
+          "target_unit": "complete:p139:s4"
+        },
+        {
+          "current": "I believe that in this way I have shown that the pure form of language exists in human beings and secured its place among the tendencies of the mind.",
+          "previous": "I believe that in this way I have shown that pure linguistic form exists in human beings and secured its place among the tendencies of the mind.",
+          "source_id": "p139:s9",
+          "source_unit": "disc:p139:de:s9",
+          "target_unit": "complete:p139:s9"
+        }
+      ],
+      "current_version": "revision-text-6a45313a-222c-5f42-b39f-e89107363e86",
+      "folder": "discourse",
+      "previous_version": "en139-revised-v2",
+      "reattached_notes": [
+        {
+          "current_unit": "complete:p139:s8",
+          "fragment": "feeling for this form",
+          "id": "form-deletion",
+          "previous_unit": "disc:p139:revised:s8"
+        }
+      ],
+      "reattached_phrase_pairs": [
+        {
+          "current": "complete:p139:phrase-align:1",
+          "previous": "disc:correspondence:17"
+        }
+      ],
+      "section": "139",
+      "source_version": "grundzuege-139-v1"
+    },
+    {
+      "changed_renderings": [
+        {
+          "current": "We see this pure, unconditional and pervasive predominance of the form of language most perfectly in the structure of Greek discourse.",
+          "previous": "We see this pure, unconditional and pervasive predominance of linguistic form most perfectly in the structure of Greek discourse.",
+          "source_id": "p141:s1",
+          "source_unit": "disc:p141:de:s1",
+          "target_unit": "complete:p141:s1"
+        },
+        {
+          "current": "Yet in all three, the form of language takes the same course. All the parts of discourse are grammatically formed and combine with a freedom that is wide and ample while remaining subject to law.",
+          "previous": "Yet in all three, linguistic form takes the same course. All the parts of discourse are grammatically formed and combine with a freedom that is wide and ample while remaining subject to law.",
+          "source_id": "p141:s4",
+          "source_unit": "disc:p141:de:s4",
+          "target_unit": "complete:p141:s4"
+        },
+        {
+          "current": "I shall go no further into this variation here, since the grammatical structures of different languages must be compared with one another only by taking all the considerations specified above (§134) into account at once, whereas my sole concern here is to establish the concept of the form of language.",
+          "previous": "I shall go no further into this variation here, since the grammatical structures of different languages must be compared with one another only by taking all the considerations specified above (§134) into account at once, whereas my sole concern here is to establish the concept of linguistic form.",
+          "source_id": "p141:s12",
+          "source_unit": "disc:p141:de:s12",
+          "target_unit": "complete:p141:s12"
+        }
+      ],
+      "current_version": "revision-text-5f1346d1-5675-5eed-a563-cd055f2d7300",
+      "folder": "discourse",
+      "previous_version": "en141-revised-v2",
+      "reattached_notes": [],
+      "reattached_phrase_pairs": [
+        {
+          "current": "complete:p141:phrase-align:1",
+          "previous": "disc:correspondence:18"
+        }
+      ],
+      "section": "141",
+      "source_version": "grundzuege-141-v1"
+    },
+    {
+      "changed_renderings": [
+        {
+          "current": "We had in mind from the outset that this view might vary both in the treatment of particular parts of grammar, such as the passive, the marking of gender distinctions in the verb, the dual, and so forth, and in grammatical procedure as a whole.",
+          "previous": "We had in mind from the outset that this conception might vary both in the treatment of particular parts of grammar, such as the passive, the marking of gender distinctions in the verb, the dual, and so forth, and in grammatical procedure as a whole.",
+          "source_id": "p142:s3",
+          "source_unit": "disc:p142:de:s3",
+          "target_unit": "complete:p142:s3"
+        }
+      ],
+      "current_version": "revision-text-e4e11660-952d-5917-b935-b6ddbb4ee231",
+      "folder": "discourse",
+      "previous_version": "en142-revised-v2",
+      "reattached_notes": [],
+      "reattached_phrase_pairs": [
+        {
+          "current": "complete:p142:phrase-align:1",
+          "previous": "disc:correspondence:6"
+        }
+      ],
+      "section": "142",
+      "source_version": "grundzuege-142-v1"
+    },
+    {
+      "changed_renderings": [
+        {
+          "current": "Following the course laid out above, we may state this deficiency briefly and precisely. The distinctive form of language, whose concept we have just developed (§§136–141), does not present itself to intuition in a pure and complete way through such a language.",
+          "previous": "Following the course laid out above, we may state this deficiency briefly and precisely. The form distinctive of language, whose concept we have just developed (§§136–141), does not present itself to intuition in a pure and complete way through such a language.",
+          "source_id": "p146:s2",
+          "source_unit": "disc:p146:de:s2",
+          "target_unit": "complete:p146:s2"
+        },
+        {
+          "current": "The pure form of language, as we saw above (§140), is the properly artistic element in language. It regards even thought itself as matter to be distinguished from it and takes as its own domain only the course of thought’s interweavings as marked by language.",
+          "previous": "Pure linguistic form, as we saw above (§140), is the properly artistic element in language. It regards even thought itself as matter to be distinguished from it and takes as its own domain only the course of thought’s interweavings as marked by language.",
+          "source_id": "p146:s11",
+          "source_unit": "disc:p146:de:s11",
+          "target_unit": "complete:p146:s11"
+        }
+      ],
+      "current_version": "revision-text-170bc0d4-882d-570b-b43f-36636a83bf36",
+      "folder": "discourse",
+      "previous_version": "en146-revised-v2",
+      "reattached_notes": [],
+      "reattached_phrase_pairs": [
+        {
+          "current": "complete:p146:phrase-align:1",
+          "previous": "disc:correspondence:9"
+        }
+      ],
+      "section": "146",
+      "source_version": "grundzuege-146-v1"
+    }
+  ],
+  "returned_sha256": "af8ed9b395a2df84c4b8b001fdadfecec7040924999ebe8872fe247491a9f4ea",
+  "revisions": [
+    {
+      "current_version": "revision-text-22e3b34c-8b9e-5f5f-9973-093fe9af47c9",
+      "decision_id": "a18e7854-d066-4638-9803-1108ebfd53c9",
+      "field": "body",
+      "kind": "text_version",
+      "proposal_id": "157071c7-e691-4de0-83aa-f3e3924300d2",
+      "section": "72",
+      "target_id": "en72-revised-v2"
+    },
+    {
+      "current_version": "revision-text-b62beca4-aaf0-55ac-ae4c-cd5573c0fa2b",
+      "decision_id": "0917bd39-242b-48db-8937-a80046aa8484",
+      "field": "body",
+      "kind": "text_version",
+      "proposal_id": "0a0cb1a3-a787-474f-870e-9e54743a93fb",
+      "section": "74",
+      "target_id": "en74-revised-v2"
+    },
+    {
+      "current_version": "revision-text-dd3ed8b2-71c7-5c4a-b14e-cd2273c6aa82",
+      "decision_id": "c03a1308-3a72-48b7-b53e-2493e41fbaa0",
+      "field": "body",
+      "kind": "text_version",
+      "proposal_id": "3e8c72b7-2839-4bfc-ab57-28f1a2f3e447",
+      "section": "121",
+      "target_id": "en121-revised-v2"
+    },
+    {
+      "current_version": "revision-text-8255ce28-d8d7-5318-85b2-9e847afbf02f",
+      "decision_id": "edb75ef4-3e77-45fd-a884-e793270b3a5c",
+      "field": "body",
+      "kind": "text_version",
+      "proposal_id": "bf69cdb7-783e-4727-9fef-ada127625013",
+      "section": "136",
+      "target_id": "en136-revised-v2"
+    },
+    {
+      "current_version": "revision-text-52c61a1a-ab29-5ceb-947a-0bfde4e176c9",
+      "decision_id": "3d1d3d38-6f5a-4cd9-8a28-a4aa38dcf418",
+      "field": "body",
+      "kind": "text_version",
+      "proposal_id": "8b13db9c-d644-461a-ad08-6cb8bd49391f",
+      "section": "137",
+      "target_id": "en137-revised-v2"
+    },
+    {
+      "current_version": "revision-text-937cc7a3-66ab-587c-9156-4f794cf35ea7",
+      "decision_id": "562e1470-5c71-4bc9-8a35-a5e3e416bbfb",
+      "field": "body",
+      "kind": "text_version",
+      "proposal_id": "80660872-c351-445a-b0e8-c7fb71187d87",
+      "section": "138",
+      "target_id": "en138-revised-v2"
+    },
+    {
+      "current_version": "revision-text-6a45313a-222c-5f42-b39f-e89107363e86",
+      "decision_id": "2e0a7dfa-2734-4f9e-acf3-3acfa4eb6be5",
+      "field": "body",
+      "kind": "text_version",
+      "proposal_id": "61eb83db-27d8-4113-aee7-1f776f648028",
+      "section": "139",
+      "target_id": "en139-revised-v2"
+    },
+    {
+      "current_version": "revision-text-5f1346d1-5675-5eed-a563-cd055f2d7300",
+      "decision_id": "3be0cc84-d80d-4bfe-8623-eec52770cd42",
+      "field": "body",
+      "kind": "text_version",
+      "proposal_id": "aa8e059c-d6cd-4ac1-bafe-f05b37cf63fd",
+      "section": "141",
+      "target_id": "en141-revised-v2"
+    },
+    {
+      "current_version": "revision-text-e4e11660-952d-5917-b935-b6ddbb4ee231",
+      "decision_id": "e2cc71be-9fb4-4f26-8330-fe6f63a35694",
+      "field": "body",
+      "kind": "text_version",
+      "proposal_id": "cd9f2e94-36d5-456d-b117-32cfa54a4952",
+      "section": "142",
+      "target_id": "en142-revised-v2"
+    },
+    {
+      "current_version": "revision-text-170bc0d4-882d-570b-b43f-36636a83bf36",
+      "decision_id": "427f58f1-1da0-4db5-af69-fc97bf45be66",
+      "field": "body",
+      "kind": "text_version",
+      "proposal_id": "5e845bd9-24c6-4285-adf0-f81dff85bd2d",
+      "section": "146",
+      "target_id": "en146-revised-v2"
+    },
+    {
+      "decision_id": "8e91e8fe-f21b-4f10-9d65-069e041eef95",
+      "field": "excerpt",
+      "kind": "evidence",
+      "proposal_id": "a91ce94c-758b-4f11-b89c-d5908ee4a89c",
+      "target_id": "EFootnotes.note:period"
+    },
+    {
+      "decision_id": "9b9caa18-ba60-4686-a05f-595006ea2360",
+      "field": "excerpt",
+      "kind": "evidence",
+      "proposal_id": "9cc61a1d-7691-477d-a461-9dae0dccf213",
+      "target_id": "EVocab.guide:concept-object-presentation"
+    }
+  ],
+  "version": 1
+}

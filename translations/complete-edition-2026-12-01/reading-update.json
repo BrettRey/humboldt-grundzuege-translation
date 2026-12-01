@@ -1,0 +1,803 @@
+{
+  "discourse": {
+    "notes": {
+      "form-deletion": {
+        "anchor": {
+          "after": "feeling for this form",
+          "offset_in_rendering": 130
+        },
+        "attribution": "1906 Ed.",
+        "authorship": "editor1906",
+        "display_number": 6,
+        "evidence": [],
+        "id": "form-deletion",
+        "original_anchor": "After das Gefühl dieser Form on printed p. 459",
+        "original_marker": "1)",
+        "original_source_unit": "disc:p139:de:s8",
+        "reason": "Translate the printed note and retain its original callout, including the parent note for a nested citation.",
+        "source_body_sha256": "72daa320b3ebd74dbfaff61b7e4fecc39c6ef937d33aeca216b92060c0dd35f5",
+        "source_id": "p139:s8",
+        "source_ids": [
+          "p139:s8",
+          "note:form-deletion"
+        ],
+        "source_note_id": "note:form-deletion",
+        "source_note_target_unit": "disc:note:form-deletion:revised:s1",
+        "source_text": "Nach „Form“ gestrichen: „bleiben für ihre Bildung nicht gleichgültig“.",
+        "source_unit": "disc:p139:de:s8",
+        "source_version": "grundzuege-139-v1",
+        "target_body_sha256": "07f76d4291219c0827f29aeadffe0772cd8e0ccf681ef411a5b812fdb2cb8dfd",
+        "target_unit": "complete:p139:s8",
+        "target_version": "revision-text-6a45313a-222c-5f42-b39f-e89107363e86",
+        "text": "After *Form*, the editor reports the deletion of “are not without influence on its formation.”"
+      },
+      "guarani-grammar": {
+        "anchor": {
+          "after": "complete rendering block",
+          "offset_in_rendering": 175
+        },
+        "attribution": "Humboldt",
+        "authorship": "humboldt",
+        "display_number": 4,
+        "evidence": [],
+        "id": "guarani-grammar",
+        "original_anchor": "After viel am Substantivum bezeichnet. on printed p. 457",
+        "original_marker": "*)",
+        "original_source_unit": "disc:p138:de:s4",
+        "reason": "Translate the printed note and retain its original callout, including the parent note for a nested citation.",
+        "source_body_sha256": "4c380bc7336d68e8d5e49089a7f402253afc9060760608daefcbf3141a6d9f47",
+        "source_id": "p138:s4",
+        "source_ids": [
+          "p138:s4",
+          "note:guarani-grammar"
+        ],
+        "source_note_id": "note:guarani-grammar",
+        "source_note_target_unit": "disc:note:guarani-grammar:revised:s1",
+        "source_text": "Arte de la lengua Guarani por el P. Antonio Ruiz. p. 2.",
+        "source_unit": "disc:p138:de:s4",
+        "source_version": "grundzuege-138-v1",
+        "target_body_sha256": "46428aac71838661279861ac33a6cdaec9539b1362e4f94dcbe6765cb3853112",
+        "target_unit": "complete:p138:s4",
+        "target_version": "revision-text-937cc7a3-66ab-587c-9156-4f794cf35ea7",
+        "text": "*Arte de la lengua Guarani por el P. Antonio Ruiz*, p. 2."
+      },
+      "named-ships": {
+        "anchor": {
+          "after": "complete rendering block",
+          "offset_in_rendering": 441
+        },
+        "attribution": "Humboldt",
+        "authorship": "humboldt",
+        "display_number": 5,
+        "evidence": [],
+        "id": "named-ships",
+        "original_anchor": "After mit dem weiblichen Pronomen verbunden wird. on printed p. 458",
+        "original_marker": "*)",
+        "original_source_unit": "disc:p138:de:s12",
+        "reason": "Translate the printed note and retain its original callout, including the parent note for a nested citation.",
+        "source_body_sha256": "4c380bc7336d68e8d5e49089a7f402253afc9060760608daefcbf3141a6d9f47",
+        "source_id": "p138:s12",
+        "source_ids": [
+          "p138:s12",
+          "note:named-ships"
+        ],
+        "source_note_id": "note:named-ships",
+        "source_note_target_unit": "disc:note:named-ships:revised:s1",
+        "source_text": "Bekanntlich geschieht dies auch dann, wann ein Kriegs- oder andres Schiff einen Mannsnamen: Herkules, Lord Nelson u. s. w. führt.",
+        "source_unit": "disc:p138:de:s12",
+        "source_version": "grundzuege-138-v1",
+        "target_body_sha256": "46428aac71838661279861ac33a6cdaec9539b1362e4f94dcbe6765cb3853112",
+        "target_unit": "complete:p138:s12",
+        "target_version": "revision-text-937cc7a3-66ab-587c-9156-4f794cf35ea7",
+        "text": "As is well known, this also happens when a warship or other vessel bears a man’s name, such as *Hercules*, *Lord Nelson*, and so on."
+      }
+    },
+    "paragraphs": {
+      "136": {
+        "number": 136,
+        "sentences": [
+          {
+            "english": "It is difficult to ascertain how a particular grammatical view exists in a people, what it rests on in the mind, and how its deficiency or perfection affects the way people think and feel.",
+            "source_id": "p136:s1"
+          },
+          {
+            "english": "The design of our philosophical grammar to date, and indeed of all grammar that has so far been treated scientifically, does not really lead to a solution. It treats language far more as a finished and lifeless product of the mind than as an internal, living activity of the mind.",
+            "source_id": "p136:s2"
+          },
+          {
+            "english": "Yet every deeper understanding of language depends on this point.",
+            "source_id": "p136:s3"
+          },
+          {
+            "english": "The difficulty lies chiefly in what must be separated here. We must separate form from form, rather than form from matter. The form of thought, equally indispensable to language, must be distinguished from the form peculiar to language itself.",
+            "source_id": "p136:s4"
+          },
+          {
+            "english": "By *form* we can mean only law, direction and manner of proceeding.",
+            "source_id": "p136:s5"
+          },
+          {
+            "english": "As celestial bodies follow an orbit and organic forces act in determinate ways, so our thinking and speaking move along tracks that are in part given from the outset and in part established by habit.",
+            "source_id": "p136:s6"
+          },
+          {
+            "english": "Language completes thinking. At the same time it is a means of putting a thought outside oneself and facing it, both to communicate it to others and to let it act back on the subject.",
+            "source_id": "p136:s7"
+          },
+          {
+            "english": "Language therefore contains the form of completed thinking. It also contains another form, more peculiar to language itself, which concerns the symbol into which language shapes thought more than the essence of the thought.",
+            "source_id": "p136:s8"
+          },
+          {
+            "english": "Both lie within the domain of grammar and are inseparable, since language fuses them synthetically into one. Yet the latter must be given its due, for it is all too often overlooked and misconstrued.",
+            "source_id": "p136:s9"
+          },
+          {
+            "english": "What is pure thinking in language rests on judgement and understanding. What language adds in lending thought a body requires the creative imagination, the same faculty that places a whole world of sounds between human beings and reality.",
+            "source_id": "p136:s10"
+          },
+          {
+            "english": "Because this faculty can be more or less active and generative, and can leave thought more or less in its nakedness, if the expression may be permitted, we are led to try to separate thought and language, which properly speaking are inseparable.",
+            "source_id": "p136:s11"
+          },
+          {
+            "english": "Indeed, since language in turn is also a limitation, a condition of finite beings, one tends to picture pure thinking, of which one can form no concept at all, as an immeasurable magnitude. One can then compare with it thinking coloured by language in different ways and to different degrees.",
+            "source_id": "p136:s12"
+          },
+          {
+            "english": "Grammatical form, with which alone we are concerned here, is the form of a combination, and every combination must strive towards a whole in which the ground of its combination lies.",
+            "source_id": "p136:s13"
+          },
+          {
+            "english": "Thinking in itself allows wholes to be formed with great freedom and on an almost unlimited scale.",
+            "source_id": "p136:s14"
+          },
+          {
+            "english": "Grammatical form has more narrowly defined limits. A whole is complete in it when every word in a chain of words depends directly or indirectly on governing words and this dependence conditions comprehension.",
+            "source_id": "p136:s15"
+          },
+          {
+            "english": "Where dependence on other governing words begins, a new whole begins.",
+            "source_id": "p136:s16"
+          },
+          {
+            "english": "This is common to both forms present in language. But they differ in the whole towards which each tends. The form of thought tends towards the unity of the sentence, simple or composite. The form of language tends towards the unity of the period.",
+            "source_id": "p136:s17"
+          },
+          {
+            "english": "In the sentence the principle of unity consists solely in the relations of thought among its parts. In the period the relations of language are added, with constant regard for intelligibility and what is being stated. This applies both to language as the embodiment of thought in sensible form and to language as a definitely regulated and limited organ.",
+            "source_id": "p136:s18"
+          }
+        ],
+        "source_version": "grundzuege-136-v1",
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        ]
+      },
+      "137": {
+        "number": 137,
+        "sentences": [
+          {
+            "english": "The period, then, unites the form of thought and the form of language and is the whole at which grammar aims. Its structural framework, together with the shaping of the individual grammatical parts to fit it, constitutes the grammatical form of the language. In that form lies the distinctiveness of its grammatical view.",
+            "source_id": "p137:s1"
+          },
+          {
+            "english": "If we are to ascertain how human beings bring about the combination of discourse, as I said at the beginning of this section, we must first attend to the points touched on here, even though the actual course by which language is invented is naturally quite different.",
+            "source_id": "p137:s2"
+          },
+          {
+            "english": "What matters first and foremost is how speakers relate expression to thought, how they give scope to thought, how far they make thought fruitful through language, how they treat the individual word classes in keeping with this, how they understand grammatical concepts where these admit of different conceptions, and whether they assign forms that correspond directly to those concepts or make do with substitutes.",
+            "source_id": "p137:s3"
+          },
+          {
+            "english": "This part of grammar can also be demonstrated in languages by means of concepts alone, without going into their technical means, let alone their sounds.",
+            "source_id": "p137:s4"
+          },
+          {
+            "english": "Since we have also distinguished the form of thought from the form of language within language itself, and since the period belongs quite specifically to the form of language, the supreme guiding principle here is that grammatical form exists wholly for and through language. In other words, grammatical form must itself lead and guide comprehension, with the meaning of the words and their connection in thought playing at most a supporting role.",
+            "source_id": "p137:s5"
+          },
+          {
+            "english": "For the effect of grammatical form rests on concentration upon language, on its permeating thought so completely that it stands out on every side.",
+            "source_id": "p137:s6"
+          }
+        ],
+        "source_version": "grundzuege-137-v1",
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      },
+      "138": {
+        "number": 138,
+        "sentences": [
+          {
+            "english": "The distinctions attempted here are so fine that they must be illustrated by examples if they are to escape the charge of hairsplitting.",
+            "source_id": "p138:s1"
+          },
+          {
+            "english": "In any language every verb can be regarded either as the designation of an action or as the means of linking the sentence together.",
+            "source_id": "p138:s2"
+          },
+          {
+            "english": "Only the latter is the grammatical view. Only those trained in grammar hold it with perfectly clear awareness, but if a language’s verb has a definite form that always presents itself as distinct from every other part of speech, that view belongs to its speakers as the organic organization of their language. This holds whether we regard the people’s distinctive cast of mind as producing their language, as being produced by it, or as both at once.",
+            "source_id": "p138:s3"
+          },
+          {
+            "english": "In Guarani, as in many other languages, the plural is indicated only by a specific numeral used with the noun, by the sense of the expression, or by adding ‘many’ to the noun.",
+            "source_id": "p138:s4"
+          },
+          {
+            "english": "Other languages, notably Quechua, do have plural marking but use it only where an added numeral or some other indication does not already make it clear that the plural is meant. Even when noun and verb occur together, the noun alone bears the marking.",
+            "source_id": "p138:s5"
+          },
+          {
+            "english": "In all these cases the plural is therefore marked solely for comprehension, for the sake of thought. It is not marked for the sake of language itself, for the fitness of making sound correspond to concept in each instance.",
+            "source_id": "p138:s6"
+          },
+          {
+            "english": "Delaware, Mexican, Totonac and other languages distinguish in several respects, especially in plural marking, between words for animate and inanimate things. Some even restrict plural marking proper to the former.",
+            "source_id": "p138:s7"
+          },
+          {
+            "english": "In this way they introduce into language a distinction taken from nature and foreign to grammar.",
+            "source_id": "p138:s8"
+          },
+          {
+            "english": "The same can be said of gender in languages that treat as genderless all words for things that have no actual sex in nature.",
+            "source_id": "p138:s9"
+          },
+          {
+            "english": "By contrast, languages that assign a gender to every word elevate the gender distinction into a truly grammatical one, peculiar to language and made by and for it, by altering the nature of things for the purposes of grammatical usage.",
+            "source_id": "p138:s10"
+          },
+          {
+            "english": "Admittedly, languages that follow a different method do this too. English classes the ship with female beings, and Mexican classes stars and clouds with animate beings.",
+            "source_id": "p138:s11"
+          },
+          {
+            "english": "In the first of these exceptions, the choice of the feminine is itself expressive and is in turn meaningfully modified by the name *Kriegsmann* (*the man of war*) for *Kriegsschiff* ‘warship’. The beauty of this exception is that gender alone, feminine or neuter, indicates whether the ship is under sail and thus alive or at rest. The oddity is that even *Kriegsmann* (*the man of war*) is then incongruously joined to the feminine pronoun.",
+            "source_id": "p138:s12"
+          },
+          {
+            "english": "Through the other exception, the Mexican language leaves its people a monument to what the childish, undeveloped sensibility of humankind in its beginnings regarded as alive in lifeless nature.",
+            "source_id": "p138:s13"
+          },
+          {
+            "english": "Neither exception, however, arises out of a grammatical view or passes into one.",
+            "source_id": "p138:s14"
+          },
+          {
+            "english": "Greek and Latin have the accusative-and-infinitive construction, and they, along with Sanskrit and other languages, have the construction with participles used absolutely.",
+            "source_id": "p138:s15"
+          },
+          {
+            "english": "These constructions, however, do not arise from the functions of thinking alone in language. A systematic enumeration of all composite sentences would never yield them. Only once given can they be explained and justified logically.",
+            "source_id": "p138:s16"
+          },
+          {
+            "english": "They therefore belong properly to the form of language and, as they are peculiar to certain languages, to a particular view of that form.",
+            "source_id": "p138:s17"
+          }
+        ],
+        "source_version": "grundzuege-138-v1",
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        ]
+      },
+      "139": {
+        "number": 139,
+        "sentences": [
+          {
+            "english": "If we look more closely at the examples just given, we are led to a further distinction.",
+            "source_id": "p139:s1"
+          },
+          {
+            "english": "When animacy is taken into account, something from the living perception of nature is brought into language and produces a grammatical distinction that in no way concerns the form of thinking.",
+            "source_id": "p139:s2"
+          },
+          {
+            "english": "In discussing constructions, we set the form of language squarely against the form of thought.",
+            "source_id": "p139:s3"
+          },
+          {
+            "english": "The form of language can, however, be distinguished from both sources of influence. In the one case something foreign to it was imposed upon it, while in the other it added something peculiar to itself.",
+            "source_id": "p139:s4"
+          },
+          {
+            "english": "A threefold principle does indeed act on language, precisely in the manner that becomes apparent here.",
+            "source_id": "p139:s5"
+          },
+          {
+            "english": "Language is governed by the laws of thinking, and thinking is possible only with the aid of language.",
+            "source_id": "p139:s6"
+          },
+          {
+            "english": "But insofar as language symbolizes reality, and discourse is an image of the objects and events with which it deals, our perception of the world acts upon language. Whatever in reality most strongly stirs the senses is readily carried over into it.",
+            "source_id": "p139:s7"
+          },
+          {
+            "english": "Finally, as the organ of thinking and of the representation of the world, language has its own form. Where a feeling for this form and an intimation of it are strong, they stamp language with an unmistakable character.",
+            "source_id": "p139:s8"
+          },
+          {
+            "english": "I believe that in this way I have shown that the pure form of language exists in human beings and secured its place among the tendencies of the mind.",
+            "source_id": "p139:s9"
+          },
+          {
+            "english": "But since a people’s linguistic capacity and the perfection of its language depend above all on how its sense for language stands in relation to this form, we must dwell on it longer.",
+            "source_id": "p139:s10"
+          }
+        ],
+        "source_version": "grundzuege-139-v1",
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        ]
+      },
+      "141": {
+        "number": 141,
+        "sentences": [
+          {
+            "english": "We see this pure, unconditional and pervasive predominance of the form of language most perfectly in the structure of Greek discourse.",
+            "source_id": "p141:s1"
+          },
+          {
+            "english": "Old Indic exhibits it to a lesser degree, owing to a tendency to compress concepts in ways that are not always apt and to a lack of particles that divide up discourse and modify the relation of its parts.",
+            "source_id": "p141:s2"
+          },
+          {
+            "english": "Latin too, though perhaps more dignified and at least more visibly solemn, is less supple in this respect.",
+            "source_id": "p141:s3"
+          },
+          {
+            "english": "Yet in all three, the form of language takes the same course. All the parts of discourse are grammatically formed and combine with a freedom that is wide and ample while remaining subject to law.",
+            "source_id": "p141:s4"
+          },
+          {
+            "english": "That grammatical formation and this freedom are less pervasive in the more recent Sanskrit-related languages, and the pure form of language consequently has less sway in them.",
+            "source_id": "p141:s5"
+          },
+          {
+            "english": "In Chinese it seems, if the metaphor is not too bold, almost to have disappeared.",
+            "source_id": "p141:s6"
+          },
+          {
+            "english": "No word is grammatically formed. Position, particles and context make comprehension possible and hold the intended combination of concepts together.",
+            "source_id": "p141:s7"
+          },
+          {
+            "english": "But the more the form of language recedes, the more the form of thought comes forward.",
+            "source_id": "p141:s8"
+          },
+          {
+            "english": "Nothing is more instructive for the philosophical study of language than the immense contrast between Chinese and Sanskrit. The opposition is itself instructive, and so is the admirable consistency with which each language carries through its system. Their contrast is confined entirely to what is most subtle and most intellectual in language.",
+            "source_id": "p141:s9"
+          },
+          {
+            "english": "For Chinese seems to gain in pure intellectuality what it gives up in grammatical richness.",
+            "source_id": "p141:s10"
+          },
+          {
+            "english": "Finally come the languages that so often put a concept in the place of a form, what is signified in the place of the empty sign. They do not abandon grammatical form, but supply a substitute in a manner unsuited to it.",
+            "source_id": "p141:s11"
+          },
+          {
+            "english": "I shall go no further into this variation here, since the grammatical structures of different languages must be compared with one another only by taking all the considerations specified above (§134) into account at once, whereas my sole concern here is to establish the concept of the form of language.",
+            "source_id": "p141:s12"
+          }
+        ],
+        "source_version": "grundzuege-141-v1",
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        ]
+      },
+      "142": {
+        "number": 142,
+        "sentences": [
+          {
+            "english": "Here, however, we must first discuss a fundamental question. Unless it is answered precisely, some obscurity and ambiguity will always remain in the treatment of these matters.",
+            "source_id": "p142:s1"
+          },
+          {
+            "english": "In §134 we identified the ideal view of grammatical relations embodied in a language as the first thing one must examine to understand its grammar thoroughly.",
+            "source_id": "p142:s2"
+          },
+          {
+            "english": "We had in mind from the outset that this view might vary both in the treatment of particular parts of grammar, such as the passive, the marking of gender distinctions in the verb, the dual, and so forth, and in grammatical procedure as a whole.",
+            "source_id": "p142:s3"
+          },
+          {
+            "english": "We began with the latter in §§137–141, since it necessarily had to come first. But if the term *grammar* is to be used precisely and spared continual misunderstanding and ambiguity, we must distinguish the grammar that resides as a pattern in the speaker’s understanding, or more precisely acts within the speaker as a law of language, from the grammar that inheres in the language.",
+            "source_id": "p142:s4"
+          },
+          {
+            "english": "This distinction is required partly for clarity of conception and partly because we must always regard language both as an inner human function and as material that confronts the human being as something alien.",
+            "source_id": "p142:s5"
+          },
+          {
+            "english": "Under what circumstances, then, can we maintain that grammar is actually present in a language? How can its presence there be recognized? Is grammar necessarily in the language simply because the speaker carries it within, so that the whole distinction rests on an idle subtlety?",
+            "source_id": "p142:s6"
+          },
+          {
+            "english": "Since grammar belongs to the very laws of thought, its operation can never be absent from the mind and would necessarily be carried over into a language even if that language possessed no grammar inherent in itself. The foregoing questions can therefore be put in another, perhaps clearer and simpler way. Must we distinguish between tacit and explicit grammar in languages, and where is the line that divides them?",
+            "source_id": "p142:s7"
+          },
+          {
+            "english": "To have definite examples before us from the start, I would point out that Chinese possesses almost exclusively tacit grammar, while Sanskrit, for which Greek could also be substituted here, possesses explicit grammar to the highest degree.",
+            "source_id": "p142:s8"
+          },
+          {
+            "english": "If we nevertheless believe that these two languages, despite this difference, deserve the same grammatical estimate because grammar, in the usual sense of the word, is equally predominant in both, we arrive at a grammatical indifferentism that must stand or fall with the answers to those questions.",
+            "source_id": "p142:s9"
+          }
+        ],
+        "source_version": "grundzuege-142-v1",
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        ]
+      },
+      "146": {
+        "number": 146,
+        "sentences": [
+          {
+            "english": "I cannot, however, be content with this general pronouncement. However subtle the inquiries it may lead to, we must determine exactly what a nation lacks when its language has failed to bring grammatical forms to full development, and where this deficiency is felt most keenly.",
+            "source_id": "p146:s1"
+          },
+          {
+            "english": "Following the course laid out above, we may state this deficiency briefly and precisely. The distinctive form of language, whose concept we have just developed (§§136–141), does not present itself to intuition in a pure and complete way through such a language.",
+            "source_id": "p146:s2"
+          },
+          {
+            "english": "It remains active, of course, since every language has its own way of constructing periods, whose form resides in the mind as a fundamental pattern and enters consciousness in the use of the language.",
+            "source_id": "p146:s3"
+          },
+          {
+            "english": "Yet without genuine grammatical forms in the language itself, this formal pattern is imperfectly separated from the matter and fails to develop all the delicate grammatical ramifications it contains.",
+            "source_id": "p146:s4"
+          },
+          {
+            "english": "For all grammatical form in the mind unfolds only through language as a sensory instrument, and remains undeveloped to the extent that this instrument fails it.",
+            "source_id": "p146:s5"
+          },
+          {
+            "english": "Form consists solely in direction and law, and is therefore nothing without matter that conforms to it.",
+            "source_id": "p146:s6"
+          },
+          {
+            "english": "I am far from attributing to language unconditional sway over the faculty that forms it in the mind, or regarding language as it comes to us from without as the cause of its pattern within.",
+            "source_id": "p146:s7"
+          },
+          {
+            "english": "The whole course of these inquiries shows, however, that although the mind gives language its first impulse and language issues from within, language in its turn continually generates as it is generated, and action and reaction are always joined in it with vigour. Moreover, once formed independently of the individual, language imposes itself on that individual as an alien and external power.",
+            "source_id": "p146:s8"
+          },
+          {
+            "english": "It is undeniable that even the finest gradations of grammatical forms belong to the fundamental pattern of language present in everyone, insofar as a sound philosophical procedure can derive them from the more general laws of thought.",
+            "source_id": "p146:s9"
+          },
+          {
+            "english": "If these gradations are absent from expression and for that very reason do not enter consciousness with equal vividness, part of the inner faculty of language remains undeveloped. This necessarily affects the rest of that faculty in turn, since each member of an organic form depends reciprocally on the others for its particular shape.",
+            "source_id": "p146:s10"
+          },
+          {
+            "english": "The pure form of language, as we saw above (§140), is the properly artistic element in language. It regards even thought itself as matter to be distinguished from it and takes as its own domain only the course of thought’s interweavings as marked by language.",
+            "source_id": "p146:s11"
+          },
+          {
+            "english": "This already brings out more clearly where the less perfect development of linguistic form will be felt most keenly.",
+            "source_id": "p146:s12"
+          },
+          {
+            "english": "Wherever the colour of expression has no essential effect on thought, and clarity and precision in the connection of discourse suffice, apart from the requirements of designating concepts, which are outside our present concern, a shortfall in the development of grammatical forms will cause no significant disturbance. This is so in many practical and scientific matters.",
+            "source_id": "p146:s13"
+          },
+          {
+            "english": "But in all domains that engage the whole person, and in which thought therefore clings closely to language, such as philosophy, poetry and style, a language imperfect in this respect must either leave deficiencies there as well or produce in other ways excellences different from those that are missing.",
+            "source_id": "p146:s14"
+          },
+          {
+            "english": "For poetry and style are art through language and need every resource afforded by its richest, liveliest, and subtlest development.",
+            "source_id": "p146:s15"
+          },
+          {
+            "english": "The whole imaginative faculty directed towards the production of language must lose some of its power wherever the form of language presents itself to intuition less purely, vividly, and variously. In this imaginative faculty lies the power of all poetry and all art of delivery.",
+            "source_id": "p146:s16"
+          },
+          {
+            "english": "In this way language also reaches into the very centre of the individuality of the human mind.",
+            "source_id": "p146:s17"
+          },
+          {
+            "english": "For this individuality rests above all on those aspects of life in which thought, grown most intimately together with language, seems even to depend on it.",
+            "source_id": "p146:s18"
+          },
+          {
+            "english": "In daily life a person can only think, feel, speak, and act with their whole being, which lies entirely open to being shaped by every gradation of language.",
+            "source_id": "p146:s19"
+          },
+          {
+            "english": "A person’s clarity and precision, as well as their liveliness, agility, delicacy and even their degree of mental refinement, depend on language. They surely depend, then, on that aspect of language which allows a fuller development of the faculty for language in general.",
+            "source_id": "p146:s20"
+          }
+        ],
+        "source_version": "grundzuege-146-v1",
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        ]
+      }
+    }
+  },
+  "vocabulary": {
+    "notes": {},
+    "paragraphs": {
+      "121": {
+        "number": 121,
+        "sentences": [
+          {
+            "english": "This gives us no reason to require a language to possess a set of root words that can be regarded as the source of all the rest.",
+            "source_id": "p121:s1"
+          },
+          {
+            "english": "Even where such words exist, derived words are also used, and used most frequently, to designate new concepts.",
+            "source_id": "p121:s2"
+          },
+          {
+            "english": "But the root words cannot be passed over here.",
+            "source_id": "p121:s3"
+          },
+          {
+            "english": "For they plainly have a twofold significance, grammatical and lexical.",
+            "source_id": "p121:s4"
+          },
+          {
+            "english": "In connected discourse they can appear without grammatical alteration either not at all or only under certain conditions, and they serve as stem words for derivation and compounding.",
+            "source_id": "p121:s5"
+          },
+          {
+            "english": "In some languages, such as Sanskrit and Welsh, it has become customary in lexicography to trace every word back to one of the posited roots.",
+            "source_id": "p121:s6"
+          },
+          {
+            "english": "Yet there is probably no language of this structure in which striking examples could not be found to show how unfounded such a procedure is.",
+            "source_id": "p121:s7"
+          },
+          {
+            "english": "Alongside the majority of words that lend themselves readily and easily to derivation from the roots, there are always many that can be brought under them only by forced and fanciful contrivance.",
+            "source_id": "p121:s8"
+          }
+        ],
+        "source_version": "grundzuege-121-v1",
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      },
+      "72": {
+        "number": 72,
+        "sentences": [
+          {
+            "english": "A word is a sound that designates a concept.",
+            "source_id": "p72:s1"
+          },
+          {
+            "english": "Every word therefore has a unity of sound and a unity of concept. Where sounds are combined, accent produces their unity.",
+            "source_id": "p72:s2"
+          },
+          {
+            "english": "The simple word is the true individual in language.",
+            "source_id": "p72:s3"
+          },
+          {
+            "english": "It contains the entire operation of the understanding in language. It is itself the form in which the mind takes what it has transformed into its own subjectivity and sets it outside itself again as an object (§39). Analysing the word in turn yields the syllable and the letter. These are only elements of language and are no longer language.",
+            "source_id": "p72:s4"
+          },
+          {
+            "english": "All words, including compound words, are the constituents and material of discourse, and the vocabulary of a language therefore contains the entire material of a nation’s thought.",
+            "source_id": "p72:s5"
+          },
+          {
+            "english": "The word shares the whole nature of language described above. It has the same objectivity and subjectivity (§40), exercises the same power over human beings (§42) and is equally subject to their freedom (§51). It shapes objects into the distinctive ideal world that language as a whole puts in place of the actual world (§39).",
+            "source_id": "p72:s6"
+          },
+          {
+            "english": "The distinctive way in which language apprehends things consists chiefly in this, that individual subjectivity, remaining constant, takes and treats all the constituents of language in the same way and attaches itself to each of them. This way of apprehending things arises more from the ideal than from the material part of languages, more from the mode of presentation they provide than from the sounds used in them.",
+            "source_id": "p72:s7"
+          },
+          {
+            "english": "Words that pass from generation to generation and from nation to nation, with little change in sound and designating definite objects, can therefore bear this distinctive character only faintly on their face. It emerges only in their use and in the way they supplement, limit, and determine one another.",
+            "source_id": "p72:s8"
+          },
+          {
+            "english": "Where this use is known only from scanty samples, as with the languages of uncultivated nations, mere knowledge of the words, which for that very reason is also incomplete, is insufficient to get to the bottom of what is distinctive about the language in its most important respect.",
+            "source_id": "p72:s9"
+          }
+        ],
+        "source_version": "grundzuege-072-v1",
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        ]
+      },
+      "74": {
+        "number": 74,
+        "sentences": [
+          {
+            "english": "When these languages are grouped together as a class of their own, however, one must be clear about the basis on which this is done.",
+            "source_id": "p74:s1"
+          },
+          {
+            "english": "This classification cannot be called purely factual.",
+            "source_id": "p74:s2"
+          },
+          {
+            "english": "For a large proportion of languages, however polysyllabic they may be, can be traced back by analysis to monosyllabic roots, and if one goes back in thought to the origin of languages, the most natural thing is to assign just one simple sound to a simple concept.",
+            "source_id": "p74:s3"
+          },
+          {
+            "english": "This should not, however, be taken to mean that every stem word must necessarily be monosyllabic.",
+            "source_id": "p74:s4"
+          },
+          {
+            "english": "Our investigation of language can never go back to the beginning. In it a stem word is a relative concept, defined by its relation to other words. Any of our languages may have begun with many polysyllabic words alongside monosyllabic ones.",
+            "source_id": "p74:s5"
+          },
+          {
+            "english": "Conversely, even monosyllabic languages do not exhibit this property in its pure form. When two words in them come together to form a compound concept, it is solely the accent that either binds them together or still keeps them apart by bringing each out separately.",
+            "source_id": "p74:s6"
+          },
+          {
+            "english": "It would probably be all but impossible to decide whether this separation also keeps the concepts further apart in the understanding, or whether their connection leads one to regard the peculiarity of pronunciation as merely that, without taking it to mark a division between words.",
+            "source_id": "p74:s7"
+          },
+          {
+            "english": "There is good reason, however, to maintain that keeping the sounds separate where the close connection makes the concepts one interferes with the effect on the mind of dividing discourse into proper and appropriate units, each forming a whole word.",
+            "source_id": "p74:s8"
+          },
+          {
+            "english": "In any individual case it may make no difference whether the division of sounds keeps pace with the division of thought.",
+            "source_id": "p74:s9"
+          },
+          {
+            "english": "Taken together, however, the cases are unmistakably important, and the systematic breaking up of sounds into separate syllables must adversely affect the flow of thought.",
+            "source_id": "p74:s10"
+          },
+          {
+            "english": "Yet these subtler effects of language on the mind have probably never been investigated in China itself. In nature, other circumstances that arise alongside an imbalance usually compensate for it, so that on the whole the result is the same as where the imbalance does not occur.",
+            "source_id": "p74:s11"
+          }
+        ],
+        "source_version": "grundzuege-074-v1",
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        ]
+      }
+    }
+  }
+}
