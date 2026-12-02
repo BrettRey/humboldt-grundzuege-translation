@@ -371,3 +371,17 @@ The Lindorfer and Trabant edition (2017) was acquired on 1 December 2026 under t
 ## D051 — The deletion of §§1–7 confirmed
 
 The 2017 critical edition reports that Humboldt struck through the first seven paragraphs in the manuscript (Lindorfer and Trabant 2017: 2, 98–99). The edition prints the deletion. It also notes that Humboldt reused §§1–3, slightly modified, in the “Einleitung zu den Buchstaben” (Humboldt 2016: 149–170). This cited fact replaces D001’s qualification that the cancellation was reported but unverified. The change is made in the README and the website exporter. The annotated-reading renderer is left unchanged: `translations/annotated/record.json` pins its hash as a preserved input, so the annotated selection keeps its earlier note until a new version is made. Passages 1–7 stay in the main reading as printed in 1906 until Brett decides where they belong. Brett authorized this step on 1 December 2026 (“proceed”). The live website changes only at the next approved export.
+
+## D052 — Transcription corrections to the German
+
+Collating against the 2017 edition exposed errors in our own transcription of the 1906 print, mostly OCR residue that survived checking. Each was confirmed against the 1906 page image. On Brett’s instruction of 1 December 2026 (“do it”), 23 corrections in 19 passages were accepted through the journal as new German versions, each marked as a transcription correction:
+
+- *Verstande* for *Verstände*: §§46, 63, 64 (three times), 65, 74, 116, 117, 132, 136, 142.
+- Other OCR errors: *Poëtische* §26; *Raume* §88; *Gabe* §103; *poëtische* §126; *Bewusstseyn* and *sían* §128; *Ursprunge* §131; *aus* §132; *Begriffs* §133.
+- Lost hyphens: *Beschaffenheits- und* §120; *historisch-philosophischen* §148.
+
+The reading of the 1906 print is unchanged. The reading defaults now point at the new versions.
+
+The website exporter carries a note, sentence boundaries and page locator from a version to its successor only when the successor is a recorded transcription correction. That means its accepted proposal begins “Transcription correction:” and it changes at most 12 characters. A change of reading, such as one adopted from the 2017 edition, still stops the export until its notes are re-anchored. Unit tests in `tests/unit/test_website_export.py` pin the rule.
+
+Not changed: §91 *nöthtigt* is Leitzmann’s own misprint (the print has it), so it belongs with the readings for review. The forms in §§40 and 31 are ambiguous at line-end hyphens and remain as transcribed.

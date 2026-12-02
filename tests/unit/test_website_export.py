@@ -3,6 +3,7 @@ from copy import deepcopy
 import importlib.util
 from pathlib import Path
 import unittest
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[2]
 spec = importlib.util.spec_from_file_location('website_export', ROOT / 'tools/export_website.py')
@@ -50,3 +51,39 @@ class WebsiteTypography(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class TranscriptionCorrections(unittest.TestCase):
+    """Only a recorded transcription correction may carry notes and boundaries over."""
+
+    def setUp(self):
+        self.old = dict(id='g-v1', body='im strengsten Verstände, und Beschaffenheitsund Art.', locator='printed 392 / PDF 402')
+        self.new = dict(id='g-v2', body='im strengsten Verstande, und Beschaffenheits- und Art.',
+                        locator='body revision of g-v1', provenance='{"proposal_id": "p1"}')
+        self.versions = {v['id']: v for v in (self.old, self.new)}
+
+    def accepts(self, reason, new=None):
+        with mock.patch.object(module, 'read', return_value={'reason': reason}):
+            return module.corrected_from(self.versions, 'g-v1', new or self.new)
+
+    def test_recorded_transcription_correction_is_accepted(self):
+        self.assertTrue(self.accepts('Transcription correction: the 1906 print reads Verstande.'))
+
+    def test_change_of_reading_is_not_accepted(self):
+        self.assertFalse(self.accepts('Reading adopted from the 2017 edition.'))
+
+    def test_large_change_is_not_accepted(self):
+        rewritten = dict(self.new, body='Ein ganz anderer Satz, der nichts mehr mit dem alten gemein hat.')
+        self.assertFalse(self.accepts('Transcription correction: rewritten.', rewritten))
+
+    def test_unrelated_version_is_not_accepted(self):
+        other = dict(self.new, locator='body revision of something-else')
+        self.assertFalse(self.accepts('Transcription correction: x', other))
+
+    def test_offsets_follow_an_inserted_hyphen(self):
+        boundary = self.old['body'].index(' Art.')
+        mapped = module.map_offset(self.old['body'], self.new['body'], boundary)
+        self.assertEqual(self.new['body'][mapped:], ' Art.')
+
+    def test_locator_follows_the_revision_chain(self):
+        self.assertEqual(module.page_locator(self.versions, self.new), 'printed 392 / PDF 402')

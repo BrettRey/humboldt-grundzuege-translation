@@ -12,6 +12,7 @@ from functools import lru_cache
 import hashlib
 from html import escape
 from html.parser import HTMLParser
+import difflib
 import json
 from pathlib import Path
 import re
@@ -104,6 +105,43 @@ def note_ref(note):
             f'{note["display_number"]}</a></sup>')
 
 
+def corrected_from(versions, old_id, de):
+    # True when de is a recorded transcription correction of old_id: a body revision
+    # whose accepted proposal says so and which changes only a few characters.
+    # Records pinned to old_id (notes, sentence boundaries) may then be carried over.
+    old = versions.get(old_id)
+    if old is None or de['id'] == old_id or (de.get('locator') or '') != 'body revision of ' + old_id:
+        return False
+    # Only a revision whose accepted proposal is recorded as a transcription
+    # correction qualifies; a change of reading must re-anchor its notes instead.
+    try:
+        proposal_id = json.loads(de.get('provenance') or '{}').get('proposal_id')
+        proposal = read(ROOT / 'edition/proposals' / f'{proposal_id}.json') if proposal_id else {}
+    except (ValueError, OSError):
+        return False
+    if not str(proposal.get('reason', '')).startswith('Transcription correction:'):
+        return False
+    # Transcription-level only: a handful of changed characters in the passage.
+    ops = difflib.SequenceMatcher(None, old['body'], de['body'], autojunk=False).get_opcodes()
+    return sum(max(i2 - i1, j2 - j1) for tag, i1, i2, j1, j2 in ops if tag != 'equal') <= 12
+
+
+def map_offset(old_body, new_body, pos):
+    # Carry an offset in old_body through a small recorded correction.
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, old_body, new_body, autojunk=False).get_opcodes():
+        if i1 <= pos < i2 or (pos == i2 == len(old_body)):
+            return j1 + (pos - i1) if tag == 'equal' else j1
+    return len(new_body)
+
+
+def page_locator(versions, version):
+    # A body revision keeps the printed-page locator of the version it corrects.
+    loc = version.get('locator') or ''
+    while loc.startswith('body revision of ') and loc[len('body revision of '):] in versions:
+        loc = versions[loc[len('body revision of '):]].get('locator') or ''
+    return loc
+
+
 def model():
     from humboldt.ingest import load
     tables, _ = load(ROOT)
@@ -114,6 +152,8 @@ def model():
     if missing := typography.keys() - evidence.keys():
         raise ValueError('Unknown annotations in typography file: ' + ', '.join(sorted(missing)))
     defaults = {d['section']: d for d in read(ROOT / 'edition/manifest.json')['reading_defaults']}
+
+
     sections = []
     for spec in read(ASSETS / 'sections.json'):
         folder = ROOT / 'translations' / spec['folder']
@@ -157,9 +197,12 @@ def model():
             for n in selected:
                 if number(n['source_id']) != label:
                     continue
-                if n['source_version'] != de['id'] or units[n['source_unit']]['version_id'] != de['id']:
+                unit = units[n['source_unit']]
+                corrected = corrected_from(versions, n['source_version'], de) and unit['version_id'] == n['source_version']
+                if not corrected and (n['source_version'] != de['id'] or unit['version_id'] != de['id']):
                     raise ValueError('Note/source version differs: ' + n['id'])
-                if n.get('source_body_sha256', de['body_sha256']) != de['body_sha256']:
+                pinned = versions[n['source_version']]['body_sha256'] if corrected else de['body_sha256']
+                if n.get('source_body_sha256', pinned) != pinned:
                     raise ValueError('Note/source body differs: ' + n['id'])
                 position = check_anchor(n, en, units[n['target_unit']])
                 n['_absolute_offset'] = position
@@ -181,13 +224,26 @@ def model():
             source_p = source if spec.get('sample') else next(x for x in source['paragraphs'] if str(x['number']) == label)
             de_texts = [s['text'] for s in source_p['sentences']]
             if ' '.join(de_texts) != de['body']:
-                raise ValueError('Checked German differs from source version: ' + label)
+                # A recorded same-length transcription correction: re-slice the corrected
+                # body at the source's sentence boundaries.
+                checked = next((v for v in versions.values() if v['body'] == ' '.join(de_texts)), None)
+                if checked is None or not corrected_from(versions, checked['id'], de):
+                    raise ValueError('Checked German differs from source version: ' + label)
+                sliced, pos = [], 0
+                for t in de_texts:
+                    start = map_offset(checked['body'], de['body'], pos)
+                    end = map_offset(checked['body'], de['body'], pos + len(t))
+                    sliced.append(de['body'][start:end])
+                    pos += len(t) + 1
+                if ' '.join(sliced) != de['body']:
+                    raise ValueError('Checked German differs from source version: ' + label)
+                de_texts = sliced
             de_groups = source_p.get('typographic_groups', [list(range(1, len(de_texts) + 1))])
             # German and English segmentation can differ; use the source's declared groups.
             if [i for g in de_groups for i in g] != list(range(1, len(de_texts) + 1)):
                 raise ValueError('Incomplete German paragraph groups: ' + label)
             german = [' '.join(de_texts[i - 1] for i in g) for g in de_groups]
-            result['paragraphs'].append(dict(number=label, english=en['body'], german=de['body'], html='\n'.join(grouped), english_groups=[' '.join(texts[i - 1] for i in g) for g in groups], german_groups=german, source_id=de['id'], target_id=en['id'], source_sha256=de['body_sha256'], target_sha256=en['body_sha256'], locator=de['locator']))
+            result['paragraphs'].append(dict(number=label, english=en['body'], german=de['body'], html='\n'.join(grouped), english_groups=[' '.join(texts[i - 1] for i in g) for g in groups], german_groups=german, source_id=de['id'], target_id=en['id'], source_sha256=de['body_sha256'], target_sha256=en['body_sha256'], locator=page_locator(versions, de)))
         ancillary = {x['source_id']: x['english'] for x in final.get('ancillary', [])}
         for h in source.get('headings', []):
             heading = dict(before=str(h['before']), text=ancillary[h['id']], id=h['id'])
