@@ -1,0 +1,253 @@
+{
+  "format": "humboldt.reader_notes",
+  "version": "collation-2017-batch1",
+  "notes": [
+    {
+      "id": "reading-anders-9",
+      "attribution": "Trans.",
+      "text": "The 1906 edition prints *in andre und andere* (‘into other and yet other’). Lindorfer and Trabant (2017: 157) print *anders*, read here as an adverb (‘in other ways’); ‘into something else’ is also possible.",
+      "reason": "Textual status: a reading of the base text corrected or recorded under D053.",
+      "evidence": [],
+      "source_unit": "cb1:p9:de:s5",
+      "target_unit": "cb1:p9:en:s5",
+      "source_version": "revision-text-26ce0a92-4f0b-5c87-8ccc-5b0f2547d289",
+      "target_version": "revision-text-2d43af55-2721-545a-b2f9-42895a011e00",
+      "source_body_sha256": "d5a7ff77ab899092230546846843becd4ef5e72987dee2c462016e1c71f7234b",
+      "target_body_sha256": "fbc36ce510b7868b494c44591062c51ea45836bd2da91da6256550792bff5b04",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 320
+      },
+      "authorship": "translator",
+      "source_id": "p9:s5",
+      "source_ids": [
+        "p9:s5"
+      ]
+    },
+    {
+      "id": "system-of-languages",
+      "source_id": "p9:s1",
+      "source_unit": "cb1:p9:de:s1",
+      "target_unit": "cb1:p9:en:s1",
+      "source_version": "revision-text-26ce0a92-4f0b-5c87-8ccc-5b0f2547d289",
+      "target_version": "revision-text-2d43af55-2721-545a-b2f9-42895a011e00",
+      "target_body_sha256": "fbc36ce510b7868b494c44591062c51ea45836bd2da91da6256550792bff5b04",
+      "anchor": {
+        "after": "the system of languages",
+        "offset_in_rendering": 85
+      },
+      "authorship": "translator",
+      "attribution": "Trans.",
+      "text": "“System of languages” takes the German Sprachsystem in the classificatory context of passage 8. “System of language,” referring to language’s internal organization, is another possible reading.",
+      "source_ids": [
+        "p9:s1"
+      ],
+      "evidence": [],
+      "reason": "The alternative changes what is being compared with natural systems.",
+      "status": "provisional reader note; English review pending",
+      "source_body_sha256": "d5a7ff77ab899092230546846843becd4ef5e72987dee2c462016e1c71f7234b"
+    },
+    {
+      "id": "thought-other-forms",
+      "source_id": "p9:s5",
+      "source_unit": "cb1:p9:de:s5",
+      "target_unit": "cb1:p9:en:s5",
+      "source_version": "revision-text-26ce0a92-4f0b-5c87-8ccc-5b0f2547d289",
+      "target_version": "revision-text-2d43af55-2721-545a-b2f9-42895a011e00",
+      "target_body_sha256": "fbc36ce510b7868b494c44591062c51ea45836bd2da91da6256550792bff5b04",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 320
+      },
+      "authorship": "translator",
+      "attribution": "Trans.",
+      "text": "The German leaves the noun unexpressed. “Forms” is supplied from the preceding “fixed form”; “thoughts” is also possible.",
+      "source_ids": [
+        "p9:s5"
+      ],
+      "evidence": [],
+      "reason": "Make a consequential completion of the German ellipsis visible.",
+      "status": "provisional reader note; English review pending",
+      "source_body_sha256": "d5a7ff77ab899092230546846843becd4ef5e72987dee2c462016e1c71f7234b"
+    },
+    {
+      "id": "reading-eine-75",
+      "attribution": "Trans.",
+      "text": "The 1906 edition prints *keine* (‘no’), which reverses the sense. Techmer (1884: 386) and Lindorfer and Trabant (2017: 206) both read *eine* (‘an’), and the translation follows them.",
+      "reason": "Textual status: a reading of the base text corrected or recorded under D053.",
+      "evidence": [],
+      "source_unit": "cb1:p75:de:s2",
+      "target_unit": "cb1:p75:en:s2",
+      "source_version": "revision-text-b7f161db-7ee8-5a67-8ad9-3273dc29fa42",
+      "target_version": "revision-text-656632b9-e002-5948-8cee-67af774a364c",
+      "source_body_sha256": "d69a8fff5a3d77a71f11cd9883667ab30c59efc4e1df140a3660880ed2e317d1",
+      "target_body_sha256": "7ccd04b75b9a61cb116e2a8804352eeeb0f1ccee12ddbf8bcf6c0a224052ed45",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 239
+      },
+      "authorship": "translator",
+      "source_id": "p75:s2",
+      "source_ids": [
+        "p75:s2"
+      ]
+    },
+    {
+      "id": "reading-versetzungen-78",
+      "attribution": "Trans.",
+      "text": "Lindorfer and Trabant (2017: 208) print *Vorsetzungen* (‘prefixings’). The 1906 edition and Techmer (1884: 387–388) agree on *Versetzungen* (‘transpositions’), which the translation keeps. Prefixing is already covered earlier in the list by sounds added at the beginning or end.",
+      "reason": "Textual status: a reading of the base text corrected or recorded under D053.",
+      "evidence": [],
+      "source_unit": "p78:de:s3",
+      "target_unit": "p78:revised:s3",
+      "source_version": "grundzuege-078-v1",
+      "target_version": "en78-revised-v2",
+      "source_body_sha256": "d6e0763f174936d86a724dbe41c102ca1e448f4787b083bf36a38f32826f33f2",
+      "target_body_sha256": "7488b651b5ce8c3a05e186a3c542cb7268308e4a3112bd138d27aa66e2559cb2",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 240
+      },
+      "authorship": "translator",
+      "source_id": "p78:s3",
+      "source_ids": [
+        "p78:s3"
+      ]
+    },
+    {
+      "id": "reading-ununterbrochen-102",
+      "attribution": "Trans.",
+      "text": "The 1906 edition prints *unterbrochnen* (‘interrupted’). Techmer (1884: 400, *ununterbrochenen*) and Lindorfer and Trabant (2017: 223, *ununterbrochnen*) read ‘uninterrupted’, and the translation follows them.",
+      "reason": "Textual status: a reading of the base text corrected or recorded under D053.",
+      "evidence": [],
+      "source_unit": "cb1:p102:de:s7",
+      "target_unit": "cb1:p102:en:s7",
+      "source_version": "revision-text-6fd48458-e4cf-5964-b697-31f95ec43ddc",
+      "target_version": "revision-text-f1e3095b-aaca-5f6b-bd15-cb2a15455e08",
+      "source_body_sha256": "b120f333d3b87b03c0d77f9083f0d1e22d9ea0857d3f9be4ee7bdbfa26d244c1",
+      "target_body_sha256": "91ea4eee8148ba6d9605fefabee052f33f80c149480f0aaecd43be175fdaebf4",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 293
+      },
+      "authorship": "translator",
+      "source_id": "p102:s7",
+      "source_ids": [
+        "p102:s7"
+      ]
+    },
+    {
+      "id": "noun-adjective-order",
+      "source_id": "p91:s8",
+      "source_ids": [
+        "p91:s8",
+        "p93:s4"
+      ],
+      "attribution": "Trans.",
+      "text": "The 1906 print reads *zu Adjectiven gewordene Substantiva*, ‘nouns that have become adjectives’. In §93 Humboldt describes the reverse process, forming nouns from adjectives, which also fits his account here of objects named for salient properties. The example of naming for a property occurs in §91. §93 refers in print to §90. The manuscript reading remains to be checked.",
+      "reason": "The direction of derivation changes Humboldt’s claim.",
+      "evidence": [],
+      "source_unit": "cb1:p91:de:s8",
+      "target_unit": "p91:revised:s8",
+      "source_version": "revision-text-95ecc724-5d74-5bd4-81ef-8182f5768356",
+      "target_version": "en91-revised-v2",
+      "source_body_sha256": "cedc7723c9976c3a24cbc789d56eb2b1519a3d7cdbe509f781ca2f3a6491dc14",
+      "target_body_sha256": "e5ff9a4e495a447099de596f67cc37fe7d356a755392397749d6321f8eb3c613",
+      "anchor": {
+        "after": "nouns that have become adjectives.",
+        "offset_in_rendering": 188
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "verb-stem-ellipsis",
+      "source_id": "p118:s9",
+      "source_ids": [
+        "p118:s9",
+        "p121:s5"
+      ],
+      "attribution": "Trans.",
+      "text": "The German leaves the first element unexpressed in *eines ursprünglichen*. The English supplies *verb* from the preceding *Verba*. The parallel with the second element also supports ‘one original stem with another’.",
+      "reason": "The alternatives change the description of lexical verb formation.",
+      "evidence": [],
+      "source_unit": "cb1:p118:de:s9",
+      "target_unit": "cb1:p118:en:s9",
+      "source_version": "revision-text-2ab8fb13-8ec4-5464-8055-c8cd62867bdb",
+      "target_version": "revision-text-456d31a7-7d65-564b-9af5-4dea5e7bfd1c",
+      "source_body_sha256": "d5c25bd56715217dad5a0752977c202f5efac49bef5fddd7980d461ce2ac50da",
+      "target_body_sha256": "b067fd8a997c84632b26a1d7864c040f800f124da81d5a07fa150541156505b0",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 225
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "reading-woertern-131",
+      "attribution": "Trans.",
+      "text": "The 1906 edition prints *Gedanken* (‘thought’). Lindorfer and Trabant (2017: 243) and Stetter (2004: 121, as reported by Lindorfer and Trabant) read *Wörtern*: the single words (*Wörter*) that are to pass into connected utterance (*Worte*). The corresponding sentence in *Von dem grammatischen Baue der Sprachen* also has *den Wörtern* (GS VI: 344).",
+      "reason": "Textual status: a reading of the base text corrected or recorded under D053.",
+      "evidence": [],
+      "source_unit": "cb1:p131:de:s10",
+      "target_unit": "cb1:p131:en:s10",
+      "source_version": "revision-text-dbdaaee8-017a-57af-876d-a9ca40831da5",
+      "target_version": "revision-text-c72ad357-815d-5927-9a97-7d10b5b396f0",
+      "source_body_sha256": "41774755966e77a5de663210bc6384e5c14a4dd447de9f981f02ae3bb55d2e5b",
+      "target_body_sha256": "7ba463a8f9a96177b0da5230095e4a86666758ad93b43f820056b7a9e7cab1a9",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 328
+      },
+      "authorship": "translator",
+      "source_id": "p131:s10",
+      "source_ids": [
+        "p131:s10"
+      ]
+    },
+    {
+      "id": "reading-vollkommnere-146",
+      "attribution": "Trans.",
+      "text": "Lindorfer and Trabant (2017: 263) read *unvollkommnere* (‘less perfect’); their apparatus records an abandoned start just before the word. The 1906 edition prints *vollkommnere*, and Stetter (2004: 140) reads it the same way, as Lindorfer and Trabant report. The translation keeps *vollkommnere*, since the sentence names the aspect of language from which a fuller development proceeds.",
+      "reason": "Textual status: a reading of the base text corrected or recorded under D053.",
+      "evidence": [],
+      "source_unit": "disc:p146:de:s20",
+      "target_unit": "cb1:p146:en:s20",
+      "source_version": "grundzuege-146-v1",
+      "target_version": "revision-text-e8f85c5c-701c-5274-b4e3-89095c437606",
+      "source_body_sha256": "98fc9c2f0b56297484cabda683103d2d5ec9f482f236f815cd3c9d2c9eb5f62e",
+      "target_body_sha256": "3c7f3489f64352b3d18191bc7c62559b0aef101833ffa35fc5ef9b0431201af8",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 275
+      },
+      "authorship": "translator",
+      "source_id": "p146:s20",
+      "source_ids": [
+        "p146:s20"
+      ]
+    },
+    {
+      "id": "sound-sanskrit-accent",
+      "source_id": "p67:s5",
+      "source_ids": [
+        "p67:s5"
+      ],
+      "text": "This records the limits of Humboldt’s information, not a present absence of evidence. Later descriptions document accent marks in Vedic texts; see [Whitney, Sanskrit Grammar, §87](https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_II). Written notation does not by itself recover every detail of spoken delivery.",
+      "reason": "Distinguish historical knowledge and the evidential limits of notation.",
+      "evidence": [],
+      "attribution": "Trans.",
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "cb1:p67:de:s5",
+      "target_unit": "cb1:p67:en:s5",
+      "source_version": "revision-text-adf0d36b-2d1c-5200-80ff-1c2cfe7fc8bd",
+      "target_version": "revision-text-7b8a6687-08e4-597b-9f43-fdb9596b611c",
+      "source_body_sha256": "3cbf70224147654e5dcf1b49b7d4ab0946ba803cc4f46be8dd3ba3531c14408e",
+      "target_body_sha256": "6c680bc8ca40d54e59aa26a1e336f9f5d8d100a76f2be5df0b421d19fd92fd94",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 300
+      },
+      "authorship": "translator"
+    }
+  ]
+}

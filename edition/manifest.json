@@ -83,6 +83,10 @@
     {
       "path": "passages/complete-edition-2026-12-01/records.json",
       "sha256": "0ea7903c8f4436c99aeb2181ac946a94a4e78344c793bda87b1a72721940d2e6"
+    },
+    {
+      "path": "passages/collation-2017-batch1/records.json",
+      "sha256": "702ff5f2cc3bc772ff1def657d927fcf01b8c20eea4095bcd45ad94227806c0a"
     }
   ],
   "format": "humboldt.edition",
@@ -130,8 +134,8 @@
     },
     {
       "section": "9",
-      "source_id": "grundzuege-009-v1",
-      "target_id": "en9-revised-v2"
+      "source_id": "revision-text-26ce0a92-4f0b-5c87-8ccc-5b0f2547d289",
+      "target_id": "revision-text-2d43af55-2721-545a-b2f9-42895a011e00"
     },
     {
       "section": "10",
@@ -430,8 +434,8 @@
     },
     {
       "section": "67",
-      "source_id": "grundzuege-067-v1",
-      "target_id": "en67-revised-v2"
+      "source_id": "revision-text-adf0d36b-2d1c-5200-80ff-1c2cfe7fc8bd",
+      "target_id": "revision-text-7b8a6687-08e4-597b-9f43-fdb9596b611c"
     },
     {
       "section": "68",
@@ -470,8 +474,8 @@
     },
     {
       "section": "75",
-      "source_id": "grundzuege-075-v1",
-      "target_id": "en75-revised-v2"
+      "source_id": "revision-text-b7f161db-7ee8-5a67-8ad9-3273dc29fa42",
+      "target_id": "revision-text-656632b9-e002-5948-8cee-67af774a364c"
     },
     {
       "section": "76",
@@ -520,13 +524,13 @@
     },
     {
       "section": "85",
-      "source_id": "grundzuege-085-v1",
-      "target_id": "en85-revised-v2"
+      "source_id": "revision-text-009e12a7-f6b3-5adc-8d35-9ad6cac7baa8",
+      "target_id": "revision-text-57824c33-deaf-5a49-a8e3-904b5b6acc19"
     },
     {
       "section": "86",
-      "source_id": "grundzuege-086-v1",
-      "target_id": "en86-revised-v2"
+      "source_id": "revision-text-8e612aa0-c644-5ec9-8ac7-84b04e37dc93",
+      "target_id": "revision-text-8e8631f1-f45c-501e-9d18-ab8d9ad9b260"
     },
     {
       "section": "87",
@@ -550,7 +554,7 @@
     },
     {
       "section": "91",
-      "source_id": "grundzuege-091-v1",
+      "source_id": "revision-text-95ecc724-5d74-5bd4-81ef-8182f5768356",
       "target_id": "en91-revised-v2"
     },
     {
@@ -580,8 +584,8 @@
     },
     {
       "section": "97",
-      "source_id": "grundzuege-097-v1",
-      "target_id": "en97-revised-v2"
+      "source_id": "revision-text-f68d245f-9869-5db0-a11e-a792cb0a32d9",
+      "target_id": "revision-text-8b733a1c-2144-58f9-accc-6af142b609cd"
     },
     {
       "section": "98",
@@ -605,8 +609,8 @@
     },
     {
       "section": "102",
-      "source_id": "grundzuege-102-v1",
-      "target_id": "en102-revised-v2"
+      "source_id": "revision-text-6fd48458-e4cf-5964-b697-31f95ec43ddc",
+      "target_id": "revision-text-f1e3095b-aaca-5f6b-bd15-cb2a15455e08"
     },
     {
       "section": "103",
@@ -625,7 +629,7 @@
     },
     {
       "section": "106",
-      "source_id": "grundzuege-106-v1",
+      "source_id": "revision-text-1f7554e0-b087-507c-82cf-8baf3e8d843a",
       "target_id": "en106-revised-v2"
     },
     {
@@ -675,18 +679,18 @@
     },
     {
       "section": "116",
-      "source_id": "revision-text-8d52396a-1320-5ed5-a2c8-8bb32d499cd9",
-      "target_id": "en116-revised-v2"
+      "source_id": "revision-text-18efebc8-f36c-57f4-b38f-4e83581327ef",
+      "target_id": "revision-text-ca8ac1ab-b4ac-56ad-86f3-5e6515a7bfe0"
     },
     {
       "section": "117",
-      "source_id": "revision-text-d4a198b3-af6e-5ac1-b01b-82a52e34bdad",
-      "target_id": "en117-revised-v2"
+      "source_id": "revision-text-f975a555-882d-51de-adf0-276f05eec829",
+      "target_id": "revision-text-a008b668-7a22-5c02-ba75-c235bb0367b0"
     },
     {
       "section": "118",
-      "source_id": "grundzuege-118-v1",
-      "target_id": "en118-revised-v2"
+      "source_id": "revision-text-2ab8fb13-8ec4-5464-8055-c8cd62867bdb",
+      "target_id": "revision-text-456d31a7-7d65-564b-9af5-4dea5e7bfd1c"
     },
     {
       "section": "119",
@@ -750,8 +754,8 @@
     },
     {
       "section": "131",
-      "source_id": "revision-text-5941f998-9240-5d9d-821f-6b3e5338b581",
-      "target_id": "en131-revised-v2"
+      "source_id": "revision-text-dbdaaee8-017a-57af-876d-a9ca40831da5",
+      "target_id": "revision-text-c72ad357-815d-5927-9a97-7d10b5b396f0"
     },
     {
       "section": "132",
@@ -775,8 +779,8 @@
     },
     {
       "section": "136",
-      "source_id": "revision-text-a04882c8-04ed-5422-8a7c-cc79b550b729",
-      "target_id": "revision-text-8255ce28-d8d7-5318-85b2-9e847afbf02f"
+      "source_id": "revision-text-52cd7ff6-e2a9-505f-8364-04b1afb88934",
+      "target_id": "revision-text-4dca2d27-8603-5024-a6a1-568c289f3ab6"
     },
     {
       "section": "137",
@@ -826,7 +830,7 @@
     {
       "section": "146",
       "source_id": "grundzuege-146-v1",
-      "target_id": "revision-text-170bc0d4-882d-570b-b43f-36636a83bf36"
+      "target_id": "revision-text-e8f85c5c-701c-5274-b4e3-89095c437606"
     },
     {
       "section": "147",

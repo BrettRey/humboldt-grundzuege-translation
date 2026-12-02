@@ -385,3 +385,36 @@ The reading of the 1906 print is unchanged. The reading defaults now point at th
 The website exporter carries a note, sentence boundaries and page locator from a version to its successor only when the successor is a recorded transcription correction. That means its accepted proposal begins “Transcription correction:” and it changes at most 12 characters. A change of reading, such as one adopted from the 2017 edition, still stops the export until its notes are re-anchored. Unit tests in `tests/unit/test_website_export.py` pin the rule.
 
 Not changed: §91 *nöthtigt* is Leitzmann’s own misprint (the print has it), so it belongs with the readings for review. The forms in §§40 and 31 are ambiguous at line-end hyphens and remain as transcribed.
+
+## D053 — Rule for adopting readings
+
+Brett approved this rule on 1 December 2026, after asking whether the witnesses are of equal quality. They aren’t. In §§72–126, where Techmer 1884 gives a third witness, Leitzmann (1906) is the odd one out in 15 of 18 differences from the 2017 edition, 10 of them misreadings of wording. The 2017 edition is the odd one out in 3.
+
+- **Default.** For wording, the 2017 edition’s reading is the default.
+- **Overrides.** The 1906 reading is kept where two other witnesses agree against 2017, or where the 2017 reading is ungrammatical without a sic. The other witnesses are Leitzmann, Techmer for §§72–126, and Stetter 2004 as reported in the 2017 notes.
+- **Flagged slips.** Where 2017 prints a manuscript slip marked sic, the corrected form stays in the reading text.
+- **Spelling stays 1906.** The rule covers wording, not spelling or orthography; there the 1906 normalization of the base text stands.
+- **The manuscript decides the residue.** Where witnesses split (at present §§77, 78 and 146), images of Coll. ling. fol. 146, Mappe 7, are to be sought and read. Any reading taken from them, by a person or a model, carries the image reference so that it can be checked.
+
+D050’s requirements still apply: adopted readings are cited, and departures from every edition are argued and labelled. The supporting counts are kept with the private collation records, because they quote the licensed edition.
+
+## D054 — Collation batch 1 applied
+
+Brett accepted batch 1 (readings outside §§16–55) in Roughdraft on 1 December 2026. Round 1 brought one comment, on the witnesses' relative reliability, which led to D053; round 2 came back without comments and he confirmed acceptance in chat. Through the journal:
+
+- **German reading corrections in 14 passages** (D053):
+  - Readings that change the sense: §75 *eine*, §102 *ununterbrochnen*, §118 *Nomen*, §131 *Wörtern*.
+  - Smaller readings: §9 *anders*, §67 *doch*, §85 *diejenigen Vorstellungen*, §86 *jeder*, §91 *ihn* (also Leitzmann's misprint *nöthtigt* → *nöthigt*), §97 *eben*, §106 *auf zu zeigen*, §116 *Gattung*, §117 *worden*, §136 *in der der Periode*.
+  - Each cites its witnesses.
+- **English revised in 13 passages:** §§9, 67, 75, 85, 86, 97, 102, 116, 117, 118, 131, 136, 146.
+- **Notes.**
+  - New translator's notes in §§9, 75, 78, 102, 131 and 146.
+  - The §118 note revised.
+  - Notes re-anchored in §§9, 67, 91 and 118.
+- **Readings kept from 1906:** §§77, 78 and 146, where two witnesses agree against 2017. These await the manuscript under D053.
+
+The dataset `collation-2017-batch1` declares sentence layouts for the new versions and the new note texts. A reading update in `translations/collation-2017-batch1/` supplies the reader's sentences and notes. The exporter now layers several reading updates and can add notes as well as replace them; a corrected German version with declared sentence units displays from those units. Three corpus tests that pinned the section records' original defaults now accept a recorded successor (a body revision). The annotated-selection test checks that artifact against the English bodies its record names, since that file is a dated selection and the reader is current.
+
+**Changed after Brett's review:**
+- Four German-only readings that change neither sense nor English are not put into the public German (§3 *eindringender*, §135 *in welches*, §144 *als Zeichen*, §146 *Betrachtung*). This keeps within D050's limit on 2017 text; they are recorded privately.
+- The §9 reading is given in a new note (`reading-anders-9`) instead of in a revision of the existing note. The existing note remains true of the revised English, and leaving it unrevised keeps the annotated selection's English and notes consistent.

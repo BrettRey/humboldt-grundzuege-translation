@@ -142,6 +142,12 @@ def page_locator(versions, version):
     return loc
 
 
+def reading_key(note):
+    # (passage, sentence) of a note's source anchor, for ordering added notes.
+    m = re.search(r'p(\d+)[ab]?:s(\d+)', note.get('source_id', ''))
+    return (int(m.group(1)), int(m.group(2))) if m else None
+
+
 def model():
     from humboldt.ingest import load
     tables, _ = load(ROOT)
@@ -163,10 +169,23 @@ def model():
             paragraphs = [dict(number=147, sentences=[dict(source_id='p147:' + s['id'], english=s['text']) for s in final['sentences']], typographic_groups=[list(range(1, len(final['sentences']) + 1))])]
         else:
             paragraphs = final['paragraphs']
-        if 'reading_update' in spec:
-            update = read(ROOT / spec['reading_update'])[spec['folder']]
-            paragraphs = [update['paragraphs'].get(str(p['number']), p) for p in paragraphs]
-            annotation['notes'] = [update['notes'].get(n['id'], n) for n in annotation['notes']]
+        updates = spec.get('reading_update') or []
+        for path in [updates] if isinstance(updates, str) else updates:
+            # Later updates layer over earlier ones; an update may also add new notes.
+            update = read(ROOT / path).get(spec['folder']) or read(ROOT / path).get(spec['annotations']) or {}
+            paragraphs = [update.get('paragraphs', {}).get(str(p['number']), p) for p in paragraphs]
+            update_notes = dict(update.get('notes', {}))
+            for folder_notes in (read(ROOT / path).get(spec['annotations'], {}).get('notes', {}),):
+                update_notes.update(folder_notes)
+            known = {n['id'] for n in annotation['notes']}
+            annotation['notes'] = [update_notes.get(n['id'], n) for n in annotation['notes']]
+            for nid, n in update_notes.items():
+                if nid in known:
+                    continue
+                # Insert a new note at its reading position, before the first later note.
+                key = reading_key(n)
+                at = next((i for i, m in enumerate(annotation['notes']) if reading_key(m) and key and reading_key(m) > key), len(annotation['notes']))
+                annotation['notes'].insert(at, n)
         wanted = {str(p['number']) for p in paragraphs}
         heading_ids = {h['id'] for h in source.get('headings', [])}
         selected = [n.copy() for n in annotation['notes']
@@ -223,6 +242,10 @@ def model():
                 grouped.append(markdown(text))
             source_p = source if spec.get('sample') else next(x for x in source['paragraphs'] if str(x['number']) == label)
             de_texts = [s['text'] for s in source_p['sentences']]
+            declared = sorted((u for u in units.values() if u['version_id'] == de['id'] and u['kind'] == 'sentence'), key=lambda u: u['start'])
+            if declared and len(declared) == len(de_texts):
+                # A corrected German version with its own declared sentence layout.
+                de_texts = [de['body'][u['start']:u['end']] for u in declared]
             if ' '.join(de_texts) != de['body']:
                 # A recorded same-length transcription correction: re-slice the corrected
                 # body at the source's sentence boundaries.

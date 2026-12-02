@@ -44,7 +44,9 @@ class ReaderNotes(unittest.TestCase):
             elif current is not None and line.strip():
                 blocks[current].append(line)
         self.assertEqual(list(blocks), list(range(1, 16)) + [147])
-        defaults = {r['section']: r['target_id'] for r in read('edition/manifest.json')['reading_defaults']}
+        # The annotated selection preserves the English bodies its record names; a later
+        # reading default (for example a collation revision) does not rewrite this artifact.
+        defaults = {str(int(re.search(r'(\d+)', b['source_version']).group(1))): b['target_version'] for b in self.record['unchanged_bodies']}
         pilot = next(body for body in self.record['unchanged_bodies']
                      if body['source_version'] == 'difficult-147-de-v1')
         defaults['147'] = pilot['target_version']

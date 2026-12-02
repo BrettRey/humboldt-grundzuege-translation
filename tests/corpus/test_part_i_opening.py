@@ -15,6 +15,15 @@ def read(name):return json.loads((P/name).read_text())
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def lineage(versions, vid):
+    """A version and the versions it revises: a later recorded body revision keeps its record."""
+    chain = [vid]
+    while (versions[vid].get('locator') or '').startswith('body revision of '):
+        vid = versions[vid]['locator'][len('body revision of '):]
+        chain.append(vid)
+    return chain
+
+
 class PartIOpeningRecord(unittest.TestCase):
     def test_complete_unit_independent_inputs_and_dispositions(self):
         source=read('source.json');candidates=read('candidates.json');audit=read('audits.json');final=read('revised.json');record=read('record.json')
@@ -51,7 +60,7 @@ class PartIOpeningRecord(unittest.TestCase):
         tables,_=load(ROOT,changes=True);versions={r['id']:r for r in tables['text_version']};units={r['id']:r for r in tables['unit']};mapping=read('source-unit-map.json')
         defaults={r['section']:r for r in json.loads((ROOT/'edition/manifest.json').read_text())['reading_defaults']}
         for p in read('revised.json')['paragraphs']:
-            n=p['number'];target=f'en{n}-revised-v2';self.assertEqual(defaults[str(n)]['target_id'],target)
+            n=p['number'];target=f'en{n}-revised-v2';self.assertIn(target,lineage(versions,defaults[str(n)]['target_id']))
             self.assertEqual(versions[target]['body'],' '.join(s['english'] for s in p['sentences']))
             for s in p['sentences']:
                 m=mapping[s['source_id']];de=units[m['source_unit']];en=units[m['final_English_unit']]

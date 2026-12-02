@@ -1,0 +1,1970 @@
+{
+  "format": "humboldt.passage",
+  "schema_version": 1,
+  "id": "collation-2017-batch1",
+  "requires_versions": [
+    "revision-text-26ce0a92-4f0b-5c87-8ccc-5b0f2547d289",
+    "revision-text-adf0d36b-2d1c-5200-80ff-1c2cfe7fc8bd",
+    "revision-text-b7f161db-7ee8-5a67-8ad9-3273dc29fa42",
+    "revision-text-009e12a7-f6b3-5adc-8d35-9ad6cac7baa8",
+    "revision-text-8e612aa0-c644-5ec9-8ac7-84b04e37dc93",
+    "revision-text-95ecc724-5d74-5bd4-81ef-8182f5768356",
+    "revision-text-f68d245f-9869-5db0-a11e-a792cb0a32d9",
+    "revision-text-6fd48458-e4cf-5964-b697-31f95ec43ddc",
+    "revision-text-1f7554e0-b087-507c-82cf-8baf3e8d843a",
+    "revision-text-18efebc8-f36c-57f4-b38f-4e83581327ef",
+    "revision-text-f975a555-882d-51de-adf0-276f05eec829",
+    "revision-text-2ab8fb13-8ec4-5464-8055-c8cd62867bdb",
+    "revision-text-dbdaaee8-017a-57af-876d-a9ca40831da5",
+    "revision-text-52cd7ff6-e2a9-505f-8364-04b1afb88934",
+    "revision-text-2d43af55-2721-545a-b2f9-42895a011e00",
+    "revision-text-7b8a6687-08e4-597b-9f43-fdb9596b611c",
+    "revision-text-656632b9-e002-5948-8cee-67af774a364c",
+    "revision-text-57824c33-deaf-5a49-a8e3-904b5b6acc19",
+    "revision-text-8e8631f1-f45c-501e-9d18-ab8d9ad9b260",
+    "revision-text-8b733a1c-2144-58f9-accc-6af142b609cd",
+    "revision-text-f1e3095b-aaca-5f6b-bd15-cb2a15455e08",
+    "revision-text-ca8ac1ab-b4ac-56ad-86f3-5e6515a7bfe0",
+    "revision-text-a008b668-7a22-5c02-ba75-c235bb0367b0",
+    "revision-text-456d31a7-7d65-564b-9af5-4dea5e7bfd1c",
+    "revision-text-c72ad357-815d-5927-9a97-7d10b5b396f0",
+    "revision-text-4dca2d27-8603-5024-a6a1-568c289f3ab6",
+    "revision-text-e8f85c5c-701c-5274-b4e3-89095c437606"
+  ],
+  "layouts": [
+    {
+      "analysis_id": "cb1:p9:de:layout",
+      "label": "§9",
+      "paragraph_id": "cb1:p9:de:p",
+      "segments": [
+        {
+          "id": "cb1:p9:de:s1",
+          "kind": "sentence",
+          "label": "§9, de source block1",
+          "text": "Ueberhaupt muss man sich wohl hüten, die Vergleichung des Sprachsystems mit Natursystemen weiter zu führen, als der Gegenstand es erlaubt."
+        },
+        {
+          "id": "cb1:p9:de:s2",
+          "kind": "sentence",
+          "label": "§9, de source block2",
+          "text": "Eine Sprache kann nicht, wie ein Naturkörper, zerlegt werden, sie ist, auch nicht einmal in der durch sie gegebenen Masse von Wörtern und Regeln, ein daliegender Stoff, sondern eine Verrichtung, ein geistiger Process, wie das Leben ein körperlicher."
+        },
+        {
+          "id": "cb1:p9:de:s3",
+          "kind": "sentence",
+          "label": "§9, de source block3",
+          "text": "Nichts, was sich auf sie bezieht, kann mit anatomischer, sondern nur mit physiologischer Behandlung verglichen werden, nichts in ihr ist statisch, alles dynamisch."
+        },
+        {
+          "id": "cb1:p9:de:s4",
+          "kind": "sentence",
+          "label": "§9, de source block4",
+          "text": "Auch todte Sprachen machen hierin keine Ausnahme."
+        },
+        {
+          "id": "cb1:p9:de:s5",
+          "kind": "sentence",
+          "label": "§9, de source block5",
+          "text": "Was man in ihnen erforscht, ist der Gedanke der Vorzeit, welchen sie festhalten, und der Gedanke ist immer Aushauch des Lebendigen, immer nur so in feste Form zu beschränken, dass ihm dadurch selbst seine natürliche Schrankenlosigkeit, seine Freiheit in andre und anders überzugehen, gesichert wird."
+        },
+        {
+          "id": "cb1:p9:de:s6",
+          "kind": "sentence",
+          "label": "§9, de source block6",
+          "text": "Denn die Begränzung so zu machen, dass die in ihr liegende Bestimmung durch sich selbst die bei ihr mögliche Beschränkung aufhebt, indem jedes Wort und jede Form, vermöge ihrer Bildung, andre neben, über und unter ihnen stehende hervorrufen, ist das Wesen der Sprache, die Theile und Ganze unaufhörlich so in einander gliedert, dass jene zu diesen und diese zu jenen werden können."
+        }
+      ],
+      "version_id": "revision-text-26ce0a92-4f0b-5c87-8ccc-5b0f2547d289"
+    },
+    {
+      "analysis_id": "cb1:p67:de:layout",
+      "label": "§67",
+      "paragraph_id": "cb1:p67:de:p",
+      "segments": [
+        {
+          "id": "cb1:p67:de:s1",
+          "kind": "sentence",
+          "label": "§67, de source block1",
+          "text": "Die wichtigste Art des wahren Accents und diejenige, welche am meisten der Sprache angehört, ist der Wortaccent."
+        },
+        {
+          "id": "cb1:p67:de:s2",
+          "kind": "sentence",
+          "label": "§67, de source block2",
+          "text": "Der Redeaccent wechselt natürlich nach der Beschaffenheit der Rede und kann nicht an den Theilen der unverbundenen Sprache haften."
+        },
+        {
+          "id": "cb1:p67:de:s3",
+          "kind": "sentence",
+          "label": "§67, de source block3",
+          "text": "Aber seine Behandlung im Ganzen gehört allerdings doch zu der Natur der Sprache."
+        },
+        {
+          "id": "cb1:p67:de:s4",
+          "kind": "sentence",
+          "label": "§67, de source block4",
+          "text": "Sie liegt zwar in der der Nation eigenthümlichen Vorstellungs- und Empfindungsweise, allein die Sprache kann von dieser auch niemals getrennt werden, und besteht, ausser den gleichsam todten Elementen, immer zugleich aus der in der Seele der Redenden liegenden Eigenthümlichkeit des lebendigen Vortrags, nur dass sich dieser an todten Sprachen gar nicht, oder wenigstens nur unvollkommen erkennen lässt."
+        },
+        {
+          "id": "cb1:p67:de:s5",
+          "kind": "sentence",
+          "label": "§67, de source block5",
+          "text": "In der Sanskrita Sprache fehlen bis jetzt alle Nachrichten über die Accentuation, und wenn die der Griechischen sich auch in ihren Zeichen erhalten hat, so bleiben über die Art des lebendigen wirklichen Vortrags der Accente in Verbindung einerseits mit dem Redeaccent, andrerseits mit dem Zeitmass noch viele Zweifel übrig."
+        }
+      ],
+      "version_id": "revision-text-adf0d36b-2d1c-5200-80ff-1c2cfe7fc8bd"
+    },
+    {
+      "analysis_id": "cb1:p75:de:layout",
+      "label": "§75",
+      "paragraph_id": "cb1:p75:de:p",
+      "segments": [
+        {
+          "id": "cb1:p75:de:s1",
+          "kind": "sentence",
+          "label": "§75, de source block1",
+          "text": "Schon der Begriff einsylbiger Sprachen muss daher mit gewisser Einschränkung verstanden werden, und die mehrsylbigen können ursprünglich einsylbig gewesen seyn."
+        },
+        {
+          "id": "cb1:p75:de:s2",
+          "kind": "sentence",
+          "label": "§75, de source block2",
+          "text": "Die Wortabtheilung, die dieser Classification zum Grunde liegt, beruht sogar in Absicht der Laute auf Umständen, die, wie eben gezeigt worden, um so schwieriger zu beurtheilen sind, als sie eine genaue Kenntniss des lebendigen Vortrags der Rede voraussetzen."
+        },
+        {
+          "id": "cb1:p75:de:s3",
+          "kind": "sentence",
+          "label": "§75, de source block3",
+          "text": "Dennoch bleibt der einsylbige Bau einer kleinen Anzahl von Sprachen eine höchst merkwürdige Erscheinung, die, gerade ihrer Seltenheit wegen, die aufmerksamste Betrachtung verdient."
+        },
+        {
+          "id": "cb1:p75:de:s4",
+          "kind": "sentence",
+          "label": "§75, de source block4",
+          "text": "Durchaus falsch ist die Vorstellungsweise, diese Sprachen, gleichsam wie Kindersprachen, als auf einer Stufe ursprünglicher Unvollkommenheit stehen geblieben anzusehen."
+        },
+        {
+          "id": "cb1:p75:de:s5",
+          "kind": "sentence",
+          "label": "§75, de source block5",
+          "text": "Die Ursachen der Einsylbigkeit müssen gewiss ganz anders und viel tiefer aufgesucht werden."
+        },
+        {
+          "id": "cb1:p75:de:s6",
+          "kind": "sentence",
+          "label": "§75, de source block6",
+          "text": "Da aber diese Eigenschaft den Amerikanischen Sprachen fremd ist, so habe ich ihr nur hier im Gebäude der Sprache überhaupt ihre passende Stelle anweisen wollen."
+        }
+      ],
+      "version_id": "revision-text-b7f161db-7ee8-5a67-8ad9-3273dc29fa42"
+    },
+    {
+      "analysis_id": "cb1:p85:de:layout",
+      "label": "§85",
+      "paragraph_id": "cb1:p85:de:p",
+      "segments": [
+        {
+          "id": "cb1:p85:de:s1",
+          "kind": "sentence",
+          "label": "§85, de source block1",
+          "text": "Jeder solcher Gedankeneinheiten, mithin jedem Worte entspricht ein Gegenstand, entweder ein in der Natur körperlich aufzuzeigender, oder ein durch den Geist, mehr oder minder unabhängig von sinnlicher Wahrnehmung, gebildeter."
+        },
+        {
+          "id": "cb1:p85:de:s2",
+          "kind": "sentence",
+          "label": "§85, de source block2",
+          "text": "Denn obgleich das Wort selbst in diesem letzteren Fall dieser Gegenstand ist, so muss man das Wort im Allgemeinen und an sich von dem in einem bestimmten Augenblick von einem bestimmten Individuum gedachten, ebenso wie auf gleiche Weise die ganze Sprache unterscheiden."
+        },
+        {
+          "id": "cb1:p85:de:s3",
+          "kind": "sentence",
+          "label": "§85, de source block3",
+          "text": "Das Wort macht, dass sich die Seele den in demselben gegebenen Gegenstand vorstellt."
+        },
+        {
+          "id": "cb1:p85:de:s4",
+          "kind": "sentence",
+          "label": "§85, de source block4",
+          "text": "Diese Vorstellung muss von dem Gegenstande unterschieden werden ; sie kann individuell verschieden seyn, und muss es, da sie von allen Seiten bestimmt ist, der Gegenstand aber, als Object, immer nur allgemeiner gefasst werden kann; sie hat neben dem objectiven Theil, der sich auf den Gegenstand bezieht, einen subjectiven, in der Art der Auffassung liegenden, sowohl in der intellectuellen Ansicht, als in der diese begleitenden Empfindung."
+        },
+        {
+          "id": "cb1:p85:de:s5",
+          "kind": "sentence",
+          "label": "§85, de source block5",
+          "text": "Wiederum aber bedarf es kaum der Bemerkung, dass diese Trennung nur auf der Abstraction beruht, dass das Wort keine Stätte ausser dem Denken haben kann, und ebensowenig der Gegenstand desselben, wenn dieser ein unkörperlicher ist, dass es selbst jedesmal ganz von dem Geiste hervorgebracht wird, dass es wahrhaft seine Vollständigkeit und Individualität nur in dem jedesmaligen Denken hat, und als Bestandtheil der Sprache, als Object der Sprachuntersuchung, nur eine allgemeine, auf verschiedene, jedoch durch seine Natur beschränkte Weise individualisirbare Form ist."
+        },
+        {
+          "id": "cb1:p85:de:s6",
+          "kind": "sentence",
+          "label": "§85, de source block6",
+          "text": "Auch bei sinnlichen Gegenständen bleibt dies der Fall, da niemals sie geradezu, sondern immer nur diejenigen Vorstellungen von ihnen der Seele gegenwärtig werden, welche das Wort von ihnen giebt."
+        }
+      ],
+      "version_id": "revision-text-009e12a7-f6b3-5adc-8d35-9ad6cac7baa8"
+    },
+    {
+      "analysis_id": "cb1:p86:de:layout",
+      "label": "§86",
+      "paragraph_id": "cb1:p86:de:p",
+      "segments": [
+        {
+          "id": "cb1:p86:de:s1",
+          "kind": "sentence",
+          "label": "§86, de source block1",
+          "text": "Darauf dass jedes Wort einer Sprache eine gewisse Weite für die Möglichkeit verschiedenartiger Vorstellungen besitzt, beruht die Möglichkeit, dass sich in derselben Sprache die Vorstellungsweisen ganz verschiedener Individualitäten der Menschen und Zeiten vereinigen, und bei der Einerleiheit der allgemeinen Sprache dennoch jeder (50.) seine eigene haben kann."
+        },
+        {
+          "id": "cb1:p86:de:s2",
+          "kind": "sentence",
+          "label": "§86, de source block2",
+          "text": "Denn das Verstehen ist kein Zusammentreffen der Vorstellungsweisen in einem untheilbaren Punkt, sondern ein Zusammentreffen von Gedankensphären, von welchen der allgemeinere Theil sich deckt, der individuellere überragt."
+        },
+        {
+          "id": "cb1:p86:de:s3",
+          "kind": "sentence",
+          "label": "§86, de source block3",
+          "text": "Dadurch wird das geistige Fortschreiten des Menschengeschlechts möglich, indem jede gewonnene Erweiterung des Denkens in den Besitz Anderer übergehen kann, ohne in ihnen der Freiheit Fesseln anzulegen, welche zur Aneignung, und zu neuer Erweiterung nothwendig ist, und indem zugleich die Formen des Denkens, die Sprachen, die Veränderungen erfahren, welche ihnen, wie Allem, was an irdische Erscheinung gebunden ist, in ihrem Entwicklungsgange vorgeschrieben sind."
+        },
+        {
+          "id": "cb1:p86:de:s4",
+          "kind": "sentence",
+          "label": "§86, de source block4",
+          "text": "In jeder Bedeutung eines Worts ist also die Aufmerksamkeit darauf zu richten, wie es die individuelle Vorstellungsweise frei lässt und bestimmt, und es kann eine Geschichte der Wörter und ihrer einzelnen Bedeutungen durch alle die verschiedenen Arten durchgeführt werden, wie sie genommen und gebraucht worden sind."
+        }
+      ],
+      "version_id": "revision-text-8e612aa0-c644-5ec9-8ac7-84b04e37dc93"
+    },
+    {
+      "analysis_id": "cb1:p91:de:layout",
+      "label": "§91",
+      "paragraph_id": "cb1:p91:de:p",
+      "segments": [
+        {
+          "id": "cb1:p91:de:s1",
+          "kind": "sentence",
+          "label": "§91, de source block1",
+          "text": "Beides liegt unläugbar in der Sprache und in jedem einzelnen ihrer Wörter; indem es die Individualitaet der Sprechenden war, hat es sich an die Laute geheftet, und kehrt durch sie in die lebendige Individualitaet zurück."
+        },
+        {
+          "id": "cb1:p91:de:s2",
+          "kind": "sentence",
+          "label": "§91, de source block2",
+          "text": "Denn die wundervolle Art der Verkörperung einer geistigen Zeugung, welche eine gleiche im Andren hervorbringt, ist ja die wahrhaft eigenthümliche Natur der Sprache, und ruht vorzüglich auf ihrem Hauptbestandtheil, dem Wort."
+        },
+        {
+          "id": "cb1:p91:de:s3",
+          "kind": "sentence",
+          "label": "§91, de source block3",
+          "text": "Die Form ist aber noch wichtiger, als die Materie."
+        },
+        {
+          "id": "cb1:p91:de:s4",
+          "kind": "sentence",
+          "label": "§91, de source block4",
+          "text": "Denn sie hängt an der ganzen Sprache, und wenn daher diese auch als todte oder fremde von einer sehr verschiedenen Individualitaet aufgefasst wird, nöthigt sie dieselbe dennoch, ihre Anschauungsweise anzunehmen, indem sie ihn von allen Seiten mit derselben umstrickt."
+        },
+        {
+          "id": "cb1:p91:de:s5",
+          "kind": "sentence",
+          "label": "§91, de source block5",
+          "text": "Die Materie vermag nicht nur dies nicht, sondern die besondere Vorstellungsweise des Gegenstandes bleibt auch nicht einmal immer im Worte erkennbar, oder wird wenigstens nicht mehr so, als bei dessen Entstehung gefühlt; die Individualitaet des Worts geht in der Allgemeinheit des Begriffes verloren."
+        },
+        {
+          "id": "cb1:p91:de:s6",
+          "kind": "sentence",
+          "label": "§91, de source block6",
+          "text": "Ich habe hierauf schon im Vorigen (87.) in dem Unterschiede zwischen der Vorstellung von dem Gegenstande und der des Wortes von ihm hingedeutet."
+        },
+        {
+          "id": "cb1:p91:de:s7",
+          "kind": "sentence",
+          "label": "§91, de source block7",
+          "text": "Dieser Unterschied wird freilich nur dadurch möglich, dass das Wort, als verkörperter Begriff, nach und nach von sehr verschiedenen Individualitäten verschiedenen Anschauungsweisen angepasst wird, in welchen der jedesmalige Gebrauch den Gegenstand gar nicht so darstellt, als der erste Erfinder; aber so verstanden lassen sich ganze Reihen von Beispielen davon aufzeigen."
+        },
+        {
+          "id": "cb1:p91:de:s8",
+          "kind": "sentence",
+          "label": "§91, de source block8",
+          "text": "Die Ausdrücke für körperliche Gegenstände sind gewiss zum grössten Theile aus Eigenschaften entstanden, die an denselben vorzüglich auffielen, und sind nichts anders, als zu Adjectiven gewordene Substantiva, unsinnliche Begriffe werden metaphorisch nach körperlichen bezeichnet, grammatische, bloss die Verbindung der Rede bestimmende, nach Wörtern für Sachbegriffe."
+        },
+        {
+          "id": "cb1:p91:de:s9",
+          "kind": "sentence",
+          "label": "§91, de source block9",
+          "text": "In allen diesen Fällen geht sehr häufig, ja mehrentheils, der Charakter der ursprünglichen Bezeichnung unter, und der Begriff des Gegenstandes tritt allgemein, oder anders genommen, an die Stelle."
+        },
+        {
+          "id": "cb1:p91:de:s10",
+          "kind": "sentence",
+          "label": "§91, de source block10",
+          "text": "Schwerlich ist bei dem Indischen dwipa für Elephant immer an die Eigenschaft des doppelten Trinkens durch den Rüssel und den Mund gedacht worden, wenigen, die das deutsche Vernunft und zurück gebrauchen, fällt es ein, dass jenes von vernehmen, dieses von Rücken kommt."
+        },
+        {
+          "id": "cb1:p91:de:s11",
+          "kind": "sentence",
+          "label": "§91, de source block11",
+          "text": "Viele Wörter, die ehemals gar keine solche Nebenbedeutung hatten, werden späterhin nur scherzhafter, ironischer oder verächtlicher Weise gebraucht."
+        },
+        {
+          "id": "cb1:p91:de:s12",
+          "kind": "sentence",
+          "label": "§91, de source block12",
+          "text": "So wechselt die Materie des Worts ; selbst zwischen demselben Ton und demselben durch ihn bezeichneten Gegenstand findet der Geist einen Spielraum bequemer Weite, verschieden nuancirte Vorstellungsarten einzuschieben; eigentlich aber wird unter demselben Schall jedesmal ein andres Wort ausgesprochen."
+        },
+        {
+          "id": "cb1:p91:de:s13",
+          "kind": "sentence",
+          "label": "§91, de source block13",
+          "text": "Denn nur das wirklich gedachte oder gesprochene ist das eigentliche Wort, das sich gleichsam todt in der Sprache forterbende nur die immer wieder, und immer etwas anders belebte Hülle."
+        },
+        {
+          "id": "cb1:p91:de:s14",
+          "kind": "sentence",
+          "label": "§91, de source block14",
+          "text": "In dem gedachten oder gesprochenen ist allemal Materie und Form zugleich durch den Charakter des Worts und der Sprache und durch den des Sprechenden bestimmt."
+        }
+      ],
+      "version_id": "revision-text-95ecc724-5d74-5bd4-81ef-8182f5768356"
+    },
+    {
+      "analysis_id": "cb1:p97:de:layout",
+      "label": "§97",
+      "paragraph_id": "cb1:p97:de:p",
+      "segments": [
+        {
+          "id": "cb1:p97:de:s1",
+          "kind": "sentence",
+          "label": "§97, de source block1",
+          "text": "Das zweite Gesetz in Absicht des Inhaltes der Wörter ist, dass das Wort nicht zu viele und durch zu lockere VerwandtschaftsBande mit einander verknüpfte Bedeutungen in sich fasse."
+        },
+        {
+          "id": "cb1:p97:de:s2",
+          "kind": "sentence",
+          "label": "§97, de source block2",
+          "text": "Es findet sich dies in einigen Sprachen mehr als in andren, namentlich führt man darüber im Chinesischen und Sanskrit Klage."
+        },
+        {
+          "id": "cb1:p97:de:s3",
+          "kind": "sentence",
+          "label": "§97, de source block3",
+          "text": "Doch sollte man nicht vergessen, dass diese grösstentheils nur die Mangelhaftigkeit der Wörterbücher trifft, die, ohne Ordnung und Nachdenken, alle Bedeutungen, in welchen sich das Wort in einzelnen Stellen findet, auf einander folgen lassen, und aus jeder Stelle gerade die bestimmteste Bedeutung herausheben, zu welcher der Zusammenhang der Begriffe den natürlichen und einfachen Sinn des Worts hinüberzwängt."
+        },
+        {
+          "id": "cb1:p97:de:s4",
+          "kind": "sentence",
+          "label": "§97, de source block4",
+          "text": "Würde dies gehörig gewürdigt, und unterschiede man die Zeiten und Gattungen des Gebrauchs, so würde jene, jetzt allerdings, vorzüglich den Anfänger störende Vieldeutigkeit sehr zusammenschmelzen."
+        },
+        {
+          "id": "cb1:p97:de:s5",
+          "kind": "sentence",
+          "label": "§97, de source block5",
+          "text": "Wo sie jedoch nicht abgeläugnet werden kann, da fällt sie auf der einen Seite mit der eben (96.) gerügten Unbestimmtheit zusammen, die mehr als Eine Bestimmung des Begriffs, und mithin mehrere Begriffe zulässt, kann aber auf der andren auch aus zu scharfsinniger Ausspinnung eines Begriffs in alle von ihm ausgehende Fäden, oder aus Vorliebe zu allzu kühnen Metaphern entstehen, und mithin gerade den Sprachen sehr geistreicher Nationen eigen seyn."
+        },
+        {
+          "id": "cb1:p97:de:s6",
+          "kind": "sentence",
+          "label": "§97, de source block6",
+          "text": "Mit der Vieldeutigkeit der Wörter darf man jedoch nicht den vielumfassenden Umfang ihrer Bedeutung verwechseln."
+        },
+        {
+          "id": "cb1:p97:de:s7",
+          "kind": "sentence",
+          "label": "§97, de source block7",
+          "text": "Bei ihm bleibt diese doch einfach, und eine das Nachdenken wahrhaft befördernde Sprache muss gerade auch auf den höchsten Stufen der Abstraction, oder den niedrigsten der individualisirenden Bestimmung (da solche Wörter auf beiden entstehen können) den Gedanken geheftet haben."
+        },
+        {
+          "id": "cb1:p97:de:s8",
+          "kind": "sentence",
+          "label": "§97, de source block8",
+          "text": "Nur die Vielfachheit neben einander stehender concreter Bedeutungen, und die willkührliche Anwendung allgemeiner auf einen der vielen unter ihnen begriffenen stört die Bestimmtheit des Ausdrucks und die leichte Verständlichkeit."
+        }
+      ],
+      "version_id": "revision-text-f68d245f-9869-5db0-a11e-a792cb0a32d9"
+    },
+    {
+      "analysis_id": "cb1:p102:de:layout",
+      "label": "§102",
+      "paragraph_id": "cb1:p102:de:p",
+      "segments": [
+        {
+          "id": "cb1:p102:de:s1",
+          "kind": "sentence",
+          "label": "§102, de source block1",
+          "text": "Das Symbol verlangt ausdrücklich die Verschmelzung des Unsinnlichen mit dem Sinnlichen ; der Körper soll nicht bloss Körper, die Idee nicht bloss Idee seyn."
+        },
+        {
+          "id": "cb1:p102:de:s2",
+          "kind": "sentence",
+          "label": "§102, de source block2",
+          "text": "Die Sprache dagegen ist ein rein geistiges Streben, gehend (24.) vom Denken zum Denken, nur auf diesem Wege gezwungen Körperstoff annehmend, und nur so wenig, als möglich, nur den leichten, gleich verhallenden Ton, und von diesem nur den articulirten, den mit möglichster Abschneidung alles Geräusches zum bloss hörbaren Verhältniss zurückgeführten."
+        },
+        {
+          "id": "cb1:p102:de:s3",
+          "kind": "sentence",
+          "label": "§102, de source block3",
+          "text": "Der symbolisirende Verstand und der Sinn und das Genie zur Sprache stehen daher in natürlichem Gegensatz mit einander."
+        },
+        {
+          "id": "cb1:p102:de:s4",
+          "kind": "sentence",
+          "label": "§102, de source block4",
+          "text": "Sie gewöhnen auch den Geist an eine ganz verschiedene Weile in der Folge der Vorstellungen, was in der Bildung der Köpfe bei Individuen und Nationen einer der hauptsächlichsten Punkte ist."
+        },
+        {
+          "id": "cb1:p102:de:s5",
+          "kind": "sentence",
+          "label": "§102, de source block5",
+          "text": "Das Symbolisiren führt zur Vertiefung in den einzelnen Gegenstand, dessen Schaale gleichsam durchdrungen werden muss, um die sie durchstrahlende Idee wahrzunehmen ; der Sprachsinn reisst den Geist in unaufhaltsam lebendiger Bewegung fort."
+        },
+        {
+          "id": "cb1:p102:de:s6",
+          "kind": "sentence",
+          "label": "§102, de source block6",
+          "text": "Denn er folgt der Flüchtigkeit des Gedanken und strebt nach seiner Unendlichkeit."
+        },
+        {
+          "id": "cb1:p102:de:s7",
+          "kind": "sentence",
+          "label": "§102, de source block7",
+          "text": "Da Jedes Wort zu einer Reihe gehört, und keines seinen Begriff vollkommen erschöpft, so geht er von einem zum anderen über, und durchläuft die sich nach und nach entwickelnde Gedankenfolge, nur die leichtesten, den ununterbrochnen Zusammenhang am wenigsten durch Pausen störenden Einschnitte hinter sich lassend."
+        }
+      ],
+      "version_id": "revision-text-6fd48458-e4cf-5964-b697-31f95ec43ddc"
+    },
+    {
+      "analysis_id": "cb1:p106:de:layout",
+      "label": "§106",
+      "paragraph_id": "cb1:p106:de:p",
+      "segments": [
+        {
+          "id": "cb1:p106:de:s1",
+          "kind": "sentence",
+          "label": "§106, de source block1",
+          "text": "Ich habe in dem Bisherigen die Natur und die Erfordernisse der Wörter, jedes einzeln für sich betrachtet, zu zergliedern versucht, um auf zu zeigen, wie die Sprache den einzelnen Begriff bezeichnet."
+        },
+        {
+          "id": "cb1:p106:de:s2",
+          "kind": "sentence",
+          "label": "§106, de source block2",
+          "text": "Jetzt ist es nothwendig, den ganzen Vorrath der Wörter Einer Sprache in den Verhältnissen ihrer Bedeutung zu einander, und in Beziehung auf den Umfang der Gegenstände und Begriffe zu untersuchen, um zu zeigen, wie die Sprache verfährt, um passende Ausdrücke für jeden Redegebrauch zu schaffen, und die ganze Masse der vorkommenden Begriffe zu bezeichnen."
+        }
+      ],
+      "version_id": "revision-text-1f7554e0-b087-507c-82cf-8baf3e8d843a"
+    },
+    {
+      "analysis_id": "cb1:p116:de:layout",
+      "label": "§116",
+      "paragraph_id": "cb1:p116:de:p",
+      "segments": [
+        {
+          "id": "cb1:p116:de:s1",
+          "kind": "sentence",
+          "label": "§116, de source block1",
+          "text": "Innerhalb des Wörtervorraths einer Sprache entsteht die fernere Frage : welche Gattung von Gegenständen und Begriffen ein Uebergewicht in dem Reichthum ihrer Ausdrücke haben ? und es kommt daher auch in dieser Rücksicht auf eine Sonderung derselben nach Classen an."
+        },
+        {
+          "id": "cb1:p116:de:s2",
+          "kind": "sentence",
+          "label": "§116, de source block2",
+          "text": "Denn natürlich bringt nicht nur der allgemeine Bildungsstand der Nationen hierin Ungleichheiten hervor, sondern auch Gewohnheit, Sitte und Lebensart wenden bald diesem, bald jenem Zweige menschlicher Beschäftigung, und daher bald dieser, bald jener Classe von Gegenständen und Begriffen eine grössere Mannigfaltigkeit von Ausdrücken zu."
+        },
+        {
+          "id": "cb1:p116:de:s3",
+          "kind": "sentence",
+          "label": "§116, de source block3",
+          "text": "Die allgemeine Sprachuntersuchung muss nicht nur von den allgemeinsten Classen ausgehen, sondern auch ihre Eintheilung so anlegen, dass sich daraus die Weise ergiebt, wie die Sprache den Begriff sowohl vor dem Verstande (98.), als dem Ohre andeutet, was man die Technik ihrer Bezeichnung nennen kann."
+        }
+      ],
+      "version_id": "revision-text-18efebc8-f36c-57f4-b38f-4e83581327ef"
+    },
+    {
+      "analysis_id": "cb1:p117:de:layout",
+      "label": "§117",
+      "paragraph_id": "cb1:p117:de:p",
+      "segments": [
+        {
+          "id": "cb1:p117:de:s1",
+          "kind": "sentence",
+          "label": "§117, de source block1",
+          "text": "Da man hierzu ihrem eignen Gange nachgehen muss, und alles Bedürfniss der Bezeichnung im Denken ruht, so zerfallen in dieser Hinsicht alle Wörter in solche, welche die Materie, den Gegenstand, und solche, welche die Form, die Thätigkeit des Denkens betreffen."
+        },
+        {
+          "id": "cb1:p117:de:s2",
+          "kind": "sentence",
+          "label": "§117, de source block2",
+          "text": "Denn das Denken bedarf eigener, um die Begriffe zu verbinden, zu trennen, zu vergleichen und nach den ihm eigenthümlichen Operationen zu behandeln."
+        },
+        {
+          "id": "cb1:p117:de:s3",
+          "kind": "sentence",
+          "label": "§117, de source block3",
+          "text": "Man kann diese Wörter allgemein logische oder dialektische nennen, und ihre Eigenthümlichkeit besteht darin, dass sie, subjectiv betrachtet, durch innere Handlung Hervorgebrachtes bezeichnen, objectiv betrachtet aber nicht Gegenstände, noch Eigenschaften von Gegenständen, sondern nur Beziehungen und Verhältnisse der Begriffe und Dinge auf einander, und zu dem Verstande, durch den sie gedacht worden."
+        }
+      ],
+      "version_id": "revision-text-f975a555-882d-51de-adf0-276f05eec829"
+    },
+    {
+      "analysis_id": "cb1:p118:de:layout",
+      "label": "§118",
+      "paragraph_id": "cb1:p118:de:p",
+      "segments": [
+        {
+          "id": "cb1:p118:de:s1",
+          "kind": "sentence",
+          "label": "§118, de source block1",
+          "text": "In der Materie des Denkens bildet natürlich das Gebiet des Körperlichen und Unkörperlichen die hauptsächlichste Abtheilung."
+        },
+        {
+          "id": "cb1:p118:de:s2",
+          "kind": "sentence",
+          "label": "§118, de source block2",
+          "text": "In Rücksicht der Technik der Bezeichnung muss ihr aber eine in diesem Betracht wesentlichere, nemlich die der Wörter für Gegenstände, Beschaffenheiten und Handlungen vorausgehen."
+        },
+        {
+          "id": "cb1:p118:de:s3",
+          "kind": "sentence",
+          "label": "§118, de source block3",
+          "text": "Denn da die Gegenstände den Menschen immer durch hervorstechende Eigenthümlichkeit der Beschaffenheit oder Bewegung anregen, so veranlassen sie ihn auch, sie daran hauptsächlich zu bezeichnen, und Beschaffenheits- und Bewegungswörter schweben daher, als die obersten und allgemeinsten in der Sprache."
+        },
+        {
+          "id": "cb1:p118:de:s4",
+          "kind": "sentence",
+          "label": "§118, de source block4",
+          "text": "Es müssen hierhin auch die allgemeinen Verhältniss- und Beziehungswörter gezählt werden."
+        },
+        {
+          "id": "cb1:p118:de:s5",
+          "kind": "sentence",
+          "label": "§118, de source block5",
+          "text": "Denn obgleich dieselben eigentlich, da es der Verstand ist, welcher die Begriffe auf einander bezieht, in die Classe (117.) der, seine Thätigkeit bezeichnenden Ausdrücke fallen, so gehören sie, insofern man sie an den Gegenständen selbst vorhanden betrachtet, in dieser Rücksicht auch hierher."
+        },
+        {
+          "id": "cb1:p118:de:s6",
+          "kind": "sentence",
+          "label": "§118, de source block6",
+          "text": "Man könnte hier einwenden wollen, dass dieser Unterschied bloss ein grammatischer sey."
+        },
+        {
+          "id": "cb1:p118:de:s7",
+          "kind": "sentence",
+          "label": "§118, de source block7",
+          "text": "Er ist aber wirklich in allen Sprachen lexicalisch und grammatisch zugleich."
+        },
+        {
+          "id": "cb1:p118:de:s8",
+          "kind": "sentence",
+          "label": "§118, de source block8",
+          "text": "Denn in allen giebt es Wörter, die ursprünglich und ihrem Begriff nach, also lexicalisch, auch ohne alle grammatische Abzeichen, Substantiva, Adjectiva und Adverbia, oder Verba sind, und die hiernach Einer Gattung angehörenden bildet nachher die Grammatik in die beiden andren Gattungen um."
+        },
+        {
+          "id": "cb1:p118:de:s9",
+          "kind": "sentence",
+          "label": "§118, de source block9",
+          "text": "Es ist so wesentlich hierauf zu achten, dass in mehr als Einer Sprache nicht ursprüngliche Verba bloss durch Verbindung eines ursprünglichen mit einem gleichfalls ursprünglichen Nomen, also rein lexicalisch, und ohne alle Hülfe der Grammatik gebildet werden."
+        },
+        {
+          "id": "cb1:p118:de:s10",
+          "kind": "sentence",
+          "label": "§118, de source block10",
+          "text": "An diese Hauptabtheilungen schliessen sich nun alle besonderen an, die ich aber hier, wo ich nur einen möglichst kurzen Abriss des allgemeinen Sprachbaus zu geben bemüht bin, übergehe."
+        }
+      ],
+      "version_id": "revision-text-2ab8fb13-8ec4-5464-8055-c8cd62867bdb"
+    },
+    {
+      "analysis_id": "cb1:p131:de:layout",
+      "label": "§131",
+      "paragraph_id": "cb1:p131:de:p",
+      "segments": [
+        {
+          "id": "cb1:p131:de:s1",
+          "kind": "sentence",
+          "label": "§131, de source block1",
+          "text": "So wie wir es bei der Sprache überhaupt und dem Baue der Wörter gesehen haben, ebenso liegt auch der Grammatik etwas Gemeinsames im Menschen zum Grunde, das sich aber nach den Geistesfähigkeiten und Richtungen der Nationen, und dem geschichtlichen Ursprunge ihrer Sprachen im Einzelnen verschieden gestaltet."
+        },
+        {
+          "id": "cb1:p131:de:s2",
+          "kind": "sentence",
+          "label": "§131, de source block2",
+          "text": "Die innere Gesetzmässigkeit, welche die ganze Sprache beherrscht, leuchtet sogar vorzugsweise aus dem grammatischen Baue, als demjenigen ihrer Theile hervor, welcher die Form des Gedanken enthält, und ihn als ein vollendetes Ganzes zusammenschliesst."
+        },
+        {
+          "id": "cb1:p131:de:s3",
+          "kind": "sentence",
+          "label": "§131, de source block3",
+          "text": "Es würde daher ein vergebliches Bemühen seyn, die Grammatik, sey es die allgemeine oder die einer besondren Sprache, auch aus der mühsamsten Aufsuchung aller Wortformen zusammenzutragen, wenn nicht jener allgemeine und ewige Organismus der Sprache dem Geschäfte zur Leitung diente."
+        },
+        {
+          "id": "cb1:p131:de:s4",
+          "kind": "sentence",
+          "label": "§131, de source block4",
+          "text": "Dagegen schadet man von einer andren, und noch viel empfindlicheren Seite der Einsicht in den grammatischen Bau, wenn man, die Gränzen jenes Organismus verkennend, den Sprachen allgemeine Gesetze aus Begriffen da aufdringen will, wo nur die besondren geschichtlich erforscht werden können."
+        },
+        {
+          "id": "cb1:p131:de:s5",
+          "kind": "sentence",
+          "label": "§131, de source block5",
+          "text": "Die angeblich aus Begriffen geschöpften Gesetze haben alsdann meistentheils auch nur einer geschichtlichen, aber oberflächlich und unvollständig gemachten Induction ihren Ursprung zu verdanken, und dieses einseitig philosophische Verfahren ist der Sprachkunde bei weitem nachtheiliger, als das oben gerügte einseitig historische, da das letztere doch zu andrer Benutzung brauchbare Materialien sammelt, das erstere aber nur eine hohle und leere Theorie zurücklässt."
+        },
+        {
+          "id": "cb1:p131:de:s6",
+          "kind": "sentence",
+          "label": "§131, de source block6",
+          "text": "Die Sprache geht gewiss mit innerer Nothwendigkeit aus dem Menschen hervor, es ist nichts zufällig, noch willkührlich in ihr, ein Volk spricht, wie es denkt, und denkt so, weil es so spricht, und dass es so denkt und spricht, ist wesentlich in dem Ganzen seiner geistigen und körperlichen Anlagen gegründet, und wieder in diese übergegangen."
+        },
+        {
+          "id": "cb1:p131:de:s7",
+          "kind": "sentence",
+          "label": "§131, de source block7",
+          "text": "Aber nicht der abgezogene, allgemeine Begriff des menschlichen Geistes und menschlichen Denkens ist der Grund der Sprachen, sondern die ganze, vollständige und lebendige Volksindividualitaet, und diese lässt sich nicht an sich, sondern gerade nur an ihrem Producte, der Sprache, studiren."
+        },
+        {
+          "id": "cb1:p131:de:s8",
+          "kind": "sentence",
+          "label": "§131, de source block8",
+          "text": "Die Sprachen haben überdies ein äusseres, von dem jedesmal Sprechenden unabhängiges Daseyn, und dies erstreckt sich auch auf ihren grammatischen Bau."
+        },
+        {
+          "id": "cb1:p131:de:s9",
+          "kind": "sentence",
+          "label": "§131, de source block9",
+          "text": "Beruht dieser gleich auf Verbindungen, Regeln, Verhältnissen, die scheinbar mit dem lebendigen Gedanken verschwinden, so wandern doch nicht bloss Wörter, sondern auch grammatische Eigenthümlichkeiten von Nationen zu Nationen über."
+        },
+        {
+          "id": "cb1:p131:de:s10",
+          "kind": "sentence",
+          "label": "§131, de source block10",
+          "text": "Denn jene Verhältnisse knüpfen den in Worte überzugehen bestimmten Wörtern Lautveränderungen an, die sie selbst wieder zurückrufen, und wo Sprachen mit einander in Verbindung treten, selbst wo die eine der andren nur eine bedeutende Anzahl von Wörtern beimischt, übt auch der grammatische Bau beider Einfluss auf einander aus."
+        },
+        {
+          "id": "cb1:p131:de:s11",
+          "kind": "sentence",
+          "label": "§131, de source block11",
+          "text": "Nur der geschichtliche Weg kann daher wesentlich zur Erkenntniss des Sprachbaues führen, allein die grammatischen Begriffe müssen philosophisch richtig bestimmt und scharf von einander gesondert, die wirklich gemeinsamen, unabänderlich waltenden Gesetze klar erkannt werden."
+        },
+        {
+          "id": "cb1:p131:de:s12",
+          "kind": "sentence",
+          "label": "§131, de source block12",
+          "text": "Denn es ist gewiss eine sehr irrige Ansicht, wenn man es für hinlänglich hält, den grammatischen Stoff nur unter gewissen allgemeinen Rubriken, ohne strenge Bestimmung der Begriffe, zusammenzustellen, es als gleichgültig ansieht, ob man diese oder jene Theorie befolge."
+        },
+        {
+          "id": "cb1:p131:de:s13",
+          "kind": "sentence",
+          "label": "§131, de source block13",
+          "text": "Die Einsicht in das Ganze, und in den Zusammenhang des Organismus einer einzelnen Sprache, noch mehr aber die in das Verhältniss mehrerer zu einander und in die Sprache überhaupt geht darüber unwiederbringlich verloren."
+        },
+        {
+          "id": "cb1:p131:de:s14",
+          "kind": "sentence",
+          "label": "§131, de source block14",
+          "text": "Die Grundlage alles Sprachstudiums muss immer die philosophische seyn, und bei jedem einzelnen Punkt, jedem noch so concreten Falle muss man sich mit vollkommner Klarheit bewusst werden, wie er sich zu dem Allgemeinen und Nothwendigen in der Sprache verhält."
+        },
+        {
+          "id": "cb1:p131:de:s15",
+          "kind": "sentence",
+          "label": "§131, de source block15",
+          "text": "Man muss nur nicht die Gebiete der Begriffe und der Thatsachen mit einander verwechslen, nicht unvollständiger Untersuchung durch Aufsuchung scheinbar philosophischer Gründe Allgemeingültigkeit verleihen wollen."
+        }
+      ],
+      "version_id": "revision-text-dbdaaee8-017a-57af-876d-a9ca40831da5"
+    },
+    {
+      "analysis_id": "cb1:p136:de:layout",
+      "label": "§136",
+      "paragraph_id": "cb1:p136:de:p",
+      "segments": [
+        {
+          "id": "cb1:p136:de:s1",
+          "kind": "sentence",
+          "label": "§136, de source block1",
+          "text": "Es ist nicht leicht zu ergründen, wie eine bestimmte grammatische Ansicht in einer Nation besteht, was dasjenige in der Seele ist, worauf sie beruht, und wie ihre Mangelhaftigkeit oder Vollkommenheit auf die Denk- und Empfindungsweise einwirkt."
+        },
+        {
+          "id": "cb1:p136:de:s2",
+          "kind": "sentence",
+          "label": "§136, de source block2",
+          "text": "Der Zuschnitt unsrer bisherigen philosophischen, und aller bis jetzt wissenschaftlich bearbeiteten Grammatik führt auch nicht eigentlich auf die Lösung dieser Aufgabe, da die Sprache in derselben weit mehr wie ein fertiges und todtes Product des Geistes, als wie eine innerliche, lebendige Verrichtung desselben betrachtet wird."
+        },
+        {
+          "id": "cb1:p136:de:s3",
+          "kind": "sentence",
+          "label": "§136, de source block3",
+          "text": "Dennoch hängt von diesem Punkt jede tiefere Spracheinsicht ab."
+        },
+        {
+          "id": "cb1:p136:de:s4",
+          "kind": "sentence",
+          "label": "§136, de source block4",
+          "text": "Der Grund der Schwierigkeit liegt aber hauptsächlich darin, dass hier nicht Form von Materie, sondern Form von Form, die des Denkens, welche der Sprache gleich unentbehrlich ist, von der ihr eigenthümlichen gesondert werden muss."
+        },
+        {
+          "id": "cb1:p136:de:s5",
+          "kind": "sentence",
+          "label": "§136, de source block5",
+          "text": "Unter Form kann man nur Gesetz, Richtung, Verfahrungsweise verstehen."
+        },
+        {
+          "id": "cb1:p136:de:s6",
+          "kind": "sentence",
+          "label": "§136, de source block6",
+          "text": "Wie die Weltkörper einer Bahn folgen, wie die organischen Kräfte in bestimmter Art wirken, so bewegt sich unser Denken und Sprechen in theils ursprünglich gegebnen, theils habituell gewordenen Gleisen."
+        },
+        {
+          "id": "cb1:p136:de:s7",
+          "kind": "sentence",
+          "label": "§136, de source block7",
+          "text": "Die Sprache ist die Vollendung, das Complement des Denkens, aber zugleich ein Mittel, den Gedanken, zur Mittheilung an andre und zur Rückwirkung auf das Subject, aus sich heraus und sich gegenüber zu stellen."
+        },
+        {
+          "id": "cb1:p136:de:s8",
+          "kind": "sentence",
+          "label": "§136, de source block8",
+          "text": "Darum liegt die Form des vollendeten Denkens in ihr, allein auch noch eine andre, ihr mehr eigenthümliche, nicht sowohl das Wesen des Gedanken, als das Symbol, in welches die Sprache den Gedanken fasst, angehende."
+        },
+        {
+          "id": "cb1:p136:de:s9",
+          "kind": "sentence",
+          "label": "§136, de source block9",
+          "text": "Beide befinden sich im Gebiet der Grammatik, und lassen sich nicht von einander trennen, da die Sprache sie synthetisch in Eins verschmelzt, allein die letztere darf nicht, wie nur zu oft geschieht, übersehen und verkannt werden."
+        },
+        {
+          "id": "cb1:p136:de:s10",
+          "kind": "sentence",
+          "label": "§136, de source block10",
+          "text": "Was in der Sprache reines Denken ist, beruht auf der Urtheilskraft und dem Verstande, aber was die dem Gedanken Körper leihende Sprache hinzufügt, bedarf der schöpferischen Einbildungskraft, derselben, welche überhaupt eine Welt von Lauten zwischen den Menschen und die Wirklichkeit stellt."
+        },
+        {
+          "id": "cb1:p136:de:s11",
+          "kind": "sentence",
+          "label": "§136, de source block11",
+          "text": "Da diese Kraft mehr und weniger thätig und zeugend seyn, den Gedanken mehr oder minder, wenn der Ausdruck erlaubt ist, in seiner Nacktheit lassen kann, so entsteht daher, dass man zu trennen versucht, was sich, Gedanke und Sprache, eigentlich nicht trennen lässt."
+        },
+        {
+          "id": "cb1:p136:de:s12",
+          "kind": "sentence",
+          "label": "§136, de source block12",
+          "text": "Ja, da die Sprache doch wieder auch eine Beschränkung, eine Bedingung endlicher Naturen ist, so stellt man wohl in der Vorstellung das reine Denken, von dem sich gar kein Begriff machen lässt, als eine unmessbare Grösse hin, um damit das verschiedenartig, dem Grade nach, durch Sprache gefärbte Denken zu vergleichen."
+        },
+        {
+          "id": "cb1:p136:de:s13",
+          "kind": "sentence",
+          "label": "§136, de source block13",
+          "text": "Die grammatische Form, von der wir hier allein reden, ist die Form einer Verbindung, und jede Verbindung muss zu einem Ganzen streben, in dem ihr verbindender Grund liegt."
+        },
+        {
+          "id": "cb1:p136:de:s14",
+          "kind": "sentence",
+          "label": "§136, de source block14",
+          "text": "Das Denken an sich lässt die Bildung von Ganzen in sehr grosser Freiheit, und fast ungemessnem Umfang zu."
+        },
+        {
+          "id": "cb1:p136:de:s15",
+          "kind": "sentence",
+          "label": "§136, de source block15",
+          "text": "Die grammatische Form hat enger bestimmte Gränzen, und ein Ganzes ist in ihr geschlossen, wo, in einer Verkettung von Worten, jedes in unmittelbarer, oder mittelbarer Abhängigkeit von regierenden Worten steht und diese Abhängigkeit das Verständniss bedingt."
+        },
+        {
+          "id": "cb1:p136:de:s16",
+          "kind": "sentence",
+          "label": "§136, de source block16",
+          "text": "Wo eine Abhängigkeit auf andre regierende Worte eintritt, hebt ein neues Ganzes an."
+        },
+        {
+          "id": "cb1:p136:de:s17",
+          "kind": "sentence",
+          "label": "§136, de source block17",
+          "text": "Dies ist beiden, in der Sprache vorhandenen Formen gemeinsam, allein diese beiden Formen unterscheiden sich in der Bildung eines Ganzen darin, dass die Gedankenform zur Einheit des Satzes, des einfachen und zusammengesetzten, die Sprachform zur Einheit der Periode strebt."
+        },
+        {
+          "id": "cb1:p136:de:s18",
+          "kind": "sentence",
+          "label": "§136, de source block18",
+          "text": "In dem Satze ist das Princip der Einheit bloss das Gedankenverhältniss seiner Theile, in der der Periode treten zu diesem, mit beständiger Rücksicht auf Verständlichkeit und Aussage, noch die Verhältnisse der Sprache hinzu, sowohl insofern sie überhaupt Versinnlichung des Gedanken, als insofern sie ein bestimmt geregeltes und beschränktes Organ ist."
+        }
+      ],
+      "version_id": "revision-text-52cd7ff6-e2a9-505f-8364-04b1afb88934"
+    },
+    {
+      "analysis_id": "cb1:p9:en:layout",
+      "label": "§9",
+      "paragraph_id": "cb1:p9:en:p",
+      "segments": [
+        {
+          "id": "cb1:p9:en:s1",
+          "kind": "rendering",
+          "label": "§9 rendering 1",
+          "source_units": [
+            "cb1:p9:de:s1"
+          ],
+          "text": "In general, one must take care not to carry the comparison of the system of languages with systems of nature further than the subject permits."
+        },
+        {
+          "id": "cb1:p9:en:s2",
+          "kind": "rendering",
+          "label": "§9 rendering 2",
+          "source_units": [
+            "cb1:p9:de:s2"
+          ],
+          "text": "A language cannot be dissected like a natural body; even in the mass of words and rules it presents, it is not material simply lying there, but an activity, a mental process, just as life is a bodily process."
+        },
+        {
+          "id": "cb1:p9:en:s3",
+          "kind": "rendering",
+          "label": "§9 rendering 3",
+          "source_units": [
+            "cb1:p9:de:s3"
+          ],
+          "text": "Nothing relating to it can be compared with anatomical treatment, but only with physiological treatment; nothing in it is static, everything is dynamic."
+        },
+        {
+          "id": "cb1:p9:en:s4",
+          "kind": "rendering",
+          "label": "§9 rendering 4",
+          "source_units": [
+            "cb1:p9:de:s4"
+          ],
+          "text": "Even dead languages are no exception in this respect."
+        },
+        {
+          "id": "cb1:p9:en:s5",
+          "kind": "rendering",
+          "label": "§9 rendering 5",
+          "source_units": [
+            "cb1:p9:de:s5"
+          ],
+          "text": "What one investigates in them is the thought of the past that they preserve, and thought is always the breath of something living, always capable of being confined within a fixed form only in such a way that this very confinement secures its natural boundlessness, its freedom to pass into other forms and in other ways."
+        },
+        {
+          "id": "cb1:p9:en:s6",
+          "kind": "rendering",
+          "label": "§9 rendering 6",
+          "source_units": [
+            "cb1:p9:de:s6"
+          ],
+          "text": "For it is the essence of language to draw a boundary in such a way that the determination contained in it cancels, of itself, the restriction possible within that boundary, as every word and every form, by virtue of their formation, call forth others standing beside, above and below them; language unceasingly articulates parts and wholes into one another in such a way that parts can become wholes and wholes parts."
+        }
+      ],
+      "source_version": "revision-text-26ce0a92-4f0b-5c87-8ccc-5b0f2547d289",
+      "version_id": "revision-text-2d43af55-2721-545a-b2f9-42895a011e00"
+    },
+    {
+      "analysis_id": "cb1:p67:en:layout",
+      "label": "§67",
+      "paragraph_id": "cb1:p67:en:p",
+      "segments": [
+        {
+          "id": "cb1:p67:en:s1",
+          "kind": "rendering",
+          "label": "§67 rendering 1",
+          "source_units": [
+            "cb1:p67:de:s1"
+          ],
+          "text": "The most important kind of true accent, and the one that belongs most to language, is word accent."
+        },
+        {
+          "id": "cb1:p67:en:s2",
+          "kind": "rendering",
+          "label": "§67 rendering 2",
+          "source_units": [
+            "cb1:p67:de:s2"
+          ],
+          "text": "Discourse accent naturally varies with the character of the discourse and cannot attach to the parts of language outside connected discourse."
+        },
+        {
+          "id": "cb1:p67:en:s3",
+          "kind": "rendering",
+          "label": "§67 rendering 3",
+          "source_units": [
+            "cb1:p67:de:s3"
+          ],
+          "text": "But its treatment as a whole certainly belongs, after all, to the nature of the language."
+        },
+        {
+          "id": "cb1:p67:en:s4",
+          "kind": "rendering",
+          "label": "§67 rendering 4",
+          "source_units": [
+            "cb1:p67:de:s4"
+          ],
+          "text": "This treatment does lie in the nation’s characteristic way of forming representations and of feeling, but language can never be separated from that way either. In addition to its, as it were, dead elements, it always also consists in the distinctive character of living delivery that lies in the speakers’ souls; it is only that, in dead languages, this delivery cannot be recognized at all, or at least only imperfectly."
+        },
+        {
+          "id": "cb1:p67:en:s5",
+          "kind": "rendering",
+          "label": "§67 rendering 5",
+          "source_units": [
+            "cb1:p67:de:s5"
+          ],
+          "text": "For Sanskrit, all information about accentuation has so far been lacking; and although Greek accentuation has been preserved in its signs, many doubts remain about how the accents were actually delivered in living speech, in connection with discourse accent on the one hand and quantity on the other."
+        }
+      ],
+      "source_version": "revision-text-adf0d36b-2d1c-5200-80ff-1c2cfe7fc8bd",
+      "version_id": "revision-text-7b8a6687-08e4-597b-9f43-fdb9596b611c"
+    },
+    {
+      "analysis_id": "cb1:p75:en:layout",
+      "label": "§75",
+      "paragraph_id": "cb1:p75:en:p",
+      "segments": [
+        {
+          "id": "cb1:p75:en:s1",
+          "kind": "rendering",
+          "label": "§75 rendering 1",
+          "source_units": [
+            "cb1:p75:de:s1"
+          ],
+          "text": "The very concept of monosyllabic languages must therefore be understood with some qualification, and polysyllabic languages may originally have been monosyllabic."
+        },
+        {
+          "id": "cb1:p75:en:s2",
+          "kind": "rendering",
+          "label": "§75 rendering 2",
+          "source_units": [
+            "cb1:p75:de:s2"
+          ],
+          "text": "Even as regards sound, the division into words on which this classification rests depends on circumstances that, as we have just seen, are all the harder to judge because they presuppose an exact knowledge of speech in its living delivery."
+        },
+        {
+          "id": "cb1:p75:en:s3",
+          "kind": "rendering",
+          "label": "§75 rendering 3",
+          "source_units": [
+            "cb1:p75:de:s3"
+          ],
+          "text": "Nevertheless, the monosyllabic structure of a small number of languages remains a highly remarkable phenomenon, deserving the closest attention precisely because of its rarity."
+        },
+        {
+          "id": "cb1:p75:en:s4",
+          "kind": "rendering",
+          "label": "§75 rendering 4",
+          "source_units": [
+            "cb1:p75:de:s4"
+          ],
+          "text": "It is altogether mistaken to regard these languages as children’s languages, as it were, that have remained at a stage of original imperfection."
+        },
+        {
+          "id": "cb1:p75:en:s5",
+          "kind": "rendering",
+          "label": "§75 rendering 5",
+          "source_units": [
+            "cb1:p75:de:s5"
+          ],
+          "text": "The causes of monosyllabism must surely be sought in quite a different way and at a much deeper level."
+        },
+        {
+          "id": "cb1:p75:en:s6",
+          "kind": "rendering",
+          "label": "§75 rendering 6",
+          "source_units": [
+            "cb1:p75:de:s6"
+          ],
+          "text": "Since this property is foreign to the American languages, however, my aim here has simply been to assign it its proper place in the structure of language in general."
+        }
+      ],
+      "source_version": "revision-text-b7f161db-7ee8-5a67-8ad9-3273dc29fa42",
+      "version_id": "revision-text-656632b9-e002-5948-8cee-67af774a364c"
+    },
+    {
+      "analysis_id": "cb1:p85:en:layout",
+      "label": "§85",
+      "paragraph_id": "cb1:p85:en:p",
+      "segments": [
+        {
+          "id": "cb1:p85:en:s1",
+          "kind": "rendering",
+          "label": "§85 rendering 1",
+          "source_units": [
+            "cb1:p85:de:s1"
+          ],
+          "text": "To each such unit of thought, and hence to every word, there corresponds an object, either one that can be pointed out in corporeal form in nature or one formed by the mind more or less independently of sense perception."
+        },
+        {
+          "id": "cb1:p85:en:s2",
+          "kind": "rendering",
+          "label": "§85 rendering 2",
+          "source_units": [
+            "cb1:p85:de:s2"
+          ],
+          "text": "For although in the latter case the word itself is this object, we must distinguish the word in general and in itself from the word thought by a particular individual at a particular moment, and make the same distinction for language as a whole."
+        },
+        {
+          "id": "cb1:p85:en:s3",
+          "kind": "rendering",
+          "label": "§85 rendering 3",
+          "source_units": [
+            "cb1:p85:de:s3"
+          ],
+          "text": "The word causes the soul to form a presentation of the object given in it."
+        },
+        {
+          "id": "cb1:p85:en:s4",
+          "kind": "rendering",
+          "label": "§85 rendering 4",
+          "source_units": [
+            "cb1:p85:de:s4"
+          ],
+          "text": "This presentation must be distinguished from the object. The presentation can and must vary from one individual to another because it is determinate in every respect. The object, considered as an object, can be grasped only in more general terms. Alongside the objective part, which relates to the object, the presentation has a subjective part that lies in the way it is apprehended, both in the intellectual view of it and in the feeling that accompanies that view."
+        },
+        {
+          "id": "cb1:p85:en:s5",
+          "kind": "rendering",
+          "label": "§85 rendering 5",
+          "source_units": [
+            "cb1:p85:de:s5"
+          ],
+          "text": "Again, it hardly needs saying that this separation rests solely on abstraction. The word can have no place outside thinking, and neither can its object if that object is incorporeal. The mind produces the word in its entirety on every occasion. The word truly has its completeness and individuality only in each act of thinking, and as a constituent of language and an object of linguistic inquiry it is merely a general form that can be individualized in various ways within the limits set by its nature."
+        },
+        {
+          "id": "cb1:p85:en:s6",
+          "kind": "rendering",
+          "label": "§85 rendering 6",
+          "source_units": [
+            "cb1:p85:de:s6"
+          ],
+          "text": "The same holds for objects of sense, since it is never the objects themselves that become directly present to the soul, but only ever the presentations of them that the word gives."
+        }
+      ],
+      "source_version": "revision-text-009e12a7-f6b3-5adc-8d35-9ad6cac7baa8",
+      "version_id": "revision-text-57824c33-deaf-5a49-a8e3-904b5b6acc19"
+    },
+    {
+      "analysis_id": "cb1:p86:en:layout",
+      "label": "§86",
+      "paragraph_id": "cb1:p86:en:p",
+      "segments": [
+        {
+          "id": "cb1:p86:en:s1",
+          "kind": "rendering",
+          "label": "§86 rendering 1",
+          "source_units": [
+            "cb1:p86:de:s1"
+          ],
+          "text": "Each word in a language allows a certain latitude for different presentations. This makes it possible for the modes of presentation of very different individuals and ages to come together in the same language, and for each person to have a language of their own even while the common language remains the same (§50)."
+        },
+        {
+          "id": "cb1:p86:en:s2",
+          "kind": "rendering",
+          "label": "§86 rendering 2",
+          "source_units": [
+            "cb1:p86:de:s2"
+          ],
+          "text": "In understanding one another, we do not meet at a single indivisible point where our modes of presentation coincide. Rather, our spheres of thought meet. Their more general parts overlap, and their more individual parts extend beyond that overlap."
+        },
+        {
+          "id": "cb1:p86:en:s3",
+          "kind": "rendering",
+          "label": "§86 rendering 3",
+          "source_units": [
+            "cb1:p86:de:s3"
+          ],
+          "text": "This makes possible the intellectual progress of humankind, in that every extension of thinking can pass into the possession of others without fettering the freedom they need to make it their own and extend it further. It is possible also because the forms of thinking, the languages, undergo changes prescribed in the course of their development for them, as for everything subject to the conditions of earthly existence."
+        },
+        {
+          "id": "cb1:p86:en:s4",
+          "kind": "rendering",
+          "label": "§86 rendering 4",
+          "source_units": [
+            "cb1:p86:de:s4"
+          ],
+          "text": "In every meaning of a word, then, we must attend to how it leaves the individual mode of presentation free and how it determines it. A history of words and their particular meanings can trace all the different ways in which they have been understood and used."
+        }
+      ],
+      "source_version": "revision-text-8e612aa0-c644-5ec9-8ac7-84b04e37dc93",
+      "version_id": "revision-text-8e8631f1-f45c-501e-9d18-ab8d9ad9b260"
+    },
+    {
+      "analysis_id": "cb1:p97:en:layout",
+      "label": "§97",
+      "paragraph_id": "cb1:p97:en:p",
+      "segments": [
+        {
+          "id": "cb1:p97:en:s1",
+          "kind": "rendering",
+          "label": "§97 rendering 1",
+          "source_units": [
+            "cb1:p97:de:s1"
+          ],
+          "text": "The second law concerning the content of words is that a word should not encompass meanings that are too many in number and linked to one another by ties of kinship that are too loose."
+        },
+        {
+          "id": "cb1:p97:en:s2",
+          "kind": "rendering",
+          "label": "§97 rendering 2",
+          "source_units": [
+            "cb1:p97:de:s2"
+          ],
+          "text": "This is found more in some languages than in others. It is a complaint made particularly about Chinese and Sanskrit."
+        },
+        {
+          "id": "cb1:p97:en:s3",
+          "kind": "rendering",
+          "label": "§97 rendering 3",
+          "source_units": [
+            "cb1:p97:de:s3"
+          ],
+          "text": "Yet we should remember that the complaint mostly applies to the shortcomings of dictionaries. Without order or reflection, they list one after another all the meanings in which a word occurs in particular passages, singling out from each passage precisely the most specific meaning into which the connection among the concepts forces the word’s natural and simple sense."
+        },
+        {
+          "id": "cb1:p97:en:s4",
+          "kind": "rendering",
+          "label": "§97 rendering 4",
+          "source_units": [
+            "cb1:p97:de:s4"
+          ],
+          "text": "If this were duly taken into account and distinctions were drawn between periods and kinds of usage, that multiplicity of meanings, which at present is indeed troublesome especially to beginners, would shrink considerably."
+        },
+        {
+          "id": "cb1:p97:en:s5",
+          "kind": "rendering",
+          "label": "§97 rendering 5",
+          "source_units": [
+            "cb1:p97:de:s5"
+          ],
+          "text": "Where it cannot be denied, however, it coincides on the one hand with the indeterminacy just criticized (§96), which admits more than one determination of the concept and hence more than one concept. On the other hand, it may also arise from spinning out a concept with excessive ingenuity into all the threads that issue from it, or from a fondness for overbold metaphors, and may thus be characteristic precisely of the languages of highly ingenious nations."
+        },
+        {
+          "id": "cb1:p97:en:s6",
+          "kind": "rendering",
+          "label": "§97 rendering 6",
+          "source_units": [
+            "cb1:p97:de:s6"
+          ],
+          "text": "The multiplicity of meanings of words must, however, be distinguished from the wide scope of their meaning."
+        },
+        {
+          "id": "cb1:p97:en:s7",
+          "kind": "rendering",
+          "label": "§97 rendering 7",
+          "source_units": [
+            "cb1:p97:de:s7"
+          ],
+          "text": "However wide its scope, the meaning remains single, and a language that genuinely fosters reflection must have found a way to give thought a foothold even at the highest stages of abstraction or the lowest stages of individualizing determination, since such words can arise at either."
+        },
+        {
+          "id": "cb1:p97:en:s8",
+          "kind": "rendering",
+          "label": "§97 rendering 8",
+          "source_units": [
+            "cb1:p97:de:s8"
+          ],
+          "text": "Only the coexistence of multiple concrete meanings and the arbitrary application of general meanings to one of the many concepts they encompass impair precision of expression and ease of understanding."
+        }
+      ],
+      "source_version": "revision-text-f68d245f-9869-5db0-a11e-a792cb0a32d9",
+      "version_id": "revision-text-8b733a1c-2144-58f9-accc-6af142b609cd"
+    },
+    {
+      "analysis_id": "cb1:p102:en:layout",
+      "label": "§102",
+      "paragraph_id": "cb1:p102:en:p",
+      "segments": [
+        {
+          "id": "cb1:p102:en:s1",
+          "kind": "rendering",
+          "label": "§102 rendering 1",
+          "source_units": [
+            "cb1:p102:de:s1"
+          ],
+          "text": "The symbol expressly requires the fusion of the non-sensory with the sensory. The body is to be more than merely body, and the idea more than merely idea."
+        },
+        {
+          "id": "cb1:p102:en:s2",
+          "kind": "rendering",
+          "label": "§102 rendering 2",
+          "source_units": [
+            "cb1:p102:de:s2"
+          ],
+          "text": "Language, by contrast, is a purely mental striving that proceeds from thinking to thinking (§24). Only on this passage is it compelled to take on corporeal material, and it takes on as little as possible, merely the light sound that fades as soon as it is heard, and of that only the articulated sound, reduced to a merely audible relation by cutting away as much noise as possible."
+        },
+        {
+          "id": "cb1:p102:en:s3",
+          "kind": "rendering",
+          "label": "§102 rendering 3",
+          "source_units": [
+            "cb1:p102:de:s3"
+          ],
+          "text": "The understanding that symbolizes thus stands in natural opposition to the sense and genius for language."
+        },
+        {
+          "id": "cb1:p102:en:s4",
+          "kind": "rendering",
+          "label": "§102 rendering 4",
+          "source_units": [
+            "cb1:p102:de:s4"
+          ],
+          "text": "They also accustom the mind to lingering for very different lengths of time in the succession of presentations. This is of first importance in the formation of minds, whether of individuals or of nations."
+        },
+        {
+          "id": "cb1:p102:en:s5",
+          "kind": "rendering",
+          "label": "§102 rendering 5",
+          "source_units": [
+            "cb1:p102:de:s5"
+          ],
+          "text": "Symbolizing leads to absorption in the individual object, whose shell must, as it were, be penetrated to perceive the idea shining through it. The sense of language sweeps the mind along in an irrepressibly lively movement."
+        },
+        {
+          "id": "cb1:p102:en:s6",
+          "kind": "rendering",
+          "label": "§102 rendering 6",
+          "source_units": [
+            "cb1:p102:de:s6"
+          ],
+          "text": "For it follows the fleeting movement of thought and strives towards thought’s infinity."
+        },
+        {
+          "id": "cb1:p102:en:s7",
+          "kind": "rendering",
+          "label": "§102 rendering 7",
+          "source_units": [
+            "cb1:p102:de:s7"
+          ],
+          "text": "Since every word belongs to a series and none fully exhausts its concept, the sense of language passes from one to the next and runs through the gradually unfolding succession of thoughts, leaving behind only the slightest breaks, those whose pauses least disturb the uninterrupted continuity."
+        }
+      ],
+      "source_version": "revision-text-6fd48458-e4cf-5964-b697-31f95ec43ddc",
+      "version_id": "revision-text-f1e3095b-aaca-5f6b-bd15-cb2a15455e08"
+    },
+    {
+      "analysis_id": "cb1:p116:en:layout",
+      "label": "§116",
+      "paragraph_id": "cb1:p116:en:p",
+      "segments": [
+        {
+          "id": "cb1:p116:en:s1",
+          "kind": "rendering",
+          "label": "§116 rendering 1",
+          "source_units": [
+            "cb1:p116:de:s1"
+          ],
+          "text": "Within the vocabulary of a language a further question arises: which kind of objects and concepts predominates in the richness of their expressions? Here too, then, it is important to distinguish them by class."
+        },
+        {
+          "id": "cb1:p116:en:s2",
+          "kind": "rendering",
+          "label": "§116 rendering 2",
+          "source_units": [
+            "cb1:p116:de:s2"
+          ],
+          "text": "For differences naturally arise in this respect from the general level of cultivation of nations, and also from habits, customs and ways of life, which give a greater variety of expressions to one branch of human activity or another, and thus to one class of objects and concepts or another."
+        },
+        {
+          "id": "cb1:p116:en:s3",
+          "kind": "rendering",
+          "label": "§116 rendering 3",
+          "source_units": [
+            "cb1:p116:de:s3"
+          ],
+          "text": "The general study of language must begin with the broadest classes and arrange its classification so as to show how language indicates the concept both to the understanding (§98) and to the ear. This may be called its technique of designation."
+        }
+      ],
+      "source_version": "revision-text-18efebc8-f36c-57f4-b38f-4e83581327ef",
+      "version_id": "revision-text-ca8ac1ab-b4ac-56ad-86f3-5e6515a7bfe0"
+    },
+    {
+      "analysis_id": "cb1:p117:en:layout",
+      "label": "§117",
+      "paragraph_id": "cb1:p117:en:p",
+      "segments": [
+        {
+          "id": "cb1:p117:en:s1",
+          "kind": "rendering",
+          "label": "§117 rendering 1",
+          "source_units": [
+            "cb1:p117:de:s1"
+          ],
+          "text": "Since this requires us to follow language’s own course, and every need for designation has its basis in thinking, all words fall in this respect into those that concern the matter of thinking, its object, and those that concern its form, its activity."
+        },
+        {
+          "id": "cb1:p117:en:s2",
+          "kind": "rendering",
+          "label": "§117 rendering 2",
+          "source_units": [
+            "cb1:p117:de:s2"
+          ],
+          "text": "For thinking needs words of its own to connect, separate and compare concepts, and to handle them according to its characteristic operations."
+        },
+        {
+          "id": "cb1:p117:en:s3",
+          "kind": "rendering",
+          "label": "§117 rendering 3",
+          "source_units": [
+            "cb1:p117:de:s3"
+          ],
+          "text": "These words may be called logical or dialectical in general. Their distinctive feature is that, viewed subjectively, they designate what is produced by an inner act. Viewed objectively, they designate only the connections and relations of concepts and things to one another and to the understanding by which they have been thought, rather than objects or properties of objects."
+        }
+      ],
+      "source_version": "revision-text-f975a555-882d-51de-adf0-276f05eec829",
+      "version_id": "revision-text-a008b668-7a22-5c02-ba75-c235bb0367b0"
+    },
+    {
+      "analysis_id": "cb1:p118:en:layout",
+      "label": "§118",
+      "paragraph_id": "cb1:p118:en:p",
+      "segments": [
+        {
+          "id": "cb1:p118:en:s1",
+          "kind": "rendering",
+          "label": "§118 rendering 1",
+          "source_units": [
+            "cb1:p118:de:s1"
+          ],
+          "text": "The principal division in the matter of thought is naturally between the corporeal and the incorporeal."
+        },
+        {
+          "id": "cb1:p118:en:s2",
+          "kind": "rendering",
+          "label": "§118 rendering 2",
+          "source_units": [
+            "cb1:p118:de:s2"
+          ],
+          "text": "For the technique of designation, however, another division, more fundamental in this respect, must come first, namely the division into words for objects, qualities and actions."
+        },
+        {
+          "id": "cb1:p118:en:s3",
+          "kind": "rendering",
+          "label": "§118 rendering 3",
+          "source_units": [
+            "cb1:p118:de:s3"
+          ],
+          "text": "For objects always stimulate human beings through some salient feature of their quality or movement and thus prompt them to designate those objects chiefly by that feature. Hence words for qualities and movements hover above the others as the highest and most general words in the language."
+        },
+        {
+          "id": "cb1:p118:en:s4",
+          "kind": "rendering",
+          "label": "§118 rendering 4",
+          "source_units": [
+            "cb1:p118:de:s4"
+          ],
+          "text": "General words for relations and connections must also be counted here."
+        },
+        {
+          "id": "cb1:p118:en:s5",
+          "kind": "rendering",
+          "label": "§118 rendering 5",
+          "source_units": [
+            "cb1:p118:de:s5"
+          ],
+          "text": "Strictly speaking, since it is the understanding that relates concepts to one another, these words fall into the class of expressions that designate its activity (§117). Yet insofar as the relations and connections are considered to be present in the objects themselves, the words belong here too."
+        },
+        {
+          "id": "cb1:p118:en:s6",
+          "kind": "rendering",
+          "label": "§118 rendering 6",
+          "source_units": [
+            "cb1:p118:de:s6"
+          ],
+          "text": "One might object at this point that the distinction is merely grammatical."
+        },
+        {
+          "id": "cb1:p118:en:s7",
+          "kind": "rendering",
+          "label": "§118 rendering 7",
+          "source_units": [
+            "cb1:p118:de:s7"
+          ],
+          "text": "In fact, it is both lexical and grammatical in all languages."
+        },
+        {
+          "id": "cb1:p118:en:s8",
+          "kind": "rendering",
+          "label": "§118 rendering 8",
+          "source_units": [
+            "cb1:p118:de:s8"
+          ],
+          "text": "For in every language some words are, by origin and by virtue of their concepts, already nouns, words of the adjective or adverb class, or verbs. They belong to these classes lexically, even without grammatical marks. Grammar can then recast words that belong to one of these three classes into the other two."
+        },
+        {
+          "id": "cb1:p118:en:s9",
+          "kind": "rendering",
+          "label": "§118 rendering 9",
+          "source_units": [
+            "cb1:p118:de:s9"
+          ],
+          "text": "It is particularly important to see that in more than one language verbs that are not original are formed simply by combining an original verb with an equally original noun, purely lexically and without any help from grammar."
+        },
+        {
+          "id": "cb1:p118:en:s10",
+          "kind": "rendering",
+          "label": "§118 rendering 10",
+          "source_units": [
+            "cb1:p118:de:s10"
+          ],
+          "text": "All the more particular divisions follow from these main divisions. I pass over them here, since I am trying to give as brief an outline as possible of the general structure of language."
+        }
+      ],
+      "source_version": "revision-text-2ab8fb13-8ec4-5464-8055-c8cd62867bdb",
+      "version_id": "revision-text-456d31a7-7d65-564b-9af5-4dea5e7bfd1c"
+    },
+    {
+      "analysis_id": "cb1:p131:en:layout",
+      "label": "§131",
+      "paragraph_id": "cb1:p131:en:p",
+      "segments": [
+        {
+          "id": "cb1:p131:en:s1",
+          "kind": "rendering",
+          "label": "§131 rendering 1",
+          "source_units": [
+            "cb1:p131:de:s1"
+          ],
+          "text": "As we have seen with language as a whole and with the structure of words, grammar too is founded on something common to human beings. In particular cases this common element takes different shapes according to the mental capacities and tendencies of peoples and the historical origins of their languages."
+        },
+        {
+          "id": "cb1:p131:en:s2",
+          "kind": "rendering",
+          "label": "§131 rendering 2",
+          "source_units": [
+            "cb1:p131:de:s2"
+          ],
+          "text": "Indeed, the inner lawfulness that governs the whole of language shines forth especially from grammatical structure, the part of language that contains the form of thought and binds it together as a complete whole."
+        },
+        {
+          "id": "cb1:p131:en:s3",
+          "kind": "rendering",
+          "label": "§131 rendering 3",
+          "source_units": [
+            "cb1:p131:de:s3"
+          ],
+          "text": "It would therefore be futile to try to piece together grammar, whether general grammar or the grammar of a particular language, from even the most painstaking search for every word form, unless that universal and eternal organization of language guided the undertaking."
+        },
+        {
+          "id": "cb1:p131:en:s4",
+          "kind": "rendering",
+          "label": "§131 rendering 4",
+          "source_units": [
+            "cb1:p131:de:s4"
+          ],
+          "text": "One can impair insight into grammatical structure from another and far more serious direction, however, by misconstruing the limits of that organization and attempting to impose general laws derived from concepts where investigation can establish only particular laws by historical means."
+        },
+        {
+          "id": "cb1:p131:en:s5",
+          "kind": "rendering",
+          "label": "§131 rendering 5",
+          "source_units": [
+            "cb1:p131:de:s5"
+          ],
+          "text": "The laws supposedly drawn from concepts then generally owe their origin merely to a superficial and incomplete historical induction. This one-sided philosophical procedure is far more detrimental to the study of language than the one-sided historical procedure criticized above, since the latter at least gathers material that can be put to other uses, whereas the former leaves behind only a hollow and empty theory."
+        },
+        {
+          "id": "cb1:p131:en:s6",
+          "kind": "rendering",
+          "label": "§131 rendering 6",
+          "source_units": [
+            "cb1:p131:de:s6"
+          ],
+          "text": "Language surely arises from human beings by an inner necessity. There is nothing accidental or arbitrary in it. A people speaks as it thinks and thinks as it does because it speaks as it does, and its way of thinking and speaking is essentially grounded in the totality of its mental and bodily dispositions and has in turn entered into them."
+        },
+        {
+          "id": "cb1:p131:en:s7",
+          "kind": "rendering",
+          "label": "§131 rendering 7",
+          "source_units": [
+            "cb1:p131:de:s7"
+          ],
+          "text": "Yet languages are grounded in the whole, complete and living individuality of a people, rather than in the abstract, general concept of the human mind and human thought. That individuality can be studied only in its product, language, and never in itself."
+        },
+        {
+          "id": "cb1:p131:en:s8",
+          "kind": "rendering",
+          "label": "§131 rendering 8",
+          "source_units": [
+            "cb1:p131:de:s8"
+          ],
+          "text": "Moreover, languages have an external existence independent of whoever happens to be speaking, and this extends to their grammatical structure."
+        },
+        {
+          "id": "cb1:p131:en:s9",
+          "kind": "rendering",
+          "label": "§131 rendering 9",
+          "source_units": [
+            "cb1:p131:de:s9"
+          ],
+          "text": "Although this structure rests on combinations, rules and relations that seem to vanish with the living thought, grammatical peculiarities as well as words pass from people to people."
+        },
+        {
+          "id": "cb1:p131:en:s10",
+          "kind": "rendering",
+          "label": "§131 rendering 10",
+          "source_units": [
+            "cb1:p131:de:s10"
+          ],
+          "text": "For those relations attach alterations of sound to the words that are to pass into utterance, and these alterations in turn call the relations to mind. Where languages come into contact, even where one merely supplies a considerable number of words to the other, the grammatical structures of the two also influence one another."
+        },
+        {
+          "id": "cb1:p131:en:s11",
+          "kind": "rendering",
+          "label": "§131 rendering 11",
+          "source_units": [
+            "cb1:p131:de:s11"
+          ],
+          "text": "The historical approach alone, therefore, can lead to substantial knowledge of linguistic structure. Yet the grammatical concepts must be correctly defined on philosophical grounds and sharply distinguished from one another, and the truly common laws that govern invariably must be clearly recognized."
+        },
+        {
+          "id": "cb1:p131:en:s12",
+          "kind": "rendering",
+          "label": "§131 rendering 12",
+          "source_units": [
+            "cb1:p131:de:s12"
+          ],
+          "text": "For it is surely a grave error to think it sufficient merely to arrange grammatical material under certain general headings without rigorously defining the concepts, and to suppose that it makes no difference which theory one follows."
+        },
+        {
+          "id": "cb1:p131:en:s13",
+          "kind": "rendering",
+          "label": "§131 rendering 13",
+          "source_units": [
+            "cb1:p131:de:s13"
+          ],
+          "text": "In this way one irretrievably loses insight into the whole of an individual language and into the coherence of its organization, and still more into how several languages are related to one another and into language in general."
+        },
+        {
+          "id": "cb1:p131:en:s14",
+          "kind": "rendering",
+          "label": "§131 rendering 14",
+          "source_units": [
+            "cb1:p131:de:s14"
+          ],
+          "text": "All study of language must always have a philosophical foundation, and at every point, however concrete the case, one must see with perfect clarity how it relates to what is universal and necessary in language."
+        },
+        {
+          "id": "cb1:p131:en:s15",
+          "kind": "rendering",
+          "label": "§131 rendering 15",
+          "source_units": [
+            "cb1:p131:de:s15"
+          ],
+          "text": "One must take care, however, to keep the domains of concepts and facts distinct and resist the attempt to confer universal validity on incomplete investigation by seeking out seemingly philosophical grounds for it."
+        }
+      ],
+      "source_version": "revision-text-dbdaaee8-017a-57af-876d-a9ca40831da5",
+      "version_id": "revision-text-c72ad357-815d-5927-9a97-7d10b5b396f0"
+    },
+    {
+      "analysis_id": "cb1:p136:en:layout",
+      "label": "§136",
+      "paragraph_id": "cb1:p136:en:p",
+      "segments": [
+        {
+          "id": "cb1:p136:en:s1",
+          "kind": "rendering",
+          "label": "§136 rendering 1",
+          "source_units": [
+            "cb1:p136:de:s1"
+          ],
+          "text": "It is difficult to ascertain how a particular grammatical view exists in a people, what it rests on in the mind, and how its deficiency or perfection affects the way people think and feel."
+        },
+        {
+          "id": "cb1:p136:en:s2",
+          "kind": "rendering",
+          "label": "§136 rendering 2",
+          "source_units": [
+            "cb1:p136:de:s2"
+          ],
+          "text": "The design of our philosophical grammar to date, and indeed of all grammar that has so far been treated scientifically, does not really lead to a solution. It treats language far more as a finished and lifeless product of the mind than as an internal, living activity of the mind."
+        },
+        {
+          "id": "cb1:p136:en:s3",
+          "kind": "rendering",
+          "label": "§136 rendering 3",
+          "source_units": [
+            "cb1:p136:de:s3"
+          ],
+          "text": "Yet every deeper understanding of language depends on this point."
+        },
+        {
+          "id": "cb1:p136:en:s4",
+          "kind": "rendering",
+          "label": "§136 rendering 4",
+          "source_units": [
+            "cb1:p136:de:s4"
+          ],
+          "text": "The difficulty lies chiefly in what must be separated here. We must separate form from form, rather than form from matter. The form of thought, equally indispensable to language, must be distinguished from the form peculiar to language itself."
+        },
+        {
+          "id": "cb1:p136:en:s5",
+          "kind": "rendering",
+          "label": "§136 rendering 5",
+          "source_units": [
+            "cb1:p136:de:s5"
+          ],
+          "text": "By *form* we can mean only law, direction and manner of proceeding."
+        },
+        {
+          "id": "cb1:p136:en:s6",
+          "kind": "rendering",
+          "label": "§136 rendering 6",
+          "source_units": [
+            "cb1:p136:de:s6"
+          ],
+          "text": "As celestial bodies follow an orbit and organic forces act in determinate ways, so our thinking and speaking move along tracks that are in part given from the outset and in part established by habit."
+        },
+        {
+          "id": "cb1:p136:en:s7",
+          "kind": "rendering",
+          "label": "§136 rendering 7",
+          "source_units": [
+            "cb1:p136:de:s7"
+          ],
+          "text": "Language completes thinking. At the same time it is a means of putting a thought outside oneself and facing it, both to communicate it to others and to let it act back on the subject."
+        },
+        {
+          "id": "cb1:p136:en:s8",
+          "kind": "rendering",
+          "label": "§136 rendering 8",
+          "source_units": [
+            "cb1:p136:de:s8"
+          ],
+          "text": "Language therefore contains the form of completed thinking. It also contains another form, more peculiar to language itself, which concerns the symbol into which language shapes thought more than the essence of the thought."
+        },
+        {
+          "id": "cb1:p136:en:s9",
+          "kind": "rendering",
+          "label": "§136 rendering 9",
+          "source_units": [
+            "cb1:p136:de:s9"
+          ],
+          "text": "Both lie within the domain of grammar and are inseparable, since language fuses them synthetically into one. Yet the latter must be given its due, for it is all too often overlooked and misconstrued."
+        },
+        {
+          "id": "cb1:p136:en:s10",
+          "kind": "rendering",
+          "label": "§136 rendering 10",
+          "source_units": [
+            "cb1:p136:de:s10"
+          ],
+          "text": "What is pure thinking in language rests on judgement and understanding. What language adds in lending thought a body requires the creative imagination, the same faculty that places a whole world of sounds between human beings and reality."
+        },
+        {
+          "id": "cb1:p136:en:s11",
+          "kind": "rendering",
+          "label": "§136 rendering 11",
+          "source_units": [
+            "cb1:p136:de:s11"
+          ],
+          "text": "Because this faculty can be more or less active and generative, and can leave thought more or less in its nakedness, if the expression may be permitted, we are led to try to separate thought and language, which properly speaking are inseparable."
+        },
+        {
+          "id": "cb1:p136:en:s12",
+          "kind": "rendering",
+          "label": "§136 rendering 12",
+          "source_units": [
+            "cb1:p136:de:s12"
+          ],
+          "text": "Indeed, since language in turn is also a limitation, a condition of finite beings, one tends to picture pure thinking, of which one can form no concept at all, as an immeasurable magnitude. One can then compare with it thinking coloured by language in different ways and to different degrees."
+        },
+        {
+          "id": "cb1:p136:en:s13",
+          "kind": "rendering",
+          "label": "§136 rendering 13",
+          "source_units": [
+            "cb1:p136:de:s13"
+          ],
+          "text": "Grammatical form, with which alone we are concerned here, is the form of a combination, and every combination must strive towards a whole in which the ground of its combination lies."
+        },
+        {
+          "id": "cb1:p136:en:s14",
+          "kind": "rendering",
+          "label": "§136 rendering 14",
+          "source_units": [
+            "cb1:p136:de:s14"
+          ],
+          "text": "Thinking in itself allows wholes to be formed with great freedom and on an almost unlimited scale."
+        },
+        {
+          "id": "cb1:p136:en:s15",
+          "kind": "rendering",
+          "label": "§136 rendering 15",
+          "source_units": [
+            "cb1:p136:de:s15"
+          ],
+          "text": "Grammatical form has more narrowly defined limits. A whole is complete in it when every word in a chain of words depends directly or indirectly on governing words and this dependence conditions comprehension."
+        },
+        {
+          "id": "cb1:p136:en:s16",
+          "kind": "rendering",
+          "label": "§136 rendering 16",
+          "source_units": [
+            "cb1:p136:de:s16"
+          ],
+          "text": "Where dependence on other governing words begins, a new whole begins."
+        },
+        {
+          "id": "cb1:p136:en:s17",
+          "kind": "rendering",
+          "label": "§136 rendering 17",
+          "source_units": [
+            "cb1:p136:de:s17"
+          ],
+          "text": "This is common to both forms present in language. But they differ in the whole towards which each tends. The form of thought tends towards the unity of the sentence, simple or composite. The form of language tends towards the unity of the period."
+        },
+        {
+          "id": "cb1:p136:en:s18",
+          "kind": "rendering",
+          "label": "§136 rendering 18",
+          "source_units": [
+            "cb1:p136:de:s18"
+          ],
+          "text": "In the sentence the principle of unity consists solely in the relations of thought among its parts. In the unity of the period, the relations of language are added to these, with constant regard for intelligibility and what is being stated. This applies both to language as the embodiment of thought in sensible form and to language as a definitely regulated and limited organ."
+        }
+      ],
+      "source_version": "revision-text-52cd7ff6-e2a9-505f-8364-04b1afb88934",
+      "version_id": "revision-text-4dca2d27-8603-5024-a6a1-568c289f3ab6"
+    },
+    {
+      "analysis_id": "cb1:p146:en:layout",
+      "label": "§146",
+      "paragraph_id": "cb1:p146:en:p",
+      "segments": [
+        {
+          "id": "cb1:p146:en:s1",
+          "kind": "rendering",
+          "label": "§146 rendering 1",
+          "source_units": [
+            "disc:p146:de:s1"
+          ],
+          "text": "I cannot, however, be content with this general pronouncement. However subtle the inquiries it may lead to, we must determine exactly what a nation lacks when its language has failed to bring grammatical forms to full development, and where this deficiency is felt most keenly."
+        },
+        {
+          "id": "cb1:p146:en:s2",
+          "kind": "rendering",
+          "label": "§146 rendering 2",
+          "source_units": [
+            "disc:p146:de:s2"
+          ],
+          "text": "Following the course laid out above, we may state this deficiency briefly and precisely. The distinctive form of language, whose concept we have just developed (§§136–141), does not present itself to intuition in a pure and complete way through such a language."
+        },
+        {
+          "id": "cb1:p146:en:s3",
+          "kind": "rendering",
+          "label": "§146 rendering 3",
+          "source_units": [
+            "disc:p146:de:s3"
+          ],
+          "text": "It remains active, of course, since every language has its own way of constructing periods, whose form resides in the mind as a fundamental pattern and enters consciousness in the use of the language."
+        },
+        {
+          "id": "cb1:p146:en:s4",
+          "kind": "rendering",
+          "label": "§146 rendering 4",
+          "source_units": [
+            "disc:p146:de:s4"
+          ],
+          "text": "Yet without genuine grammatical forms in the language itself, this formal pattern is imperfectly separated from the matter and fails to develop all the delicate grammatical ramifications it contains."
+        },
+        {
+          "id": "cb1:p146:en:s5",
+          "kind": "rendering",
+          "label": "§146 rendering 5",
+          "source_units": [
+            "disc:p146:de:s5"
+          ],
+          "text": "For all grammatical form in the mind unfolds only through language as a sensory instrument, and remains undeveloped to the extent that this instrument fails it."
+        },
+        {
+          "id": "cb1:p146:en:s6",
+          "kind": "rendering",
+          "label": "§146 rendering 6",
+          "source_units": [
+            "disc:p146:de:s6"
+          ],
+          "text": "Form consists solely in direction and law, and is therefore nothing without matter that conforms to it."
+        },
+        {
+          "id": "cb1:p146:en:s7",
+          "kind": "rendering",
+          "label": "§146 rendering 7",
+          "source_units": [
+            "disc:p146:de:s7"
+          ],
+          "text": "I am far from attributing to language unconditional sway over the faculty that forms it in the mind, or regarding language as it comes to us from without as the cause of its pattern within."
+        },
+        {
+          "id": "cb1:p146:en:s8",
+          "kind": "rendering",
+          "label": "§146 rendering 8",
+          "source_units": [
+            "disc:p146:de:s8"
+          ],
+          "text": "The whole course of these inquiries shows, however, that although the mind gives language its first impulse and language issues from within, language in its turn continually generates as it is generated, and action and reaction are always joined in it with vigour. Moreover, once formed independently of the individual, language imposes itself on that individual as an alien and external power."
+        },
+        {
+          "id": "cb1:p146:en:s9",
+          "kind": "rendering",
+          "label": "§146 rendering 9",
+          "source_units": [
+            "disc:p146:de:s9"
+          ],
+          "text": "It is undeniable that even the finest gradations of grammatical forms belong to the fundamental pattern of language present in everyone, insofar as a sound philosophical procedure can derive them from the more general laws of thought."
+        },
+        {
+          "id": "cb1:p146:en:s10",
+          "kind": "rendering",
+          "label": "§146 rendering 10",
+          "source_units": [
+            "disc:p146:de:s10"
+          ],
+          "text": "If these gradations are absent from expression and for that very reason do not enter consciousness with equal vividness, part of the inner faculty of language remains undeveloped. This necessarily affects the rest of that faculty in turn, since each member of an organic form depends reciprocally on the others for its particular shape."
+        },
+        {
+          "id": "cb1:p146:en:s11",
+          "kind": "rendering",
+          "label": "§146 rendering 11",
+          "source_units": [
+            "disc:p146:de:s11"
+          ],
+          "text": "The pure form of language, as we saw above (§140), is the properly artistic element in language. It regards even thought itself as matter to be distinguished from it and takes as its own domain only the course of thought’s interweavings as marked by language."
+        },
+        {
+          "id": "cb1:p146:en:s12",
+          "kind": "rendering",
+          "label": "§146 rendering 12",
+          "source_units": [
+            "disc:p146:de:s12"
+          ],
+          "text": "This already brings out more clearly where the less perfect development of linguistic form will be felt most keenly."
+        },
+        {
+          "id": "cb1:p146:en:s13",
+          "kind": "rendering",
+          "label": "§146 rendering 13",
+          "source_units": [
+            "disc:p146:de:s13"
+          ],
+          "text": "Wherever the colour of expression has no essential effect on thought, and clarity and precision in the connection of discourse suffice, apart from the requirements of designating concepts, which are outside our present concern, a shortfall in the development of grammatical forms will cause no significant disturbance. This is so in many practical and scientific matters."
+        },
+        {
+          "id": "cb1:p146:en:s14",
+          "kind": "rendering",
+          "label": "§146 rendering 14",
+          "source_units": [
+            "disc:p146:de:s14"
+          ],
+          "text": "But in all domains that engage the whole person, and in which thought therefore clings closely to language, such as philosophy, poetry and style, a language imperfect in this respect must either leave deficiencies there as well or produce in other ways excellences different from those that are missing."
+        },
+        {
+          "id": "cb1:p146:en:s15",
+          "kind": "rendering",
+          "label": "§146 rendering 15",
+          "source_units": [
+            "disc:p146:de:s15"
+          ],
+          "text": "For poetry and style are art through language and need every resource afforded by its richest, liveliest, and subtlest development."
+        },
+        {
+          "id": "cb1:p146:en:s16",
+          "kind": "rendering",
+          "label": "§146 rendering 16",
+          "source_units": [
+            "disc:p146:de:s16"
+          ],
+          "text": "The whole imaginative faculty directed towards the production of language must lose some of its power wherever the form of language presents itself to intuition less purely, vividly, and variously. In this imaginative faculty lies the power of all poetry and all art of delivery."
+        },
+        {
+          "id": "cb1:p146:en:s17",
+          "kind": "rendering",
+          "label": "§146 rendering 17",
+          "source_units": [
+            "disc:p146:de:s17"
+          ],
+          "text": "In this way language also reaches into the very centre of the individuality of the human mind."
+        },
+        {
+          "id": "cb1:p146:en:s18",
+          "kind": "rendering",
+          "label": "§146 rendering 18",
+          "source_units": [
+            "disc:p146:de:s18"
+          ],
+          "text": "For this individuality rests above all on those aspects of life in which thought, grown most intimately together with language, seems even to depend on it."
+        },
+        {
+          "id": "cb1:p146:en:s19",
+          "kind": "rendering",
+          "label": "§146 rendering 19",
+          "source_units": [
+            "disc:p146:de:s19"
+          ],
+          "text": "In daily life a person can only think, feel, speak, and act with their whole being, which lies entirely open to being shaped by every gradation of language."
+        },
+        {
+          "id": "cb1:p146:en:s20",
+          "kind": "rendering",
+          "label": "§146 rendering 20",
+          "source_units": [
+            "disc:p146:de:s20"
+          ],
+          "text": "A person’s clarity and precision, as well as their liveliness, agility, delicacy and even their degree of mental refinement, depend on language. So they surely also depend on that aspect of language from which a fuller development of the language faculty in general proceeds."
+        }
+      ],
+      "source_version": "grundzuege-146-v1",
+      "version_id": "revision-text-e8f85c5c-701c-5274-b4e3-89095c437606"
+    }
+  ],
+  "tables": {
+    "evidence": [
+      {
+        "id": "EFootnotes.note:reading-anders-9",
+        "source_path": "translations/collation-2017-batch1/notes.json",
+        "source_sha256": "ff4d8c87b3982eeba9a3471a910fe8270129ec815431cc3e1d59887040a7e5ba",
+        "locator": "/notes/0",
+        "excerpt": "The 1906 edition prints *in andre und andere* (‘into other and yet other’). Lindorfer and Trabant (2017: 157) print *anders*, read here as an adverb (‘in other ways’); ‘into something else’ is also possible.",
+        "statement": "Textual status: a reading of the base text corrected or recorded under D053.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; collation batch 1 accepted 2026-12-01"
+      },
+      {
+        "id": "EVocab.note:reading-eine-75",
+        "source_path": "translations/collation-2017-batch1/notes.json",
+        "source_sha256": "ff4d8c87b3982eeba9a3471a910fe8270129ec815431cc3e1d59887040a7e5ba",
+        "locator": "/notes/3",
+        "excerpt": "The 1906 edition prints *keine* (‘no’), which reverses the sense. Techmer (1884: 386) and Lindorfer and Trabant (2017: 206) both read *eine* (‘an’), and the translation follows them.",
+        "statement": "Textual status: a reading of the base text corrected or recorded under D053.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; collation batch 1 accepted 2026-12-01"
+      },
+      {
+        "id": "EVocab.note:reading-versetzungen-78",
+        "source_path": "translations/collation-2017-batch1/notes.json",
+        "source_sha256": "ff4d8c87b3982eeba9a3471a910fe8270129ec815431cc3e1d59887040a7e5ba",
+        "locator": "/notes/4",
+        "excerpt": "Lindorfer and Trabant (2017: 208) print *Vorsetzungen* (‘prefixings’). The 1906 edition and Techmer (1884: 387–388) agree on *Versetzungen* (‘transpositions’), which the translation keeps. Prefixing is already covered earlier in the list by sounds added at the beginning or end.",
+        "statement": "Textual status: a reading of the base text corrected or recorded under D053.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; collation batch 1 accepted 2026-12-01"
+      },
+      {
+        "id": "EVocab.note:reading-ununterbrochen-102",
+        "source_path": "translations/collation-2017-batch1/notes.json",
+        "source_sha256": "ff4d8c87b3982eeba9a3471a910fe8270129ec815431cc3e1d59887040a7e5ba",
+        "locator": "/notes/5",
+        "excerpt": "The 1906 edition prints *unterbrochnen* (‘interrupted’). Techmer (1884: 400, *ununterbrochenen*) and Lindorfer and Trabant (2017: 223, *ununterbrochnen*) read ‘uninterrupted’, and the translation follows them.",
+        "statement": "Textual status: a reading of the base text corrected or recorded under D053.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; collation batch 1 accepted 2026-12-01"
+      },
+      {
+        "id": "EDisc.note:reading-woertern-131",
+        "source_path": "translations/collation-2017-batch1/notes.json",
+        "source_sha256": "ff4d8c87b3982eeba9a3471a910fe8270129ec815431cc3e1d59887040a7e5ba",
+        "locator": "/notes/8",
+        "excerpt": "The 1906 edition prints *Gedanken* (‘thought’). Lindorfer and Trabant (2017: 243) and Stetter (2004: 121, as reported by Lindorfer and Trabant) read *Wörtern*: the single words (*Wörter*) that are to pass into connected utterance (*Worte*). The corresponding sentence in *Von dem grammatischen Baue der Sprachen* also has *den Wörtern* (GS VI: 344).",
+        "statement": "Textual status: a reading of the base text corrected or recorded under D053.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; collation batch 1 accepted 2026-12-01"
+      },
+      {
+        "id": "EDisc.note:reading-vollkommnere-146",
+        "source_path": "translations/collation-2017-batch1/notes.json",
+        "source_sha256": "ff4d8c87b3982eeba9a3471a910fe8270129ec815431cc3e1d59887040a7e5ba",
+        "locator": "/notes/9",
+        "excerpt": "Lindorfer and Trabant (2017: 263) read *unvollkommnere* (‘less perfect’); their apparatus records an abandoned start just before the word. The 1906 edition prints *vollkommnere*, and Stetter (2004: 140) reads it the same way, as Lindorfer and Trabant report. The translation keeps *vollkommnere*, since the sentence names the aspect of language from which a fuller development proceeds.",
+        "statement": "Textual status: a reading of the base text corrected or recorded under D053.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; collation batch 1 accepted 2026-12-01"
+      }
+    ]
+  }
+}

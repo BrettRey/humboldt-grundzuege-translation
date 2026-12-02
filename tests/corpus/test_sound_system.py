@@ -31,6 +31,15 @@ def block_ids():
     return result
 
 
+def lineage(versions, vid):
+    """A version and the versions it revises: a later recorded body revision keeps its record."""
+    chain = [vid]
+    while (versions[vid].get('locator') or '').startswith('body revision of '):
+        vid = versions[vid]['locator'][len('body revision of '):]
+        chain.append(vid)
+    return chain
+
+
 class SoundSystemRecord(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -90,7 +99,7 @@ class SoundSystemRecord(unittest.TestCase):
         for r in self.tables['alignment_member']:
             members.setdefault(r['alignment_id'], set()).add((r['side'], r['unit_id']))
         for p in final['paragraphs']:
-            self.assertEqual(defaults[str(p['number'])]['target_id'], f'en{p["number"]}-revised-v2')
+            self.assertIn(f'en{p["number"]}-revised-v2', lineage(self.versions, defaults[str(p['number'])]['target_id']))
         for sid, m in mapping.items():
             de, en = self.units[m['source_unit']], self.units[m['final_English_unit']]
             self.assertEqual(self.versions[de['version_id']]['body'][de['start']:de['end']], m['source_text'])
