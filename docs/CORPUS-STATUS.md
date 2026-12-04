@@ -37,24 +37,24 @@ These locations come from contents lists, headings, and boundary-page text check
 
 ## Acquired supporting files and file checks
 
-Each link below points to the final inbox file. Identical project copies are in `sources/raw/references/`; their paths and hashes are in the manifest. The twelve PDFs from the earlier collection pass parse successfully, have nonempty Markdown sidecars, and match their project copies. Its ten Archive PDFs and supplied OCR files also match the Archive’s recorded sizes and MD5 checksums.
+The links below open the local project copies in `sources/raw/references/`, except the Nord links, which open the retained inbox pair. The manifest records the project paths and hashes. The twelve PDFs from the earlier collection pass parse successfully, have nonempty Markdown sidecars, and match their project copies. Its ten Archive PDFs and supplied OCR files also match the Archive’s recorded sizes and MD5 checksums.
 
 | Work / scope | PDF | Markdown |
 | --- | --- | --- |
-| Humboldt GS III, 394 PDF pages | [PDF](/Users/brettreynolds/pdf-inbox/humboldt-gs-03.pdf) | [MD](/Users/brettreynolds/pdf-inbox/humboldt-gs-03.md) |
-| Humboldt GS IV, 456 pages | [PDF](/Users/brettreynolds/pdf-inbox/humboldt-gs-04.pdf) | [MD](/Users/brettreynolds/pdf-inbox/humboldt-gs-04.md) |
-| Humboldt GS VI/1, 350 pages | [PDF](/Users/brettreynolds/pdf-inbox/humboldt-gs-06.pdf) | [MD](/Users/brettreynolds/pdf-inbox/humboldt-gs-06.md) |
-| Humboldt GS VI/2, 292 pages | [PDF](/Users/brettreynolds/pdf-inbox/humboldt-gs-06-2.pdf) | [MD](/Users/brettreynolds/pdf-inbox/humboldt-gs-06-2.md) |
-| Humboldt GS VII/1, 366 pages | [PDF](/Users/brettreynolds/pdf-inbox/humboldt-gs-07-1.pdf) | [MD](/Users/brettreynolds/pdf-inbox/humboldt-gs-07-1.md) |
-| Humboldt GS VIII, 286 pages | [PDF](/Users/brettreynolds/pdf-inbox/humboldt-gs-08.pdf) | [MD](/Users/brettreynolds/pdf-inbox/humboldt-gs-08.md) |
-| Bernhardi, *Anfangsgründe der Sprachwissenschaft* (Berlin: Frölich, 1805), 449 pages | [PDF](/Users/brettreynolds/pdf-inbox/bernhardi-1805-anfangsgruende.pdf) | [MD](/Users/brettreynolds/pdf-inbox/bernhardi-1805-anfangsgruende.md) |
-| Abel-Rémusat, *Élémens de la grammaire chinoise* (Paris: Imprimerie royale, 1822), 268 pages | [PDF](/Users/brettreynolds/pdf-inbox/abel-remusat-1822-grammaire-chinoise.pdf) | [MD](/Users/brettreynolds/pdf-inbox/abel-remusat-1822-grammaire-chinoise.md) |
-| F. Schlegel, *Über die Sprache und Weisheit der Indier* (Heidelberg: Mohr und Zimmer, 1808), 351 pages | [PDF](/Users/brettreynolds/pdf-inbox/schlegel-1808-sprache-weisheit-indier.pdf) | [MD](/Users/brettreynolds/pdf-inbox/schlegel-1808-sprache-weisheit-indier.md) |
-| Bopp, *Über das Conjugationssystem der Sanskritsprache…* (Frankfurt, 1816), 369 pages including preface and translations | [PDF](/Users/brettreynolds/pdf-inbox/bopp-1816-conjugationssystem.pdf) | [MD](/Users/brettreynolds/pdf-inbox/bopp-1816-conjugationssystem.md) |
-| Underhill, *Humboldt, Worldview and Language* (2009), 177 pages; existing local book | [PDF](/Users/brettreynolds/pdf-inbox/underhill-2009-humboldt-worldview-language.pdf) | [MD](/Users/brettreynolds/pdf-inbox/underhill-2009-humboldt-worldview-language.md) |
-| Trabant, “The Celebration of Linguistic Diversity…” (2023), complete chapter, printed 308–325; existing local holding | [PDF](/Users/brettreynolds/pdf-inbox/trabant-2023-anthropological-linguistics.pdf) | [MD](/Users/brettreynolds/pdf-inbox/trabant-2023-anthropological-linguistics.md) |
-| Previously acquired: Schleiermacher, *On the Different Methods of Translating*, Bartscht translation, 16 pages | [PDF](/Users/brettreynolds/pdf-inbox/schleiermacher-methods-bartscht.pdf) | [MD](/Users/brettreynolds/pdf-inbox/schleiermacher-methods-bartscht.md) |
-| Previously acquired: Humboldt comparative essay, original publication, printed 239–260 | [PDF](/Users/brettreynolds/pdf-inbox/humboldt-vergleichendes-sprachstudium-1822.pdf) | [MD](/Users/brettreynolds/pdf-inbox/humboldt-vergleichendes-sprachstudium-1822.md) |
+| Humboldt GS III, 394 PDF pages | [PDF](../sources/raw/references/humboldt-gs-03.pdf) | [MD](../sources/raw/references/humboldt-gs-03.md) |
+| Humboldt GS IV, 456 pages | [PDF](../sources/raw/references/humboldt-gs-04.pdf) | [MD](../sources/raw/references/humboldt-gs-04.md) |
+| Humboldt GS VI/1, 350 pages | [PDF](../sources/raw/references/humboldt-gs-06.pdf) | [MD](../sources/raw/references/humboldt-gs-06.md) |
+| Humboldt GS VI/2, 292 pages | [PDF](../sources/raw/references/humboldt-gs-06-2.pdf) | [MD](../sources/raw/references/humboldt-gs-06-2.md) |
+| Humboldt GS VII/1, 366 pages | [PDF](../sources/raw/references/humboldt-gs-07-1.pdf) | [MD](../sources/raw/references/humboldt-gs-07-1.md) |
+| Humboldt GS VIII, 286 pages | [PDF](../sources/raw/references/humboldt-gs-08.pdf) | [MD](../sources/raw/references/humboldt-gs-08.md) |
+| Bernhardi, *Anfangsgründe der Sprachwissenschaft* (Berlin: Frölich, 1805), 449 pages | [PDF](../sources/raw/references/bernhardi-1805-anfangsgruende.pdf) | [MD](../sources/raw/references/bernhardi-1805-anfangsgruende.md) |
+| Abel-Rémusat, *Élémens de la grammaire chinoise* (Paris: Imprimerie royale, 1822), 268 pages | [PDF](../sources/raw/references/abel-remusat-1822-grammaire-chinoise.pdf) | [MD](../sources/raw/references/abel-remusat-1822-grammaire-chinoise.md) |
+| F. Schlegel, *Über die Sprache und Weisheit der Indier* (Heidelberg: Mohr und Zimmer, 1808), 351 pages | [PDF](../sources/raw/references/schlegel-1808-sprache-weisheit-indier.pdf) | [MD](../sources/raw/references/schlegel-1808-sprache-weisheit-indier.md) |
+| Bopp, *Über das Conjugationssystem der Sanskritsprache…* (Frankfurt, 1816), 369 pages including preface and translations | [PDF](../sources/raw/references/bopp-1816-conjugationssystem.pdf) | [MD](../sources/raw/references/bopp-1816-conjugationssystem.md) |
+| Underhill, *Humboldt, Worldview and Language* (2009), 177 pages; existing local book | [PDF](../sources/raw/references/underhill-2009-humboldt-worldview-language.pdf) | [MD](../sources/raw/references/underhill-2009-humboldt-worldview-language.md) |
+| Trabant, “The Celebration of Linguistic Diversity…” (2023), complete chapter, printed 308–325; existing local holding | [PDF](../sources/raw/references/trabant-2023-anthropological-linguistics.pdf) | [MD](../sources/raw/references/trabant-2023-anthropological-linguistics.md) |
+| Previously acquired: Schleiermacher, *On the Different Methods of Translating*, Bartscht translation, 16 pages | [PDF](../sources/raw/references/schleiermacher-methods-bartscht.pdf) | [MD](../sources/raw/references/schleiermacher-methods-bartscht.md) |
+| Previously acquired: Humboldt comparative essay, original publication, printed 239–260 | [PDF](../sources/raw/references/humboldt-vergleichendes-sprachstudium-1822.pdf) | [MD](../sources/raw/references/humboldt-vergleichendes-sprachstudium-1822.md) |
 | Previously acquired: Nord (2006), “Translating as a Purposeful Activity: A Prospective Approach,” 13 pages | [PDF](</Users/brettreynolds/pdf-inbox/nfchoiron,+108-128-2-PB.pdf>) | [MD](</Users/brettreynolds/pdf-inbox/nfchoiron,+108-128-2-PB.md>) |
 
 The comparative essay’s Markdown comes from a separately published Wikisource transcription, not the associated image-only PDF. Nord’s article is not her longer book. The two existing local modern works supplement the requested scholarship; they do not replace missing works.
@@ -64,7 +64,7 @@ The comparative essay’s Markdown comes from a separately published Wikisource 
 - **Manchester (1985), *The Philosophical Foundations of Humboldt’s Linguistic Doctrines*.** The local set contains eighteen unchanged publisher section PDFs. The set includes all front matter, introduction, eight chapters, conclusion, notes, references and indexes: printed i–xii and 1–216. Each file includes an extra publisher cover page.
 - **Drechsel (2024), *Wilhelm von Humboldt and Early American Linguistics*.** The set includes both contents pages, Appendix 2, references and index. Thirty-three listing entries yielded thirty-one byte-distinct PDFs. The canonical thirty-file sequence covers printed i–xviii and 1–346; one additional file repeats Appendix 1 with different footer information and is excluded from that sequence.
 
-The [section index](reference-sections.md) links every final inbox PDF and Markdown file. All forty-nine new pairs and their project copies are verified. Title pages were visually checked; section coverage was checked against contents, boundary text and PDF page counts, rather than a complete visual collation. Eight brief Drechsel paratext files rejected by the normal converter use labelled Poppler extractions; their unchanged PDFs and sidecars completed the normal inbox handoff. Neither book has been fully read.
+The [section index](reference-sections.md) links the local project copies of all forty-nine PDF and Markdown pairs. All forty-nine new pairs and their project copies are verified. Title pages were visually checked; section coverage was checked against contents, boundary text and PDF page counts, rather than a complete visual collation. Eight brief Drechsel paratext files rejected by the normal converter use labelled Poppler extractions; their unchanged PDFs and sidecars completed the normal inbox handoff. Neither book has been fully read.
 
 ## Outstanding full texts and observed limits
 
