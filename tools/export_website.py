@@ -148,6 +148,42 @@ def reading_key(note):
     return (int(m.group(1)), int(m.group(2))) if m else None
 
 
+def passage_order(label):
+    match = re.match(r'(\d+)(.*)', label)
+    return (int(match[1]), match[2])
+
+
+def passage_list(labels):
+    """'passage 20', 'passages 20 and 22', 'passages 16–18, 20 and 22'."""
+    runs = []
+    for label in sorted(labels, key=passage_order):
+        if runs and label.isdigit() and runs[-1][-1].isdigit() and int(label) == int(runs[-1][-1]) + 1:
+            runs[-1].append(label)
+        else:
+            runs.append([label])
+    # Only runs of three or more become ranges; a pair is listed as two passages.
+    items = [x for r in runs for x in ([r[0] + '–' + r[-1]] if len(r) > 2 else r)]
+    if len(items) == 1:
+        return ('passages ' if '–' in items[0] else 'passage ') + items[0]
+    return 'passages ' + ', '.join(items[:-1]) + ' and ' + items[-1]
+
+
+def manuscript_notice_text(labels):
+    # D056: scoped to the passages revised so far; the full-section wording under D055
+    # replaces it once passages 16–55 are done.
+    if not labels:
+        return ''
+    return ('In ' + passage_list(labels)
+            + ' the English follows Humboldt’s manuscript as he last revised it, as Lindorfer and Trabant (2017) print it.'
+            + ' The German beside it is the 1906 edition, edited by Albert Leitzmann, which does not always print his revisions.'
+            + ' Notes mark where the English departs in substance from the German shown.')
+
+
+def manuscript_notice(labels):
+    text = manuscript_notice_text(labels)
+    return '<aside class="source-notice"><p>' + escape(text) + '</p></aside>' if text else ''
+
+
 def model():
     from humboldt.ingest import load
     tables, _ = load(ROOT)
@@ -170,9 +206,13 @@ def model():
         else:
             paragraphs = final['paragraphs']
         updates = spec.get('reading_update') or []
+        manuscript = set()
         for path in [updates] if isinstance(updates, str) else updates:
             # Later updates layer over earlier ones; an update may also add new notes.
             update = read(ROOT / path).get(spec['folder']) or read(ROOT / path).get(spec['annotations']) or {}
+            if update.get('basis') == 'last manuscript revision':
+                # D055/D056: these passages follow Humboldt's last revision, not the German shown.
+                manuscript.update(update.get('paragraphs', {}))
             paragraphs = [update.get('paragraphs', {}).get(str(p['number']), p) for p in paragraphs]
             update_notes = dict(update.get('notes', {}))
             for folder_notes in (read(ROOT / path).get(spec['annotations'], {}).get('notes', {}),):
@@ -200,7 +240,7 @@ def model():
             g['text'] = annotation_text(evidence[spec['prefix'] + 'guide:' + g['id']], typography)
         review = ROOT / 'translations' / spec['review'] / 'review.json'
         reviewed = review.exists() and read(review).get('completed', False)
-        result = dict(spec, reviewed=reviewed, status='English-reading review completed' if reviewed else 'English-reading review pending', notes=selected, guides=guides, paragraphs=[], source=source, headings=[])
+        result = dict(spec, reviewed=reviewed, status='English-reading review completed' if reviewed else 'English-reading review pending', notes=selected, guides=guides, paragraphs=[], source=source, headings=[], manuscript_passages=sorted(manuscript, key=passage_order))
         for p in paragraphs:
             label = str(p['number'])
             default = dict(target_id=final['id'], source_id=source['id']) if spec.get('sample') else defaults[label]
@@ -332,6 +372,7 @@ def section_page(section, sections):
 <div class="reader-controls"><button type="button" id="parallel-toggle" aria-pressed="false" hidden>Show parallel German</button><a href="#terminology">Terminology</a><a href="#notes">Notes</a><a href="reading.md" download>Markdown</a><button type="button" id="print-reading" hidden>Print</button></div>'''
     if slug == 'introduction':
         intro += '<aside class="source-notice"><p>Humboldt struck through the first seven passages in the manuscript (Lindorfer and Trabant 2017: 2, 98–99). After the deletion, the text begins with the general argument of passage 8. This reading keeps passages 1–7 as printed in the 1906 edition on which the translation is based. The deletion does not extend to later passages.</p></aside>'
+    intro += manuscript_notice(section.get('manuscript_passages', []))
     intro += '<p class="reading-help meta">Open a note number to read it nearby. Each passage also has its German text, source-page link and permanent reference. Historical judgments about peoples and languages remain Humboldt’s.</p>'
     parts = ['<main id="main">', intro, '<div id="reading">']
     for p in section['paragraphs']:
@@ -414,6 +455,8 @@ def index_page():
 
 def download(section):
     lines = ['# ' + section['title'], '', 'Wilhelm von Humboldt · developing English translation', '', section['status'] + '; German fidelity remains provisional.', '', 'Edition snapshot: ' + SOURCE_COMMIT, '', 'Source: GS V, Leitzmann 1906. ' + REPO, '']
+    if notice := manuscript_notice_text(section.get('manuscript_passages', [])):
+        lines += [notice, '']
     title_notes = [n for n in section['notes'] if n.get('display_at') == 'work_title']
     if title_notes:
         lines += ['Outlines of the General Type of Language' + ''.join('[^' + n['id'] + ']' for n in title_notes), '']

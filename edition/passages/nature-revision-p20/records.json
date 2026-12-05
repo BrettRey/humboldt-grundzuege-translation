@@ -1,0 +1,106 @@
+{
+  "format": "humboldt.passage",
+  "schema_version": 1,
+  "id": "nature-revision-p20",
+  "requires_versions": [
+    "revision-text-22820226-8158-5851-95fb-4d97e6bada27"
+  ],
+  "layouts": [
+    {
+      "analysis_id": "nature-revision-p20:p20:en:layout",
+      "label": "§20",
+      "paragraph_id": "nature-revision-p20:p20:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-p20:p20:en:s1",
+          "kind": "rendering",
+          "label": "§20 rendering 1",
+          "source_units": [
+            "p20:de:s1"
+          ],
+          "text": "Language is the formative organ of thought."
+        },
+        {
+          "id": "nature-revision-p20:p20:en:s2",
+          "kind": "rendering",
+          "label": "§20 rendering 2",
+          "source_units": [
+            "p20:de:s2"
+          ],
+          "text": "Intellectual activity, wholly mental, wholly inward, and passing, in a sense, without a trace, becomes external and perceptible to the senses through sound in discourse, and receives a lasting body through writing."
+        },
+        {
+          "id": "nature-revision-p20:p20:en:s3",
+          "kind": "rendering",
+          "label": "§20 rendering 3",
+          "source_units": [
+            "p20:de:s3"
+          ],
+          "text": "What is produced in this way is the spoken and the recorded, of every kind; language, however, is the totality of the sounds brought forth, and to be brought forth, through intellectual activity by this means, and of the combinations and transformations of these sounds that are possible according to laws, analogies, and habits (which arise, in turn, from the nature of intellectual activity and of the system of sound corresponding to it), as these sounds, combinations, and transformations are contained in the whole of everything spoken or recorded."
+        },
+        {
+          "id": "nature-revision-p20:p20:en:s4",
+          "kind": "rendering",
+          "label": "§20 rendering 4",
+          "source_units": [
+            "p20:de:s4"
+          ],
+          "text": "Intellectual activity and language are therefore one and inseparable; we cannot even regard the former simply as what produces and the latter as what is produced."
+        },
+        {
+          "id": "nature-revision-p20:p20:en:s5",
+          "kind": "rendering",
+          "label": "§20 rendering 5",
+          "source_units": [
+            "p20:de:s5"
+          ],
+          "text": "For although what is spoken on any occasion is certainly a product of the mind, it belongs to a language already in existence, and is therefore determined not only by the mind's activity but also by the sounds and laws of that language; and, immediately passing back into language in general, it in turn acts back upon the mind, determining it."
+        },
+        {
+          "id": "nature-revision-p20:p20:en:s6",
+          "kind": "rendering",
+          "label": "§20 rendering 6",
+          "source_units": [
+            "p20:de:s6"
+          ],
+          "text": "Intellectual activity is bound by the necessity of entering into a connection with sound; otherwise thinking cannot attain distinctness, nor can a representation become a concept."
+        },
+        {
+          "id": "nature-revision-p20:p20:en:s7",
+          "kind": "rendering",
+          "label": "§20 rendering 7",
+          "source_units": [
+            "p20:de:s7"
+          ],
+          "text": "This activity produces sound by a free decision and shapes it through its power, for sound becomes articulated sound through being permeated by it; but the first articulated sound (if it were possible to conceive a beginning of all language) establishes a domain of such sounds that independently acts back upon the activity, determining and limiting it."
+        }
+      ],
+      "source_version": "grundzuege-020-v1",
+      "version_id": "revision-text-22820226-8158-5851-95fb-4d97e6bada27"
+    }
+  ],
+  "tables": {
+    "evidence": [
+      {
+        "id": "ENature.note:reading-revision-20",
+        "source_path": "translations/nature-revision-p20/notes.json",
+        "source_sha256": "55ee961d52e8c308892038be8f790b6f9145340dccd94aae6b25bc9f634bb439",
+        "locator": "/notes/0",
+        "excerpt": "Humboldt struck out a longer first sentence here and wrote this one in its place. The 1906 edition prints the struck sentence: ‘For it has already been demonstrated elsewhere, and may well be taken as undisputed, that language is not merely the designation of thought shaped independently of it, but is itself the formative organ of thought.’ Its ‘elsewhere’ probably refers to his first lecture to the Berlin Academy (GS IV: 21), and he used the revised sentence again in the introduction to the Kawi work (GS VII: 53). Sources: Lindorfer and Trabant (2017: 162, notes c and d; 163, note d).",
+        "statement": "Textual status: Humboldt’s last revision followed under D055.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-p20 accepted"
+      },
+      {
+        "id": "ENature.note:reading-definition-20",
+        "source_path": "translations/nature-revision-p20/notes.json",
+        "source_sha256": "55ee961d52e8c308892038be8f790b6f9145340dccd94aae6b25bc9f634bb439",
+        "locator": "/notes/1",
+        "excerpt": "The 1906 edition prints this sentence with Humboldt’s struck and revised wording mixed, and without his added ‘analogies and habits’ (Lindorfer and Trabant 2017: 162; 163, note d). The English follows the revised wording. It speaks of sounds brought forth and to be brought forth, instead of the sounds that ‘the particular intellectual activity to which it belongs’ can produce, and it adds the closing clause.",
+        "statement": "Textual status: Humboldt’s last revision followed under D055.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-p20 accepted"
+      }
+    ]
+  }
+}

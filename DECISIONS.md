@@ -1,5 +1,5 @@
 # Project decisions
-<!-- SUMMARY: D001 selects the 1906 printed text as provisional base; D050–D051 govern use of the 2017 critical edition and confirm the §§1–7 deletion · status: active editorial policy · updated: 2026-12-01 -->
+<!-- SUMMARY: D001 selects the 1906 printed text as provisional base; D050–D057 govern use of the 2017 critical edition, the §§1–7 deletion, collation batch 1, the §§16–55 manuscript revision (§20 applied) and the decision not to order manuscript images · status: active editorial policy · updated: 2026-12-04 -->
 
 ## D001 — Printed base for the provisional translation (14 November 2026)
 
@@ -418,3 +418,34 @@ The dataset `collation-2017-batch1` declares sentence layouts for the new versio
 **Changed after Brett's review:**
 - Four German-only readings that change neither sense nor English are not put into the public German (§3 *eindringender*, §135 *in welches*, §144 *als Zeichen*, §146 *Betrachtung*). This keeps within D050's limit on 2017 text; they are recorded privately.
 - The §9 reading is given in a new note (`reading-anders-9`) instead of in a revision of the existing note. The existing note remains true of the revised English, and leaving it unrevised keeps the annotated selection's English and notes consistent.
+
+## D055 — §§16–55 follow the manuscript's last revision
+
+Brett decided on 2–3 December 2026 that the English of §§16–55 will follow the manuscript in its last revised state, as Lindorfer and Trabant (2017) print it, instead of the wording Leitzmann printed.
+
+**The textual situation.** According to the 2017 editors (2017: 139–140), Leitzmann printed Humboldt's first version from about §21 to §42 and mostly followed the revisions from §43. They take him to have read the reworded sentences, often at the beginnings of paragraphs, as reworkings for the later treatise *Über die Verschiedenheiten des menschlichen Sprachbaues*. Many of §§19–51 were in fact marked for transfer into that work. The 2017 edition prints the manuscript's last state, and some revisions clearly serve the *Grundzüge* itself; for example, the revision of §16 introduces the title term *Typus*.
+
+**Scope.** A sentence-level comparison flags 118 of the 277 sentences in §§16–55. Eighteen of these differ only in form (spelling, the abbreviation *u.*, words divided differently) and keep their English. That leaves 100 sentences in 28 passages needing new English (about 4,100 words of German): 92 reworded and 8 that Humboldt deleted without replacement.
+
+**Rules for the work.**
+- Only changed sentences are retranslated; reviewed English is kept elsewhere.
+- Because the revised German exists only in the 2017 edition, D050 keeps it out of the public text. The German panel continues to show the 1906 wording, with a notice that the English follows the manuscript's last revision and that Leitzmann printed the earlier wording.
+- The work follows the section method (candidates, synthesis, two audits, review), with §20 as the pilot.
+
+## D056 — §20 revised from the manuscript (pilot applied)
+
+Brett returned the §20 review on 3 December 2026 with one comment: "make it so. For sentence 3, I think it's fine as is." Every edit was accepted as sent. Sentence 3 keeps "brought forth"; sentence 7 opens "This activity". For the rest of §§16–55, a note is added only where a reader comparing the English with the 1906 German shown beside it would be misled about what Humboldt says.
+
+**What changed.**
+- New English for §20 (a revision of `en20-revised-v2`): sentences 1, 3, and 7 follow the manuscript's last revision. Sentence 5, whose German Humboldt didn't revise, now has "language in general" where it had "language as a whole". Sentences 2, 4, and 6 are unchanged.
+- Two new translator's notes, on sentence 1 (Humboldt's replacement of the opening sentence) and sentence 3 (the 1906 print mixes his struck and revised wording). The note on sentence 7 (`nature-establishment`) is rewritten: the 1906 print lacks the subject "the first articulated sound".
+- Missing spaces before passage numbers corrected in 15 notes and guides of the section ("in16–20" becomes "in 16–20"; one guide now reads "the earlier English of passage 147"). The faults date from the 16 November run.
+- Changed after Brett saw the batch: a wider scan found six more missing spaces. Two notes (`nature-articulation-senses`, `nature-latitude`) were added and three guides (`nature-individuality`, `nature-object`, `nature-view-world`) were extended. All six are the same mechanical correction.
+
+**Records.** The reader takes §20 from the dataset `edition/passages/nature-revision-p20` and the reading update `translations/nature-revision-p20`, and §20's reading default points at the new English. The section's stored reading (`translations/nature-language/reading.md`) stays as recorded on 17 November, because its record fingerprints it and it is the text Brett reviewed. The section test now checks it against the notes as they stood then. Two typography rules for `nature-view-world` were updated to the corrected spacing.
+
+**Notice.** §20 will go live with a notice limited to the passages revised so far. Offered that or holding §20 back, Brett replied "go ahead" to the recommended notice (3 December 2026). It reads: "In passage 20 the English follows Humboldt’s manuscript as he last revised it, as Lindorfer and Trabant (2017) print it. The German beside it is the 1906 edition, edited by Albert Leitzmann, which does not always print his revisions. Notes mark where the English departs in substance from the German shown." The exporter builds the passage list from reading updates marked `basis: last manuscript revision`, so it widens as passages are added. The section's Markdown download carries the same notice. The full-section wording accepted under D055 replaces it when §§16–55 are done. Nothing is published.
+
+## D057 — No manuscript images for §§77, 78 and 146
+
+On 4 December 2026 Brett decided not to order images of the manuscript pages that D053 named for the three split readings ("not worth it"). The Staatsbibliothek had offered the five pages concerned (Coll. ling. fol. 146, Mappe 7, fol. 288r–v and 322v–323v), which are not yet digitized, for a fee. The 1906 readings at §§77, 78 and 146 stand under D053's override, where two witnesses agree against 2017, and are no longer awaiting the manuscript. The notes at §§78 and 146 give the reasons for keeping them. If images become available without an order, for instance through the library's own digitization, the three readings can be checked then.

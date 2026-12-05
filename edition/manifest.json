@@ -87,6 +87,10 @@
     {
       "path": "passages/collation-2017-batch1/records.json",
       "sha256": "702ff5f2cc3bc772ff1def657d927fcf01b8c20eea4095bcd45ad94227806c0a"
+    },
+    {
+      "path": "passages/nature-revision-p20/records.json",
+      "sha256": "8ad04c366115ee93849e5883667e65996dbc6d6b47cc198ea9d9310909863728"
     }
   ],
   "format": "humboldt.edition",
@@ -190,7 +194,7 @@
     {
       "section": "20",
       "source_id": "grundzuege-020-v1",
-      "target_id": "en20-revised-v2"
+      "target_id": "revision-text-22820226-8158-5851-95fb-4d97e6bada27"
     },
     {
       "section": "21",

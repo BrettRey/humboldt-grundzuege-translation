@@ -1,0 +1,75 @@
+{
+  "format": "humboldt.reader_notes",
+  "version": "nature-revision-p20",
+  "notes": [
+    {
+      "id": "reading-revision-20",
+      "text": "Humboldt struck out a longer first sentence here and wrote this one in its place. The 1906 edition prints the struck sentence: ‘For it has already been demonstrated elsewhere, and may well be taken as undisputed, that language is not merely the designation of thought shaped independently of it, but is itself the formative organ of thought.’ Its ‘elsewhere’ probably refers to his first lecture to the Berlin Academy (GS IV: 21), and he used the revised sentence again in the introduction to the Kawi work (GS VII: 53). Sources: Lindorfer and Trabant (2017: 162, notes c and d; 163, note d).",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: Humboldt’s last revision followed under D055.",
+      "status": "provisional; accepted in review nature-revision-p20",
+      "source_id": "p20:s1",
+      "source_ids": [
+        "p20:s1"
+      ],
+      "source_unit": "p20:de:s1",
+      "target_unit": "nature-revision-p20:p20:en:s1",
+      "source_version": "grundzuege-020-v1",
+      "target_version": "revision-text-22820226-8158-5851-95fb-4d97e6bada27",
+      "source_body_sha256": "dce091628c15bc82762d7dc630ec9ac5066b2f64b5e85a1096b0d7e5c61d737c",
+      "target_body_sha256": "dfb8bdcbb9732cf03e2beb1c69ce06c955a5d0755863e3c945325c707a7bf7a4",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 43
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "reading-definition-20",
+      "text": "The 1906 edition prints this sentence with Humboldt’s struck and revised wording mixed, and without his added ‘analogies and habits’ (Lindorfer and Trabant 2017: 162; 163, note d). The English follows the revised wording. It speaks of sounds brought forth and to be brought forth, instead of the sounds that ‘the particular intellectual activity to which it belongs’ can produce, and it adds the closing clause.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: Humboldt’s last revision followed under D055.",
+      "status": "provisional; accepted in review nature-revision-p20",
+      "source_id": "p20:s3",
+      "source_ids": [
+        "p20:s3"
+      ],
+      "source_unit": "p20:de:s3",
+      "target_unit": "nature-revision-p20:p20:en:s3",
+      "source_version": "grundzuege-020-v1",
+      "target_version": "revision-text-22820226-8158-5851-95fb-4d97e6bada27",
+      "source_body_sha256": "dce091628c15bc82762d7dc630ec9ac5066b2f64b5e85a1096b0d7e5c61d737c",
+      "target_body_sha256": "dfb8bdcbb9732cf03e2beb1c69ce06c955a5d0755863e3c945325c707a7bf7a4",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 553
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "nature-establishment",
+      "source_id": "p20:s7",
+      "source_ids": [
+        "p20:s7"
+      ],
+      "text": "The 1906 edition lacks the words ‘but the first articulated sound’, which stand in the manuscript, so its clause has no expressed subject (Lindorfer and Trabant 2017: 163, note d). The conditional qualifies the idea of a first articulated sound: Humboldt does not assert that language had such a beginning.",
+      "reason": "Disclose the ambiguous agent and scope of the hypothetical beginning.",
+      "evidence": [],
+      "attribution": "Trans.",
+      "status": "provisional; accepted in review nature-revision-p20",
+      "source_unit": "p20:de:s7",
+      "target_unit": "nature-revision-p20:p20:en:s7",
+      "source_version": "grundzuege-020-v1",
+      "target_version": "revision-text-22820226-8158-5851-95fb-4d97e6bada27",
+      "source_body_sha256": "dce091628c15bc82762d7dc630ec9ac5066b2f64b5e85a1096b0d7e5c61d737c",
+      "target_body_sha256": "dfb8bdcbb9732cf03e2beb1c69ce06c955a5d0755863e3c945325c707a7bf7a4",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 354
+      },
+      "authorship": "translator"
+    }
+  ]
+}

@@ -49,6 +49,25 @@ class WebsiteTypography(unittest.TestCase):
                 module.annotation_text(dict(note, excerpt=changed), edits)
 
 
+class ManuscriptNotice(unittest.TestCase):
+    """The Nature-of-language notice names exactly the passages revised from the manuscript."""
+
+    def test_passage_lists(self):
+        cases = {('20',): 'passage 20', ('21', '20'): 'passages 20 and 21', ('20', '22'): 'passages 20 and 22',
+                 ('16', '17', '18', '20', '22'): 'passages 16–18, 20 and 22', ('16', '17', '20'): 'passages 16, 17 and 20',
+                 ('16', '20', '21'): 'passages 16, 20 and 21', ('20', '21', '23', '24'): 'passages 20, 21, 23 and 24',
+                 ('16', '17', '18', '20', '21'): 'passages 16–18, 20 and 21',
+                 tuple(str(n) for n in range(16, 56)): 'passages 16–55'}
+        for labels, expected in cases.items():
+            self.assertEqual(module.passage_list(labels), expected)
+
+    def test_notice_only_when_passages_are_revised(self):
+        self.assertEqual(module.manuscript_notice([]), '')
+        notice = module.manuscript_notice(['20'])
+        self.assertIn('In passage 20 the English follows Humboldt’s manuscript', notice)
+        self.assertIn('Lindorfer and Trabant (2017)', notice)
+
+
 if __name__ == '__main__':
     unittest.main()
 
