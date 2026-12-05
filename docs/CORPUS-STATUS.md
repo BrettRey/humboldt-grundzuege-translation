@@ -1,7 +1,7 @@
 # Source corpus status
 <!-- SUMMARY: Acquisition inventory and access gaps retained; 2017 critical edition, Techmer 1884 and Steinthal 1883 acquired 1 Dec; translation not yet collated against them · status: corpus incomplete, preparation complete within defined scope · updated: 2026-12-01 -->
 
-Updated 15 November 2026 (Toronto). **The acquisition inventory remains incomplete; the defined terminology preparation is complete.** The earlier collection pass added twelve PDF/Markdown pairs to the three already held. After Brett completed U of T login, Manchester (1985) and Drechsel (2024) were also acquired as complete publisher section sets. There are now seventeen reference acquisition entries containing sixty-four supporting PDF/Markdown pairs, alongside the main GS V source.
+Updated 15 November 2026 (Toronto). **The acquisition inventory remains incomplete; the defined terminology preparation is complete.** The earlier collection pass added twelve PDF/Markdown pairs to the three already held. Complete publisher section sets of Manchester (1985) and Drechsel (2024) were also verified. There are now seventeen reference acquisition entries containing sixty-four supporting PDF/Markdown pairs, alongside the main GS V source.
 
 The [manifest](../sources/manifest.json) records provenance, absolute inbox paths, project paths, SHA-256 hashes, and item-specific access checks. Raw files are ignored by Git. Acquisition, reading, and passage verification are separate. Selected primary and secondary passages have now been read and used as controls; the surrounding volumes have **not** all been read, and this work does not certify the translation. Archive OCR and automatic text extraction remain uncorrected. The [reading ledger](preparation/reading-ledger.md) records actual spans and verification levels.
 
@@ -59,10 +59,10 @@ Each link below points to the final inbox file. Identical project copies are in 
 
 The comparative essay’s Markdown comes from a separately published Wikisource transcription, not the associated image-only PDF. Nord’s article is not her longer book. The two existing local modern works supplement the requested scholarship; they do not replace missing works.
 
-## Modern books acquired after login
+## Modern books held
 
-- **Manchester (1985), *The Philosophical Foundations of Humboldt’s Linguistic Doctrines*.** U of T licensed access through De Gruyter supplied eighteen unchanged section PDFs. The set includes all front matter, introduction, eight chapters, conclusion, notes, references and indexes: printed i–xii and 1–216. Each file includes an extra publisher cover page.
-- **Drechsel (2024), *Wilhelm von Humboldt and Early American Linguistics*.** Cambridge confirmed digital access. Both contents pages were downloaded, including Appendix 2, references and index. Thirty-three listing entries yielded thirty-one byte-distinct PDFs. The canonical thirty-file sequence covers printed i–xviii and 1–346; one additional file repeats Appendix 1 with different footer information and is excluded from that sequence.
+- **Manchester (1985), *The Philosophical Foundations of Humboldt’s Linguistic Doctrines*.** The local set contains eighteen unchanged publisher section PDFs. The set includes all front matter, introduction, eight chapters, conclusion, notes, references and indexes: printed i–xii and 1–216. Each file includes an extra publisher cover page.
+- **Drechsel (2024), *Wilhelm von Humboldt and Early American Linguistics*.** The set includes both contents pages, Appendix 2, references and index. Thirty-three listing entries yielded thirty-one byte-distinct PDFs. The canonical thirty-file sequence covers printed i–xviii and 1–346; one additional file repeats Appendix 1 with different footer information and is excluded from that sequence.
 
 The [section index](reference-sections.md) links every final inbox PDF and Markdown file. All forty-nine new pairs and their project copies are verified. Title pages were visually checked; section coverage was checked against contents, boundary text and PDF page counts, rather than a complete visual collation. Eight brief Drechsel paratext files rejected by the normal converter use labelled Poppler extractions; their unchanged PDFs and sidecars completed the normal inbox handoff. Neither book has been fully read.
 
@@ -72,9 +72,9 @@ These are the five full texts not obtained in the recorded acquisition passes. T
 
 | Work | Observed state / next route |
 | --- | --- |
-| Lindorfer/Trabant critical edition (2017), *Von den Sprachen Amerikas zum allgemeinen Typus der Sprache* | [Brill](https://brill.com/edcollbook/title/52943) remained restricted after the earlier U of T login; only a two-page chapter preview was exposed. U of T located a print series record. Humber exact-title and ebook-ISBN searches returned no record during its announced maintenance outage. Full edition not obtained. **Obtained 1 December 2026:** after Brett signed in through the U of T library proxy, Brill showed Full Access and the whole-book PDF (310 pages) was downloaded. |
-| Lindorfer (2018), “Geht Humboldts Sprachphilosophie auch im Fragment…?” | Exact chapter: printed 151–162, DOI [10.30965/9783846763445_011](https://doi.org/10.30965/9783846763445_011). U of T print ISBN and chapter DOI found no record; title query found book reviews. The [book contents](https://toc.library.ethz.ch/objects/pdf03/z01_978-3-7705-6344-9_01.pdf) verifies the chapter location. The author-hosted lead failed to load; no full text obtained. **Obtained 1 December 2026** through the U of T proxy (Brill Full Access). |
-| Di Cesare (1996), “‘Innere Sprachform’…” | *Historiographia Linguistica* 23(3):321–346, DOI [10.1075/hl.23.3.05dic](https://benjamins.com/catalog/hl.23.3.05dic). Two distinct U of T article records resolved to Downsview print holdings and Scan and Deliver. Publisher PDF requires authorization. No scan request submitted. Rechecked 1 December 2026 through the proxy while signed in: there's still no PDF link, so print only. |
+| Lindorfer/Trabant critical edition (2017), *Von den Sprachen Amerikas zum allgemeinen Typus der Sprache* | [Brill](https://brill.com/edcollbook/title/52943) initially displayed a two-page chapter preview. **Held since 1 December 2026:** complete 310-page PDF. |
+| Lindorfer (2018), “Geht Humboldts Sprachphilosophie auch im Fragment…?” | Exact chapter: printed 151–162, DOI [10.30965/9783846763445_011](https://doi.org/10.30965/9783846763445_011). The [book contents](https://toc.library.ethz.ch/objects/pdf03/z01_978-3-7705-6344-9_01.pdf) verifies the chapter location. The author-hosted lead failed to load; no full text obtained. **Obtained 1 December 2026**. |
+| Di Cesare (1996), “‘Innere Sprachform’…” | *Historiographia Linguistica* 23(3):321–346, DOI [10.1075/hl.23.3.05dic](https://benjamins.com/catalog/hl.23.3.05dic). Two distinct U of T article records resolved to Downsview print holdings and Scan and Deliver. Publisher PDF requires authorization. No scan request submitted. The 1 December 2026 check still located print holdings only. |
 | Berman (1999), *La traduction et la lettre…* | U of T ISBN 9782020380560 locates Robarts print copy, P306.2 .B47 1999. Record offers pickup and chapter Scan and Deliver; no online provider displayed. No request submitted. |
 | Heath translation, *On Language*, Losonsky ed. (1999) | U of T paperback ISBN 9780521667722 locates print holdings, P103 .H8513 1999. Publisher metadata verifies this edition, but no complete English text was obtained. Other ebook routes remain unexhausted. |
 
@@ -82,7 +82,7 @@ These observations do not prove that every legitimate access route is unavailabl
 
 ## Acquired 1 December 2026
 
-Brett asked for sources that would strengthen the edition. Four items were added; provenance and hashes are in the [manifest](../sources/manifest.json) under `reference_acquisitions`. None has been collated or fully read.
+Brett asked for sources that would strengthen the edition. Four items were added. Source identities and hashes are in the [manifest](../sources/manifest.json) under `reference_acquisitions`. None has been collated or fully read.
 
 | Item | What it offers | Limit |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ Brett asked for sources that would strengthen the edition. Four items were added
 
 The inbox Markdown for the 1884 excerpt loses umlauts. Use `techmer-1884-humboldt-grundzuege-wortvorrath-383-411-archive-ocr.txt` for reading and any collation.
 
-**Later the same day, after Brett signed in through the U of T proxy.** Recorded in the manifest:
+**Also held by 1 December 2026.** The manifest records these items:
 - The 2017 critical edition (whole book) and Lindorfer (2018), both licensed and so private.
 - Borsche (1986) and Coseriu’s Humboldt lectures (WS 1988/89), both open access.
 - Two Roscher chapters (1.1 and 2.3), downloaded by Brett.
@@ -105,9 +105,9 @@ The 2017 edition locates the manuscript in Coll. ling. fol. 146, Mappe 7, Bl. 25
 Brett then retrieved Roscher chapters 2.0, 2.1 and 2.2 (2.2 is the *Grundzüge* chapter) and Joseph (2017), [doi:10.1093/fmls/cqw080](https://doi.org/10.1093/fmls/cqw080). All are recorded in the manifest.
 
 **Still outstanding.**
-- Di Cesare (1996): print only, even through the proxy.
-- Mueller-Vollmer (1993): Brill shows no Full Access through U of T. The 2017 edition cites its entry for the manuscript.
-- The Heath translation: not found on Cambridge Core through the proxy; U of T holds print.
+- Di Cesare (1996): print only in the holdings checked.
+- Mueller-Vollmer (1993): Full text is still outstanding. The 2017 edition cites its entry for the manuscript.
+- The Heath translation: only print holdings were located.
 - A Düsseldorf digital-library item: the host did not respond.
 
 ## Online reference resources

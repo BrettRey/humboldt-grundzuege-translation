@@ -1,7 +1,7 @@
 # Reference book sections
-<!-- SUMMARY: Manchester and Drechsel acquired through U of T; section coverage and inbox pairs verified; texts unread · status: acquired · updated: 2026-11-14 -->
+<!-- SUMMARY: Manchester and Drechsel held; section coverage and inbox pairs verified; texts unread · status: acquired · updated: 2026-11-14 -->
 
-Both books were retrieved through authenticated U of T subscriptions. All listed PDFs have nonempty Markdown sidecars in the inbox and hash-identical project copies. The originals are unchanged. Text extraction remains unproofread, and neither book has been fully read. The [manifest](../sources/manifest.json) records hashes, provenance and access history.
+All listed PDFs have nonempty Markdown sidecars in the inbox and hash-identical project copies. The originals are unchanged. Text extraction remains unproofread, and neither book has been fully read. The [manifest](../sources/manifest.json) records hashes, provenance and access history.
 
 ## Martin L. Manchester (1985)
 

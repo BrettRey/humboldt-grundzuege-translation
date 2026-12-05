@@ -1,6 +1,6 @@
 # Working without the 2017 critical edition
 
-**Update, 1 December 2026.** The 2017 edition was acquired through the University of Toronto library proxy, and the Techmer (1884) and Steinthal (1883) printings were added as further witnesses ([corpus status](../CORPUS-STATUS.md)). The 2017 editors confirm that Humboldt struck through §§1–7 in the manuscript (pp. 2, 98–99). The note below records the earlier bounded check and is kept as history. D050 and D051 govern how the 2017 edition is now used.
+**Update, 1 December 2026.** The 2017 edition is now held, and the Techmer (1884) and Steinthal (1883) printings were added as further witnesses ([corpus status](../CORPUS-STATUS.md)). The 2017 editors confirm that Humboldt struck through §§1–7 in the manuscript (pp. 2, 98–99). The note below records the earlier bounded check and is kept as history. D050 and D051 govern how the 2017 edition is now used.
 
 Brett expects the 2017 Lindorfer/Trabant edition to remain inaccessible. It remains a potentially useful source, but is not a prerequisite for the explicitly provisional translation under D001. This bounded check considered the held 1906 apparatus and parallels, an earlier publication, accessible scholarship and a public digital edition. No purchase, library request or message to an editor was made.
 

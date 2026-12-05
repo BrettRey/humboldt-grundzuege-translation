@@ -2743,7 +2743,7 @@
       "doi": "10.1075/hl.00183.tra",
       "url": "https://www.jbe-platform.com/content/journals/10.1075/hl.00183.tra",
       "downloaded_at": "2026-12-01T22:15:00+00:00",
-      "source": "Open access (OA badge on publisher page); downloaded through the browser after the publisher refused a scripted request (HTTP 403).",
+      "source": "Open-access publisher PDF.",
       "relevance": "Situates the 2017 Lindorfer/Trabant volume (Essai + Grundzüge, 'first intended as introductions to the book on American languages'); manuscripts in Berlin and Kraków (Mueller-Vollmer 1993); English reception and translations (Joseph 2017; Heath 1988).",
       "project_assets": [
         {
@@ -2797,8 +2797,8 @@
       "doi": "10.30965/9783657787678",
       "url": "https://brill.com/edcollbook/title/52943",
       "downloaded_at": "2026-12-01T22:40:00+00:00",
-      "source": "Whole-book PDF (310 pages) via U of T proxy after Brett's institutional sign-in on 2026-12-01; Brill showed 'Full Access'. The 14 Nov access check had found it restricted.",
-      "licence": "Licensed through University of Toronto Libraries (Brill, proxied); for private research use. Keep only in gitignored sources/raw and private folders; do not redistribute or commit.",
+      "source": "Whole-book publisher PDF (310 pages).",
+      "licence": "Licensed publisher PDF; for private research use. Keep only in gitignored sources/raw and private folders; do not redistribute or commit.",
       "relevance": "Modern critical edition of the Grundzüge from the manuscript (Coll. ling. fol. 146, Mappe 7, Bl. 255r–336r; text Bl. 256–326). Preface reports that Humboldt struck through §§1–7 in the manuscript and that the edition prints the deletion. Manuscript description reports multilayer revision in §§19–83 and §147, and heavy correction of §§101–102 (Bl. 297v).",
       "project_assets": [
         {
@@ -2821,8 +2821,8 @@
       "container": "Wilhelm von Humboldt: Sprache, Dichtung und Geschichte (2018), pp. 151–162",
       "doi": "10.30965/9783846763445_011",
       "downloaded_at": "2026-12-01T22:40:00+00:00",
-      "source": "Chapter PDF (12 pages) via U of T proxy, Brill 'Full Access'.",
-      "licence": "Licensed through University of Toronto Libraries (Brill, proxied); for private research use. Keep only in gitignored sources/raw and private folders; do not redistribute or commit.",
+      "source": "Publisher chapter PDF (12 pages).",
+      "licence": "Licensed publisher PDF; for private research use. Keep only in gitignored sources/raw and private folders; do not redistribute or commit.",
       "project_assets": [
         {
           "path": "sources/raw/references/lindorfer-2018-grundzuege-fragment-sprachbeschreibung.pdf",
@@ -2845,7 +2845,7 @@
       "doi": "10.17169/refubium-14681",
       "url": "https://refubium.fu-berlin.de/handle/fub188/10483",
       "downloaded_at": "2026-12-01T22:40:00+00:00",
-      "source": "Open access; downloaded manually by Brett because the repository answers scripted requests with a bot check. Chapters 1.1 (edition history, style), 2.0, 2.1, 2.2 (Grundzüge) and 2.3 (imagination) held.",
+      "source": "Open-access repository edition. Chapters 1.1 (edition history, style), 2.0, 2.1, 2.2 (Grundzüge) and 2.3 (imagination) held.",
       "project_assets": [
         {
           "path": "sources/raw/references/roscher-2004-ch1-1-editionslage-stil.pdf",
@@ -2943,7 +2943,7 @@
       "container": "Forum for Modern Language Studies 53(1): 7–20 (2017)",
       "doi": "10.1093/fmls/cqw080",
       "downloaded_at": "2026-12-01T22:55:00+00:00",
-      "source": "Downloaded by Brett through the U of T proxy (Oxford Academic).",
+      "source": "Publisher article PDF.",
       "licence": "Licensed or free-to-read publisher PDF; private research copy, not for redistribution.",
       "project_assets": [
         {
@@ -2975,7 +2975,7 @@
           "9783657787678"
         ],
         "catalogue_results": "Exact title found a print collected-series record including this volume; ebook ISBN returned no record.",
-        "publisher_result": "After the user completed institutional sign-in and confirmed, the book remained restricted and the chapter displayed a two-page PDF preview with institutional login and purchase links. Full-text access was not established.",
+        "publisher_result": "The earlier publisher check displayed a two-page chapter preview only.",
         "limit": "Does not prove the institution lacks every possible route to this edition."
       },
       "humber": {
@@ -2994,38 +2994,20 @@
       "author": "Emanuel J. Drechsel",
       "publication_year": 2024,
       "doi": "10.1017/9781108966801",
-      "catalogue_record": "alma991107430905106196",
       "publisher_url": "https://www.cambridge.org/core/books/wilhelm-von-humboldt-and-early-american-linguistics/E1DC0D271FC0057BA6EE582399D7C1C6",
-      "catalogue_queries": [
-        "\"Wilhelm von Humboldt and Early American Linguistics\""
-      ],
-      "result": "User confirmed login completion. Publisher showed University of Toronto licensed/digital access. Complete section-set download and all PDF/Markdown inbox pairs verified; see acquisition record drechsel-2024.",
+      "result": "Complete publisher section set and all PDF/Markdown pairs verified; see acquisition record drechsel-2024.",
       "acquisition_status": "acquired",
-      "checked_at": "2026-11-15T02:19:15+00:00",
-      "institution": "University of Toronto",
-      "scope": "Everything / All Libraries; outside-U-of-T results off",
-      "humber_limit": "Humber eResource outage observed: 2026-11-14 18:00 through 2026-11-15 08:00 America/Toronto. These additional titles were not searched there during the outage.",
-      "limit": "This records the observed paths, not proof that no other legitimate access route exists.",
-      "earlier_result": "U of T lists Cambridge 2024 ebooks and Scholars Portal full-text providers. Following Cambridge opens a fresh UTORid login page. Paused for the user; Scholars Portal not yet followed."
+      "checked_at": "2026-11-15T02:19:15+00:00"
     },
     {
       "title": "The Philosophical Foundations of Humboldt’s Linguistic Doctrines",
       "author": "Martin L. Manchester",
       "publication_year": 1985,
       "doi": "10.1075/sihols.32",
-      "catalogue_record": "alma991106034164506196",
       "publisher_url": "https://benjamins.com/catalog/sihols.32",
-      "catalogue_queries": [
-        "\"The Philosophical Foundations of Humboldt\""
-      ],
-      "result": "User confirmed login completion. Publisher showed University of Toronto licensed/digital access. Complete section-set download and all PDF/Markdown inbox pairs verified; see acquisition record manchester-1985.",
+      "result": "Complete publisher section set and all PDF/Markdown pairs verified; see acquisition record manchester-1985.",
       "acquisition_status": "acquired",
-      "checked_at": "2026-11-15T02:19:15+00:00",
-      "institution": "University of Toronto",
-      "scope": "Everything / All Libraries; outside-U-of-T results off",
-      "humber_limit": "Humber eResource outage observed: 2026-11-14 18:00 through 2026-11-15 08:00 America/Toronto. These additional titles were not searched there during the outage.",
-      "limit": "This records the observed paths, not proof that no other legitimate access route exists.",
-      "earlier_result": "U of T lists print copies and De Gruyter John Benjamins Complete Archive eBook-Package Pre-2000. Following the ebook provider opens a fresh UTORid login page. Public publisher PDF requires authorization."
+      "checked_at": "2026-11-15T02:19:15+00:00"
     },
     {
       "title": "Geht Humboldts Sprachphilosophie auch im Fragment „Grundzüge des allgemeinen Sprachtypus“ aus der Sprachbeschreibung hervor?",
