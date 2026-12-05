@@ -8,3 +8,7 @@ __pycache__/
 /.humboldt.lock
 *.egg-info/
 /dist/
+
+# Private records (also covered by the global privacy-gate ignore file)
+private/
+correspondence/
