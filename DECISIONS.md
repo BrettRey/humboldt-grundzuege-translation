@@ -1,5 +1,5 @@
 # Project decisions
-<!-- SUMMARY: D001 selects the 1906 printed text as provisional base; D050–D057 govern use of the 2017 critical edition, the §§1–7 deletion, collation batch 1, the §§16–55 manuscript revision (§20 applied) and the decision not to order manuscript images · status: active editorial policy · updated: 2026-12-04 -->
+<!-- SUMMARY: D001 selects the 1906 printed text as provisional base; D050–D057 govern use of the 2017 critical edition, the §§1–7 deletion, collation batch 1, the §§16–55 manuscript revision (§20 applied) and the decision not to order manuscript images; D058 has the site say the translation is by AI language models; D059 corrects a transcription error in §130; D060 drops the sentences Humboldt struck in §§21–29, with notes; D061 applies §§16–55 from the last revision; D062 adds notes on reworded sentences and corrects 31.12, 32.4 and 33.8 · status: active editorial policy · updated: 2026-12-07 -->
 
 ## D001 — Printed base for the provisional translation (14 November 2026)
 
@@ -449,3 +449,63 @@ Brett returned the §20 review on 3 December 2026 with one comment: "make it so.
 ## D057 — No manuscript images for §§77, 78 and 146
 
 On 4 December 2026 Brett decided not to order images of the manuscript pages that D053 named for the three split readings ("not worth it"). The Staatsbibliothek had offered the five pages concerned (Coll. ling. fol. 146, Mappe 7, fol. 288r–v and 322v–323v), which are not yet digitized, for a fee. The 1906 readings at §§77, 78 and 146 stand under D053's override, where two witnesses agree against 2017, and are no longer awaiting the manuscript. The notes at §§78 and 146 give the reasons for keeping them. If images become available without an order, for instance through the library's own digitization, the three readings can be checked then.
+
+## D058 — The site says the translation is by AI language models
+
+On 5 December 2026 Brett asked that the top of the site, and its title, make clear that this isn't a human translation, and that the method be explained so that a general reader knows what a model is. The home page's subtitle now reads "An English translation by AI language models, in progress", and every page's browser title includes "Humboldt in AI translation". Section pages, Markdown downloads and the footer say the same at the top or foot of each page. The "About" section explains what a language model is, describes the drafting and checking in plain terms, and says that no one with expert knowledge of Humboldt's German has checked the translation against the original. Nothing is published.
+
+## D059 — Transcription correction in §130
+
+The German of §130 read *beSteht*. The 1906 print breaks the word across pages 448–449 as "be-" / "steht" (PDF 458–459), so the transcription is corrected to *besteht* under D052's rule. It went through the journal as a new German version marked as a transcription correction (5 December 2026, on Brett's instruction to proceed), and the reading default points to it. The English is unchanged.
+
+## D060 — Sentences Humboldt struck in §§21–29
+
+In revising the manuscript, Humboldt struck eight sentences in §§21–29 (21.1, 25.1–2, 27.1–2, 29.1–2 and 29.6). Lindorfer and Trabant (2017) leave them out of their text and give them in the apparatus. Under D055 the English drops them. Because the facing German is the 1906 text, which still prints them, a translator's note at each place gives the struck sentence in English and cites the 2017 apparatus page. Where a struck sentence reappears, reworded, in *Über die Verschiedenheiten des menschlichen Sprachbaues* (GS VI: §36 and §43), the note says so. 25.1 was reworked into a later sentence of §25 rather than simply struck, and the note for 25 says that too. Brett approved the batch on 5 December 2026. It goes into the edition with the rest of §§16–55, because the removals in §25 and §29 depend on revised sentences there.
+
+## D061 — §§16–55 applied from Humboldt's last revision
+
+On 5 December 2026 Brett approved the review of §§16–55 ("read and approved as is") and the review of the sentences Humboldt struck (D060). Both are now in the edition. Nothing is published.
+
+**What changed.**
+- New English for 26 passages (18, 19, 21, 24–37, 39–44 and 49–51). The batch covered 92 sentences as 88 changes: 84 single sentences and 4 pairs where the revision moves a sentence boundary (21.8–9, 25.6–7, 39.1–2 and 50.1–2), each pair now one English unit that renders both German sentences. Nine sentences kept their English, which leaves §§52, 54 and 55 unchanged.
+- The eight struck sentences are dropped, with five translator's notes (D060).
+- Changed after review: Humboldt's revised wording cites paragraphs of *Über die Verschiedenheiten des menschlichen Sprachbaues* (GS VI), the treatise he reworked these passages into. The English gives this text's passage numbers instead: §41 becomes 25, §§35–60 become 20–38, §47 becomes 31, §57 becomes 34 and §64 becomes 42. The mapping comes from aligning the treatise in GS VI with the 1906 text. Passage 38 has no counterpart in the treatise but belongs to the section that 39 refers back to.
+- Fourteen existing notes now point at the new English. `nature-noise` moves from the struck 21.1 to the next sentence that uses "noise".
+
+**Method.** D055 planned the section method: three candidates, a synthesis, two audits and a review. What was done instead: one revision of each changed sentence by qwen3.8, a model run on Brett's computer, and Brett's review of the batch, which showed both German texts with every change marked. There was no audit, and no second human check of the English against the German.
+
+**Records.** The reader takes the new English from the dataset `edition/passages/nature-revision-16-55` and the reading update `translations/nature-revision-16-55`, layered after the §20 update. Each passage's reading default points at its new English. §26's corrected German gets its own sentence layout, as in collation batch 1. The update marks all of 16–55 as following the last revision, so the section notice covers passages 16–55.
+
+**Notes and notice (7 December 2026).** Brett: “fix nature-abschliesst, nature-latitude, and the other issues”. The note `nature-abschliesst` now says that “wears much away” follows the manuscript (Lindorfer and Trabant 2017: 168) and that the 1906 edition prints *abschliesst*, ‘brings to a close’. `nature-latitude` says “can be found”, matching the English. Both changes went through the journal, and the typography rule for `nature-abschliesst` was updated. The section notice, this entry's Method paragraph and the journal author lines are unchanged; Brett hasn't commented on them.
+
+**Notes on reworded sentences.** Brett agreed to notes on reworded sentences (“sure add the notes”). A review batch went out: 15 new notes giving the 1906 sense where the English follows the manuscript, two rewrites of existing notes (`nature-inclusive-we`, `nature-physiological`), and three corrections to the approved English. In 31.12 and 32.4 the revised English leaves out material the manuscript has, because the manuscript's sentence breaks don't line up with the 1906 units the revision was given; 33.8 needs a reordering so that “forms” reads as the verb. Each note's claim was checked against the manuscript by a script and by qwen3.8. Applied 7 December under D062.
+
+## D062 — Notes on reworded sentences in §§16–55, and three corrections
+
+On 7 December 2026 Brett returned review `nature-notes-16-55` without comment. Under its convention line, every item is accepted. Nothing is published.
+
+**What changed.**
+- **Fifteen new translator's notes:** 19.2, 21.5, 21.8–9, 29.7, 30.2, 33.8, 34.1, 36.1, 36.6, 39.1–2, 39.14, 40.1, 41.2, 42.5 and 50.15. Each gives the 1906 sense where the English, following the manuscript, says something else or leaves something out, and cites the page in Lindorfer and Trabant (2017). This keeps D056's rule: a note only where a reader comparing the English with the 1906 German beside it would be misled.
+- **Two existing notes extended the same way:**
+  - `nature-inclusive-we` (31.20), where the 1906 edition has "several American languages";
+  - `nature-physiological` (51.2), where it has "the nature of language's operative powers".
+- **Three corrections to the English approved under D061.**
+  - In 31.12 and 32.4 the revised English left out material the manuscript has. The manuscript's sentence breaks don't line up with the 1906 sentences the revision worked from, so it saw only part of a sentence.
+  - 31.12 now includes the missing sentences, and 32.4 follows the manuscript's recast sentence.
+  - 33.8 is reordered so that "forms" reads as the verb.
+- **Not noted:** sentences where the manuscript only adds material, the converted cross-references, and rewordings that keep the claim. The section notice covers these.
+
+**Method.**
+- **The notes** were drafted from the English and the 1906 German. For each note:
+  - a script confirmed that the 1906 words it names are absent from the manuscript's sentence;
+  - qwen3.8, run on Brett's computer, judged its claim against both German texts. As a control, it rejected two false claims.
+- **The 31.12 candidate** failed the script check, because the manuscript keeps a phrase the English had dropped. That led to the first correction. A comparison of sentence lengths found both omissions.
+- **The corrected English** for 31.12 and 32.4 was drafted by qwen3.8. One phrase in 31.12 follows the earlier English. Brett's review showed both German texts for these two items, but he did not check them: “I didn't check 31.12 or 32.4 against the German” (Brett, 7 December 2026). Both manuscript sentences turned out to be Humboldt's wording as GS VI prints it in *Über die Verschiedenheiten*, which is public. A script found every three-word sequence of 31.12 there, and all of 32.3–4 except three words that are OCR errors in the GS VI scan. Checked against that German, qwen's 31.12 had turned three statements into one cause-and-effect sentence and had “born alone” for “born only”. Its 32.4 had “engagement” for *Anringen* (“struggle towards”), lacked “even”, and had an “it” whose nearest noun was not truth. Corrected wording went to review `nature-check-31-32`, which came back without comment, and is applied as a further revision of each passage.
+- **The obscure sentence.** The first correction's second sentence of 31.12 ("Language can only be brought into reality by a new attempt linking to a risky one") now reads "language can be brought into reality only in such a way that a new attempt links itself to a daring one". The journal records the first corrections as accepted in a review returned without comment, and the second ones as checked against GS VI.
+
+**Records.**
+- **New notes:** records of the dataset `edition/passages/nature-revision-16-55`, with ids `reading-revised-<passage>-<sentence>`.
+- **Corrections and note extensions:** in the journal.
+- **Formatting:** `tools/website/note-typography.json` sets the italics for the English the new notes quote.
+
+**Changed after review.** The page in `nature-physiological` is 190, not 190–91 as sent. A check of the sentence's word sequences puts all of it on 190.

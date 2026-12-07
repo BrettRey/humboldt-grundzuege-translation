@@ -91,6 +91,10 @@
     {
       "path": "passages/nature-revision-p20/records.json",
       "sha256": "8ad04c366115ee93849e5883667e65996dbc6d6b47cc198ea9d9310909863728"
+    },
+    {
+      "path": "passages/nature-revision-16-55/records.json",
+      "sha256": "58c525916bf9a4c4781029f1c10fec018d7f9d19f1ff487f4cfb90886a594430"
     }
   ],
   "format": "humboldt.edition",
@@ -184,12 +188,12 @@
     {
       "section": "18",
       "source_id": "grundzuege-018-v1",
-      "target_id": "en18-revised-v2"
+      "target_id": "revision-text-9100601e-42eb-5e40-b05c-06702f6cd852"
     },
     {
       "section": "19",
       "source_id": "grundzuege-019-v1",
-      "target_id": "en19-revised-v2"
+      "target_id": "revision-text-816a4cad-2a08-562d-9934-abd21088a673"
     },
     {
       "section": "20",
@@ -199,7 +203,7 @@
     {
       "section": "21",
       "source_id": "grundzuege-021-v1",
-      "target_id": "en21-revised-v2"
+      "target_id": "revision-text-7e51f927-b5d7-5c0b-bed4-cd1ceba7d837"
     },
     {
       "section": "22",
@@ -214,72 +218,72 @@
     {
       "section": "24",
       "source_id": "grundzuege-024-v1",
-      "target_id": "en24-revised-v2"
+      "target_id": "revision-text-ac7689ff-6612-5c0a-96d0-1079a353a8d2"
     },
     {
       "section": "25",
       "source_id": "grundzuege-025-v1",
-      "target_id": "en25-revised-v2"
+      "target_id": "revision-text-aaae6e9d-9d55-505e-a5d1-b23df4ecaa74"
     },
     {
       "section": "26",
       "source_id": "revision-text-a7205cf9-31b2-519d-a54e-0e39ae767012",
-      "target_id": "en26-revised-v2"
+      "target_id": "revision-text-59032c08-274b-5ee1-ab90-64168d65f415"
     },
     {
       "section": "27",
       "source_id": "grundzuege-027-v1",
-      "target_id": "en27-revised-v2"
+      "target_id": "revision-text-cbd32d2b-fbcd-531f-82ef-f1fb5f128668"
     },
     {
       "section": "28",
       "source_id": "grundzuege-028-v1",
-      "target_id": "en28-revised-v2"
+      "target_id": "revision-text-a4b96bf7-81ff-5b55-9ec8-c9c4c039d8ce"
     },
     {
       "section": "29",
       "source_id": "grundzuege-029-v1",
-      "target_id": "en29-revised-v2"
+      "target_id": "revision-text-9bad6634-02b0-509b-bcd6-a4d828d287d4"
     },
     {
       "section": "30",
       "source_id": "grundzuege-030-v1",
-      "target_id": "en30-revised-v2"
+      "target_id": "revision-text-a1594d5c-a547-5282-a8a9-227f60af1287"
     },
     {
       "section": "31",
       "source_id": "grundzuege-031-v1",
-      "target_id": "en31-revised-v2"
+      "target_id": "revision-text-67f71c7b-0c0a-5798-bc01-8212131896d9"
     },
     {
       "section": "32",
       "source_id": "grundzuege-032-v1",
-      "target_id": "en32-revised-v2"
+      "target_id": "revision-text-072b0b1e-e615-5e33-be1e-11ba3e518d1b"
     },
     {
       "section": "33",
       "source_id": "grundzuege-033-v1",
-      "target_id": "en33-revised-v2"
+      "target_id": "revision-text-edda4fc0-f42c-54a0-b2f4-33d07f0e3a26"
     },
     {
       "section": "34",
       "source_id": "grundzuege-034-v1",
-      "target_id": "en34-revised-v2"
+      "target_id": "revision-text-04a517bd-6741-5dd7-8e98-4d89c1cd55d9"
     },
     {
       "section": "35",
       "source_id": "grundzuege-035-v1",
-      "target_id": "en35-revised-v2"
+      "target_id": "revision-text-ba325439-5718-5e5c-8e53-9b3c05e6f7a6"
     },
     {
       "section": "36",
       "source_id": "grundzuege-036-v1",
-      "target_id": "en36-revised-v2"
+      "target_id": "revision-text-795171e7-ced5-5527-9f07-052d671da5a5"
     },
     {
       "section": "37",
       "source_id": "grundzuege-037-v1",
-      "target_id": "en37-revised-v2"
+      "target_id": "revision-text-4fa75f34-f2b4-5f67-8a65-0ebb24ba35f1"
     },
     {
       "section": "38",
@@ -289,32 +293,32 @@
     {
       "section": "39",
       "source_id": "grundzuege-039-v1",
-      "target_id": "en39-revised-v2"
+      "target_id": "revision-text-0936117b-d34a-5b08-a548-9e937e6c7614"
     },
     {
       "section": "40",
       "source_id": "grundzuege-040-v1",
-      "target_id": "en40-revised-v2"
+      "target_id": "revision-text-f0f8db3f-10c6-5825-b004-6508c0ee61c4"
     },
     {
       "section": "41",
       "source_id": "grundzuege-041-v1",
-      "target_id": "en41-revised-v2"
+      "target_id": "revision-text-74cd4ea6-361b-5484-a45c-7aa2d2e6eefe"
     },
     {
       "section": "42",
       "source_id": "grundzuege-042-v1",
-      "target_id": "en42-revised-v2"
+      "target_id": "revision-text-73d3772b-c7d8-5994-9398-6c16b75d14a1"
     },
     {
       "section": "43",
       "source_id": "grundzuege-043-v1",
-      "target_id": "en43-revised-v2"
+      "target_id": "revision-text-0ef8d9e2-6495-5bc1-b718-fc6e2e919dc5"
     },
     {
       "section": "44",
       "source_id": "grundzuege-044-v1",
-      "target_id": "en44-revised-v2"
+      "target_id": "revision-text-87d15f5a-f082-5c8e-97aa-eb9842392612"
     },
     {
       "section": "45",
@@ -339,17 +343,17 @@
     {
       "section": "49",
       "source_id": "grundzuege-049-v1",
-      "target_id": "en49-revised-v2"
+      "target_id": "revision-text-b73e9d40-84c6-5c1b-b22e-8733587d19c8"
     },
     {
       "section": "50",
       "source_id": "grundzuege-050-v1",
-      "target_id": "en50-revised-v2"
+      "target_id": "revision-text-ae8ac67a-b6b1-52ee-a41b-19e4df2c22c1"
     },
     {
       "section": "51",
       "source_id": "grundzuege-051-v1",
-      "target_id": "en51-revised-v2"
+      "target_id": "revision-text-b9b81844-ab35-5e04-ad52-2de9321bfff8"
     },
     {
       "section": "52",
@@ -753,7 +757,7 @@
     },
     {
       "section": "130",
-      "source_id": "grundzuege-130-v1",
+      "source_id": "revision-text-e97319f1-e833-532f-8242-cdd9ef075cb1",
       "target_id": "en130-revised-v2"
     },
     {

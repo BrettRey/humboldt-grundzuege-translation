@@ -1,0 +1,844 @@
+{
+  "format": "humboldt.reader_notes",
+  "version": "nature-revision-16-55",
+  "notes": [
+    {
+      "id": "reading-revised-19-2",
+      "text": "The 1906 edition, shown beside the English, ends the sentence by saying where this course runs: ‘in the individual, in the generation living at any given time, and in the nation across several generations’. The manuscript, as Lindorfer and Trabant (2017: 162) print it, lacks the phrase.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p19:s2"
+      ],
+      "source_unit": "p19:de:s2",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 98
+      },
+      "authorship": "translator",
+      "source_id": "p19:s2",
+      "target_unit": "nature-revision-16-55:p19:en:s2",
+      "source_version": "grundzuege-019-v1",
+      "target_version": "revision-text-816a4cad-2a08-562d-9934-abd21088a673",
+      "source_body_sha256": "813ad441ab95a84b5ea2b3c0033df00483b98cfcc6769f4f3efa746e0ad7ae34",
+      "target_body_sha256": "19ccfcfca3167c2ef2d2ce26b6ddcb5ba16559ff6de3917c23712b10a2e8a1e4"
+    },
+    {
+      "id": "nature-noise",
+      "source_id": "p21:s4",
+      "text": "“Noise” here means the audible physical component of speech, contrasted with articulation; it need not mean an unwanted or disorderly sound. See the terminology guide on sound and articulation.",
+      "reason": "Avoid the modern everyday evaluative sense of Geräusch.",
+      "evidence": [],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p21:s1"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p21:de:s4",
+      "target_unit": "nature-revision-16-55:p21:en:s3",
+      "source_version": "grundzuege-021-v1",
+      "target_version": "revision-text-7e51f927-b5d7-5c0b-bed4-cd1ceba7d837",
+      "source_body_sha256": "25a75d90bc963a1ca04d2052184f3794c8fd08f05cd4c10de82bca7aee38af73",
+      "target_body_sha256": "7759edc6bea1ab4110d09421b0dd2dbff6ff23b41b3234cd235a794be6fd00e3",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 263
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "nature-deaf-language",
+      "source_id": "p21:s5",
+      "text": "“Deaf-mute” is Humboldt’s historical label. His account considers lip-reading, writing and taught speech; a natural sign language such as ASL is a complete visual language with its own grammar, not merely a set of signs for spoken sounds. See [NIDCD, American Sign Language](https://www.nidcd.nih.gov/health/american-sign-language), especially “What is ASL?” and “How does ASL compare with spoken language?”",
+      "reason": "Qualify the account of language access without erasing the historical argument.",
+      "evidence": [
+        "sign-language"
+      ],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p21:s5",
+        "p21:s6",
+        "p21:s10",
+        "p21:s11",
+        "p22:s3"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p21:de:s5",
+      "target_unit": "nature-revision-16-55:p21:en:s4",
+      "source_version": "grundzuege-021-v1",
+      "target_version": "revision-text-7e51f927-b5d7-5c0b-bed4-cd1ceba7d837",
+      "source_body_sha256": "25a75d90bc963a1ca04d2052184f3794c8fd08f05cd4c10de82bca7aee38af73",
+      "target_body_sha256": "7759edc6bea1ab4110d09421b0dd2dbff6ff23b41b3234cd235a794be6fd00e3",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 129
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "reading-struck-21-1",
+      "text": "Humboldt struck the first sentence of this passage when he revised the manuscript. The 1906 edition prints it: ‘What thinking requires in language is not, strictly speaking, what is actually audible to the ear; or, to put it differently, if articulated sound is divided into articulation and noise, thinking requires only the former, not the latter.’ A reworded version appears in §36 of his later treatise *Über die Verschiedenheiten des menschlichen Sprachbaues* (GS VI). Source: Lindorfer and Trabant (2017: 163, apparatus).",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
+      "status": "provisional; accepted in review nature-struck-sentences",
+      "source_ids": [
+        "p21:s1"
+      ],
+      "source_unit": "p21:de:s1",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 163
+      },
+      "authorship": "translator",
+      "source_id": "p21:s2",
+      "target_unit": "nature-revision-16-55:p21:en:s1",
+      "source_version": "grundzuege-021-v1",
+      "target_version": "revision-text-7e51f927-b5d7-5c0b-bed4-cd1ceba7d837",
+      "source_body_sha256": "25a75d90bc963a1ca04d2052184f3794c8fd08f05cd4c10de82bca7aee38af73",
+      "target_body_sha256": "7759edc6bea1ab4110d09421b0dd2dbff6ff23b41b3234cd235a794be6fd00e3"
+    },
+    {
+      "id": "reading-revised-21-5",
+      "text": "The 1906 edition, shown beside the English, says that language is wholly inward and remains possible without either producing or perceiving sound (*ohne Lauthervorbringung und Vernehmung*). The manuscript, as Lindorfer and Trabant (2017: 163) print it, mentions only perceived sound, and the English follows it.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p21:s5"
+      ],
+      "source_unit": "p21:de:s5",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 129
+      },
+      "authorship": "translator",
+      "source_id": "p21:s5",
+      "target_unit": "nature-revision-16-55:p21:en:s4",
+      "source_version": "grundzuege-021-v1",
+      "target_version": "revision-text-7e51f927-b5d7-5c0b-bed4-cd1ceba7d837",
+      "source_body_sha256": "25a75d90bc963a1ca04d2052184f3794c8fd08f05cd4c10de82bca7aee38af73",
+      "target_body_sha256": "7759edc6bea1ab4110d09421b0dd2dbff6ff23b41b3234cd235a794be6fd00e3"
+    },
+    {
+      "id": "reading-revised-21-8",
+      "text": "“The inner sense of hearing certainly operates in them” follows the manuscript as Lindorfer and Trabant (2017: 164) print it. The 1906 edition, shown beside the English, is more tentative: there may be something sensory in them that corresponds to the noise, perhaps something their imagination supplies in place of what is missing, ‘of which we have no conception’.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p21:s8",
+        "p21:s9"
+      ],
+      "source_unit": "p21:de:s8",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 469
+      },
+      "authorship": "translator",
+      "source_id": "p21:s8+9",
+      "target_unit": "nature-revision-16-55:p21:en:s7",
+      "source_version": "grundzuege-021-v1",
+      "target_version": "revision-text-7e51f927-b5d7-5c0b-bed4-cd1ceba7d837",
+      "source_body_sha256": "25a75d90bc963a1ca04d2052184f3794c8fd08f05cd4c10de82bca7aee38af73",
+      "target_body_sha256": "7759edc6bea1ab4110d09421b0dd2dbff6ff23b41b3234cd235a794be6fd00e3"
+    },
+    {
+      "id": "nature-starlight",
+      "source_id": "p24:s3",
+      "text": "Air is needed to carry sound, but light can travel through a vacuum. The image here combines these different kinds of propagation; see [NASA, “Anatomy of an Electromagnetic Wave”](https://science.nasa.gov/ems/02_anatomy/), on mechanical and electromagnetic waves.",
+      "reason": "Correct a substantive physical claim while retaining Humboldt’s image.",
+      "evidence": [
+        "light"
+      ],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p24:s3"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p24:de:s3",
+      "target_unit": "nature-revision-16-55:p24:en:s3",
+      "source_version": "grundzuege-024-v1",
+      "target_version": "revision-text-ac7689ff-6612-5c0a-96d0-1079a353a8d2",
+      "source_body_sha256": "8a52d744254ada3eb63822ba4e63eb4ad505149f13059e14f79edb0b8129cb01",
+      "target_body_sha256": "a5d7e4e6dae525c81ec9f43b1589a75b19ee023586b99bd556d705fa234e4653",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 549
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "reading-struck-25-1",
+      "text": "Humboldt struck the first two sentences of this passage when he revised the manuscript. He reworked the first into a sentence later in the passage (‘For in it, as the mental striving forces its way through the lips …’). The 1906 edition prints the second: ‘Language thereby shares and advances the innermost nature of thinking: the continual passage of subject and object into one another.’ Source: Lindorfer and Trabant (2017: 165, apparatus).",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
+      "status": "provisional; accepted in review nature-struck-sentences",
+      "source_ids": [
+        "p25:s1",
+        "p25:s2"
+      ],
+      "source_unit": "p25:de:s1",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 101
+      },
+      "authorship": "translator",
+      "source_id": "p25:s3",
+      "target_unit": "nature-revision-16-55:p25:en:s1",
+      "source_version": "grundzuege-025-v1",
+      "target_version": "revision-text-aaae6e9d-9d55-505e-a5d1-b23df4ecaa74",
+      "source_body_sha256": "3bae1b2b9e864d1c91a19c6606ffb3396c2415c2f1d5f9c886e40f7e2b6f9a65",
+      "target_body_sha256": "e42cef3adc2a3a339162fb6dad05d78e2940c286125c7f17ec4251bdfc2408ec"
+    },
+    {
+      "id": "nature-animal-song",
+      "source_id": "p26:s5",
+      "text": "Birds are not the only animals that sing: male humpback whales also produce complex songs. See [NOAA’s account of humpback whale song](https://hawaiihumpbackwhale.noaa.gov/science/research/whale-behavior.html), “Understanding the function of humpback whale song”.",
+      "reason": "Correct the explicit exclusivity claim.",
+      "evidence": [
+        "animal-song"
+      ],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p26:s5"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "nature-revision-16-55:p26:de:s5",
+      "target_unit": "nature-revision-16-55:p26:en:s5",
+      "source_version": "revision-text-a7205cf9-31b2-519d-a54e-0e39ae767012",
+      "target_version": "revision-text-59032c08-274b-5ee1-ab90-64168d65f415",
+      "source_body_sha256": "4c1c5821cfed7ee8a165c617b014504910bfc535145e1d7e5aa326721dca5050",
+      "target_body_sha256": "a09b2394d2847b3962bf7cc8d152fbe1811b34f236dd420a4a92f023966a3227",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 292
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "nature-savages",
+      "source_id": "p27:s6",
+      "text": "“So-called savages” preserves Humboldt’s qualified historical label. His immediate point is that these languages contain expressive resources beyond practical need, rather than being impoverished systems for obtaining help.",
+      "reason": "Make the rhetorical function of a historical classification clear.",
+      "evidence": [],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p27:s6"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p27:de:s6",
+      "target_unit": "nature-revision-16-55:p27:en:s4",
+      "source_version": "grundzuege-027-v1",
+      "target_version": "revision-text-cbd32d2b-fbcd-531f-82ef-f1fb5f128668",
+      "source_body_sha256": "5f1938e68ddcfffcdf2b83269aa9dda732555a032b9dc495a6b46970bf7b6428",
+      "target_body_sha256": "7f966959b3f42559588ea369d67b130f70e45032e615299400724dcc9a013f15",
+      "anchor": {
+        "after": "so-called savages",
+        "offset_in_rendering": 43
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "reading-struck-27-1",
+      "text": "Humboldt struck the first two sentences of this passage when he revised the manuscript. The 1906 edition prints them: ‘The same impelling causes pass into language: distress, intention and delight in discourse. But in language the last also, and chiefly, concerns thought, and this adds a fourth cause: the need to communicate and develop ideas and feelings through conversation.’ A reworded form of the first opens §43 of *Über die Verschiedenheiten des menschlichen Sprachbaues* (GS VI). Source: Lindorfer and Trabant (2017: 166, apparatus).",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
+      "status": "provisional; accepted in review nature-struck-sentences",
+      "source_ids": [
+        "p27:s1",
+        "p27:s2"
+      ],
+      "source_unit": "p27:de:s1",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 255
+      },
+      "authorship": "translator",
+      "source_id": "p27:s3",
+      "target_unit": "nature-revision-16-55:p27:en:s1",
+      "source_version": "grundzuege-027-v1",
+      "target_version": "revision-text-cbd32d2b-fbcd-531f-82ef-f1fb5f128668",
+      "source_body_sha256": "5f1938e68ddcfffcdf2b83269aa9dda732555a032b9dc495a6b46970bf7b6428",
+      "target_body_sha256": "7f966959b3f42559588ea369d67b130f70e45032e615299400724dcc9a013f15"
+    },
+    {
+      "id": "nature-abschliesst",
+      "source_id": "p29:s5",
+      "text": "“Brings much to a close” follows the printed verb *abschliesst*, whose force here is uncertain: it may mean completing or closing off. “Wears much away” would fit the contrast with what remains fixed, but would require a different German reading; the checked print has not been altered.",
+      "reason": "Expose a consequential uncertain verb rather than silently emending it.",
+      "evidence": [],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p29:s5"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p29:de:s5",
+      "target_unit": "nature-revision-16-55:p29:en:s3",
+      "source_version": "grundzuege-029-v1",
+      "target_version": "revision-text-9bad6634-02b0-509b-bcd6-a4d828d287d4",
+      "source_body_sha256": "665a588cc8597c98f80de0aa3ef94cb514d7d7d84f468d1b69a521c68e1683d2",
+      "target_body_sha256": "720f5322a33b04d943ae34b01a8399f7ecfa067be76e65f83e4bf02463493ea1",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 223
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "reading-struck-29-1",
+      "text": "Humboldt struck the first two sentences of this passage when he revised the manuscript. The 1906 edition prints them: ‘Finally, the true individuality of each language lies solely in the nature of sound as such. Whatever one may do or attempt in describing its distinctive features, one only determines more and more closely the class to which it belongs; only the language itself, sounding before the ear, can express itself as this language and no other.’ Source: Lindorfer and Trabant (2017: 167, apparatus).",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
+      "status": "provisional; accepted in review nature-struck-sentences",
+      "source_ids": [
+        "p29:s1",
+        "p29:s2"
+      ],
+      "source_unit": "p29:de:s1",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 376
+      },
+      "authorship": "translator",
+      "source_id": "p29:s3",
+      "target_unit": "nature-revision-16-55:p29:en:s1",
+      "source_version": "grundzuege-029-v1",
+      "target_version": "revision-text-9bad6634-02b0-509b-bcd6-a4d828d287d4",
+      "source_body_sha256": "665a588cc8597c98f80de0aa3ef94cb514d7d7d84f468d1b69a521c68e1683d2",
+      "target_body_sha256": "720f5322a33b04d943ae34b01a8399f7ecfa067be76e65f83e4bf02463493ea1"
+    },
+    {
+      "id": "reading-struck-29-6",
+      "text": "Humboldt struck a sentence here when he revised the manuscript. The 1906 edition prints it: ‘It distinguishes stocks even more than languages, since within the same language individual stocks have sounds that differ entirely from those of all the others, as the Florentines, for example, have their breathy guttural sound.’ Source: Lindorfer and Trabant (2017: 168, apparatus).",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
+      "status": "provisional; accepted in review nature-struck-sentences",
+      "source_ids": [
+        "p29:s6"
+      ],
+      "source_unit": "p29:de:s6",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 223
+      },
+      "authorship": "translator",
+      "source_id": "p29:s5",
+      "target_unit": "nature-revision-16-55:p29:en:s3",
+      "source_version": "grundzuege-029-v1",
+      "target_version": "revision-text-9bad6634-02b0-509b-bcd6-a4d828d287d4",
+      "source_body_sha256": "665a588cc8597c98f80de0aa3ef94cb514d7d7d84f468d1b69a521c68e1683d2",
+      "target_body_sha256": "720f5322a33b04d943ae34b01a8399f7ecfa067be76e65f83e4bf02463493ea1"
+    },
+    {
+      "id": "reading-revised-29-7",
+      "text": "The 1906 edition, shown beside the English, opens the sentence with a qualification: ‘But apart from such particulars, which seem contingent for language itself’. The manuscript, as Lindorfer and Trabant (2017: 168) print it, lacks the qualification and states the point as a conclusion from what precedes.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p29:s7"
+      ],
+      "source_unit": "p29:de:s7",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 180
+      },
+      "authorship": "translator",
+      "source_id": "p29:s7",
+      "target_unit": "nature-revision-16-55:p29:en:s4",
+      "source_version": "grundzuege-029-v1",
+      "target_version": "revision-text-9bad6634-02b0-509b-bcd6-a4d828d287d4",
+      "source_body_sha256": "665a588cc8597c98f80de0aa3ef94cb514d7d7d84f468d1b69a521c68e1683d2",
+      "target_body_sha256": "720f5322a33b04d943ae34b01a8399f7ecfa067be76e65f83e4bf02463493ea1"
+    },
+    {
+      "id": "reading-revised-30-2",
+      "text": "“The concept of humanity” and “modification” follow the manuscript as Lindorfer and Trabant (2017: 169) print it. The 1906 edition, shown beside the English, joins the two things ‘in a third, higher one’ (*in einem dritten Höheren*) and calls each individual’s share a *Bestimmung*, ‘determination’.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p30:s2"
+      ],
+      "source_unit": "p30:de:s2",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 329
+      },
+      "authorship": "translator",
+      "source_id": "p30:s2",
+      "target_unit": "nature-revision-16-55:p30:en:s2",
+      "source_version": "grundzuege-030-v1",
+      "target_version": "revision-text-a1594d5c-a547-5282-a8a9-227f60af1287",
+      "source_body_sha256": "84924fed41f8b023f165c01c860bf9ee5d72e6e7db8093a99e6e0acbf9fc4ca2",
+      "target_body_sha256": "2cf3f15ab8aaed57b6b063706766ba80d88d4bc6021904a4f5ed1e6262882333"
+    },
+    {
+      "id": "nature-inclusive-we",
+      "source_id": "p31:s20",
+      "text": "The distinction is between “we, including you” and “we, excluding you”: often called inclusive and exclusive *we*. Humboldt invokes different grammatical forms for these meanings, without giving a language-specific example here.",
+      "reason": "Explain an unfamiliar grammatical contrast in ordinary English.",
+      "evidence": [],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p31:s20"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p31:de:s20",
+      "target_unit": "nature-revision-16-55:p31:en:s20",
+      "source_version": "grundzuege-031-v1",
+      "target_version": "revision-text-67f71c7b-0c0a-5798-bc01-8212131896d9",
+      "source_body_sha256": "46b16390d996f766d20da58ef9e3e1966e47995bf0b95d1c129c3869d696b1e9",
+      "target_body_sha256": "1f0d2cdf9c1616a8604af343bbb2d79802ed51a50626d0ac3b6a93fe7dd55e80",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 201
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "reading-revised-33-8",
+      "text": "The English follows the manuscript as Lindorfer and Trabant (2017: 172–73) print it. The 1906 edition, shown beside the English, asks instead whether these classes ‘fulfil the concept from which the division proceeds, and thus form in their historical existence a whole given by the idea’, and has no sentence on the purpose of historically philosophical investigation.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p33:s8"
+      ],
+      "source_unit": "p33:de:s8",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 622
+      },
+      "authorship": "translator",
+      "source_id": "p33:s8",
+      "target_unit": "nature-revision-16-55:p33:en:s8",
+      "source_version": "grundzuege-033-v1",
+      "target_version": "revision-text-edda4fc0-f42c-54a0-b2f4-33d07f0e3a26",
+      "source_body_sha256": "c2bf6b806e8470677c632bb3d0fa1a3401ad75835ce55b43ee92d4fe72638d74",
+      "target_body_sha256": "b7d94354d2b35a5ff44750f2aca9972685f35b21c0b35cbd32c18cd64f200979"
+    },
+    {
+      "id": "nature-origin-parenthesis",
+      "source_id": "p34:s4",
+      "text": "The English reads the parenthesis as “not just … but also”, including both emergence as such and emergence in each act of speaking. The print has an uneven “not … but also” construction; the inclusive reading follows “also”, but a strictly literal rendering leaves the relation unclear.",
+      "reason": "Disclose a syntactic interpretation that changes the scope of origin.",
+      "evidence": [],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p34:s4"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p34:de:s4",
+      "target_unit": "nature-revision-16-55:p34:en:s4",
+      "source_version": "grundzuege-034-v1",
+      "target_version": "revision-text-04a517bd-6741-5dd7-8e98-4d89c1cd55d9",
+      "source_body_sha256": "b1549811d1af32ca92c0c511fc5fbca1046c8f984acfbf79bf8766166f15bf96",
+      "target_body_sha256": "3dd74f8609d816944084346abe3aec804cbd6df3427ef4aa11e967c777bf6c8e",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 657
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "reading-revised-34-1",
+      "text": "The 1906 edition, shown beside the English, says that such investigations are meant to act back ‘teleologically’ (*teleologisch*) and ‘upon language and human beings’. The manuscript, as Lindorfer and Trabant (2017: 173) print it, has neither phrase.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p34:s1"
+      ],
+      "source_unit": "p34:de:s1",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 280
+      },
+      "authorship": "translator",
+      "source_id": "p34:s1",
+      "target_unit": "nature-revision-16-55:p34:en:s1",
+      "source_version": "grundzuege-034-v1",
+      "target_version": "revision-text-04a517bd-6741-5dd7-8e98-4d89c1cd55d9",
+      "source_body_sha256": "b1549811d1af32ca92c0c511fc5fbca1046c8f984acfbf79bf8766166f15bf96",
+      "target_body_sha256": "3dd74f8609d816944084346abe3aec804cbd6df3427ef4aa11e967c777bf6c8e"
+    },
+    {
+      "id": "nature-development",
+      "source_id": "p36:s11",
+      "text": "The broad developmental pattern does not warrant the claim about all children under the most varied circumstances. Children differ in timing, and access to language matters; see [NIDCD, “Speech and Language Developmental Milestones”](https://www.nidcd.nih.gov/health/speech-and-language), the opening two sections.",
+      "reason": "Qualify the universal narrow-timing inference, not merely its dated wording.",
+      "evidence": [
+        "development"
+      ],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p36:s11"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p36:de:s11",
+      "target_unit": "nature-revision-16-55:p36:en:s11",
+      "source_version": "grundzuege-036-v1",
+      "target_version": "revision-text-795171e7-ced5-5527-9f07-052d671da5a5",
+      "source_body_sha256": "810d14e220071d7179ce23c189f1204d09504e9f3b3d7f560cfc21704598536a",
+      "target_body_sha256": "c74eb7f02acd79ba7cb858d543f9d854856f5a926afd92a663648abbe4c895eb",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 364
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "reading-revised-36-1",
+      "text": "“For this unity of human nature in the diversity of individuals” follows the manuscript as Lindorfer and Trabant (2017: 174) print it. The 1906 edition, shown beside the English, says instead that this speaks most convincingly against (*gegen*) the opposite view set aside at the end of 35. Both make the same point.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p36:s1"
+      ],
+      "source_unit": "p36:de:s1",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 274
+      },
+      "authorship": "translator",
+      "source_id": "p36:s1",
+      "target_unit": "nature-revision-16-55:p36:en:s1",
+      "source_version": "grundzuege-036-v1",
+      "target_version": "revision-text-795171e7-ced5-5527-9f07-052d671da5a5",
+      "source_body_sha256": "810d14e220071d7179ce23c189f1204d09504e9f3b3d7f560cfc21704598536a",
+      "target_body_sha256": "c74eb7f02acd79ba7cb858d543f9d854856f5a926afd92a663648abbe4c895eb"
+    },
+    {
+      "id": "reading-revised-36-6",
+      "text": "“The indeterminate” follows the manuscript as Lindorfer and Trabant (2017: 175) print it. The 1906 edition, shown beside the English, has *ins Unendliche*, ‘to infinity’.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p36:s6"
+      ],
+      "source_unit": "p36:de:s6",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 303
+      },
+      "authorship": "translator",
+      "source_id": "p36:s6",
+      "target_unit": "nature-revision-16-55:p36:en:s6",
+      "source_version": "grundzuege-036-v1",
+      "target_version": "revision-text-795171e7-ced5-5527-9f07-052d671da5a5",
+      "source_body_sha256": "810d14e220071d7179ce23c189f1204d09504e9f3b3d7f560cfc21704598536a",
+      "target_body_sha256": "c74eb7f02acd79ba7cb858d543f9d854856f5a926afd92a663648abbe4c895eb"
+    },
+    {
+      "id": "nature-descent",
+      "source_id": "p37:s9",
+      "text": "The proposed inherited destiny for a particular language is Humboldt’s inference, not something established by the examples offered here. He names no individual case in this passage; attachment to a familiar language does not by itself distinguish inheritance from experience. The German may instead mean that an original destiny was shifted onto another language; distinguish either reading from the descent of languages in43–47.",
+      "reason": "Identify the missing discriminating evidence without introducing unsupported modern genetic claims.",
+      "evidence": [],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p37:s9",
+        "p37:s4",
+        "p37:s5",
+        "p37:s6",
+        "p37:s7"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p37:de:s9",
+      "target_unit": "nature-revision-16-55:p37:en:s9",
+      "source_version": "grundzuege-037-v1",
+      "target_version": "revision-text-4fa75f34-f2b4-5f67-8a65-0ebb24ba35f1",
+      "source_body_sha256": "3e025695c2b7f0393d5f3dcad4d337149fa9f2bea39d90abd8877afac9c89004",
+      "target_body_sha256": "69a3fecc2d10e16fc6ce8fe7d529ee0c76d0d127830c6f34d891fb6d1b61603b",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 499
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "reading-revised-39-1",
+      "text": "The English follows the manuscript as Lindorfer and Trabant (2017: 178) print it. The 1906 edition, shown beside the English, sums up the preceding passages differently: they considered articulated sound, which constitutes the essence of language, in its twofold nature, as articulation (21) and as sound (22–38).",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p39:s1",
+        "p39:s2"
+      ],
+      "source_unit": "p39:de:s1",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 396
+      },
+      "authorship": "translator",
+      "source_id": "p39:s1+2",
+      "target_unit": "nature-revision-16-55:p39:en:s1",
+      "source_version": "grundzuege-039-v1",
+      "target_version": "revision-text-0936117b-d34a-5b08-a548-9e937e6c7614",
+      "source_body_sha256": "3243539dddceaebd830d6a50e3acbb0f53b3e5abc51213efd9d013d8d33f3c2f",
+      "target_body_sha256": "1134bfbe6055710b943fdb8814f52c4eb1a03ab179bd416bb4bb1614597b3bc1"
+    },
+    {
+      "id": "reading-revised-39-14",
+      "text": "“Should therefore be” follows the manuscript as Lindorfer and Trabant (2017: 179–80) print it. The 1906 edition, shown beside the English, says that learning a foreign language, ‘when put to the right use’, *is* the acquisition of a new standpoint, and lacks the sentence that follows, on why the result is never felt purely.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p39:s14"
+      ],
+      "source_unit": "p39:de:s14",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 413
+      },
+      "authorship": "translator",
+      "source_id": "p39:s14",
+      "target_unit": "nature-revision-16-55:p39:en:s13",
+      "source_version": "grundzuege-039-v1",
+      "target_version": "revision-text-0936117b-d34a-5b08-a548-9e937e6c7614",
+      "source_body_sha256": "3243539dddceaebd830d6a50e3acbb0f53b3e5abc51213efd9d013d8d33f3c2f",
+      "target_body_sha256": "1134bfbe6055710b943fdb8814f52c4eb1a03ab179bd416bb4bb1614597b3bc1"
+    },
+    {
+      "id": "reading-revised-40-1",
+      "text": "The 1906 edition, shown beside the English, goes on: ‘chiefly describing the production and understanding of discourse and the influence it exerts upon the soul’. The manuscript, as Lindorfer and Trabant (2017: 180) print it, lacks the clause.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p40:s1"
+      ],
+      "source_unit": "p40:de:s1",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 52
+      },
+      "authorship": "translator",
+      "source_id": "p40:s1",
+      "target_unit": "nature-revision-16-55:p40:en:s1",
+      "source_version": "grundzuege-040-v1",
+      "target_version": "revision-text-f0f8db3f-10c6-5825-b004-6508c0ee61c4",
+      "source_body_sha256": "4ee1b87821f85c7b1bafba6f949f3d75edb72ba4c6d7dadbbe2ee9fec850bb29",
+      "target_body_sha256": "f753ce16a9d387f7ed07d368fc50ded47161ce60c3da8e9eeaa5302fc0b1954f"
+    },
+    {
+      "id": "reading-revised-41-2",
+      "text": "The 1906 edition, shown beside the English, opens: ‘This is especially important in historical investigations of language’. The manuscript, as Lindorfer and Trabant (2017: 181) print it, lacks the clause.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p41:s2"
+      ],
+      "source_unit": "p41:de:s2",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 261
+      },
+      "authorship": "translator",
+      "source_id": "p41:s2",
+      "target_unit": "nature-revision-16-55:p41:en:s2",
+      "source_version": "grundzuege-041-v1",
+      "target_version": "revision-text-74cd4ea6-361b-5484-a45c-7aa2d2e6eefe",
+      "source_body_sha256": "24f2a908a381bb9c835620b0e57121671e6268c556f1e5086b14eab09101d052",
+      "target_body_sha256": "796c6d1420f3707f049911b5913be5b3668b76a3fd98b780192261061cbd8fab"
+    },
+    {
+      "id": "reading-revised-42-5",
+      "text": "The English follows the manuscript as Lindorfer and Trabant (2017: 182) print it. The 1906 edition, shown beside the English, says that the change ‘can be twofold’, in the words and forms themselves and in their use, and that the second kind is ‘in part smaller, in part harder to perceive’.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p42:s5"
+      ],
+      "source_unit": "p42:de:s5",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 206
+      },
+      "authorship": "translator",
+      "source_id": "p42:s5",
+      "target_unit": "nature-revision-16-55:p42:en:s5",
+      "source_version": "grundzuege-042-v1",
+      "target_version": "revision-text-73d3772b-c7d8-5994-9398-6c16b75d14a1",
+      "source_body_sha256": "2f9b86a81a89fffc6a588587f175a733125f98cfbfd6cfa80679755b3f510121",
+      "target_body_sha256": "7e2783df2208088d55a1702d00d6afc27caaabd2154983bc097107db50d32697"
+    },
+    {
+      "id": "nature-klaproth",
+      "source_id": "p43:s5",
+      "text": "Mr Klaproth already makes this observation in *Asia polyglotta*, p. [43.]",
+      "reason": "Translate the sole source footnote in full; the bracketed page reference belongs to the print.",
+      "evidence": [],
+      "attribution": "Humboldt",
+      "source_ids": [
+        "p43:s5",
+        "note:klaproth"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p43:de:s5",
+      "target_unit": "nature-revision-16-55:p43:en:s5",
+      "source_version": "grundzuege-043-v1",
+      "target_version": "revision-text-0ef8d9e2-6495-5bc1-b718-fc6e2e919dc5",
+      "source_body_sha256": "6ab5688334a839f2f62b913bd8f8f7995bb55b2730edd68e9abd87115981269a",
+      "target_body_sha256": "a69c1e386a1e680a1fbb84568c4ec7e3cc4ad55f5ed21b74fc0efc5176aa9cb8",
+      "anchor": {
+        "after": "descent for languages",
+        "offset_in_rendering": 67
+      },
+      "authorship": "humboldt",
+      "original_marker": "*)",
+      "original_anchor": "printed390, after Sprachen in p43:s5",
+      "source_note_id": "note:klaproth",
+      "source_text": "Dies bemerkt schon Herr Klaproth in der Asia polyglotta. S. [43.]"
+    },
+    {
+      "id": "nature-individuality",
+      "source_id": "p49:s1",
+      "text": "This qualifies the earlier emphasis on sound in29: here individuality extends throughout a language, and50 places “true individuality” in the individual speaker. The changes in level—from a language’s audible identity to its entire character and then its speakers—should remain visible rather than being harmonized into one unchanging claim.",
+      "reason": "Flag an apparent shift while distinguishing its bearers.",
+      "evidence": [],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p49:s1",
+        "p29:s1",
+        "p49:s2",
+        "p50:s1"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p49:de:s1",
+      "target_unit": "nature-revision-16-55:p49:en:s1",
+      "source_version": "grundzuege-049-v1",
+      "target_version": "revision-text-b73e9d40-84c6-5c1b-b22e-8733587d19c8",
+      "source_body_sha256": "ea7a0af294eb44f22c0416fe47cf8b58f63cce27e4052abc88945d76fc5b0eaf",
+      "target_body_sha256": "7312b7a10ecd147036f2168060e5666a4d7d57cde9b0428eb26f4d5d9d26a7fc",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 258
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "nature-not-understanding",
+      "source_id": "p50:s6",
+      "text": "The claim concerns differences within understanding, not its complete impossibility: even speakers who agree do not attach precisely identical content to a word. The qualification develops the differences introduced in50 rather than retracting the possibility of communication argued for earlier.",
+      "reason": "Prevent the compressed paradox from erasing its degree qualification.",
+      "evidence": [],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p50:s6",
+        "p50:s4",
+        "p50:s5",
+        "p50:s7"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p50:de:s6",
+      "target_unit": "nature-revision-16-55:p50:en:s5",
+      "source_version": "grundzuege-050-v1",
+      "target_version": "revision-text-ae8ac67a-b6b1-52ee-a41b-19e4df2c22c1",
+      "source_body_sha256": "7fa2a179f05ee34a1a2c3cf87797a92731efe8e53760f85713cff51eac8ef1ba",
+      "target_body_sha256": "f4174488cf834e035971e6e96ad96b862769e674cf508ef799012c3c9ad94b7e",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 215
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "reading-revised-50-15",
+      "text": "“The same words” follows the manuscript as Lindorfer and Trabant (2017: 190) print it. The 1906 edition, shown beside the English, has *derselben Laute*, ‘the same sounds’.",
+      "attribution": "Trans.",
+      "evidence": [],
+      "reason": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+      "status": "provisional; accepted in review nature-notes-16-55",
+      "source_ids": [
+        "p50:s15"
+      ],
+      "source_unit": "p50:de:s15",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 114
+      },
+      "authorship": "translator",
+      "source_id": "p50:s15",
+      "target_unit": "nature-revision-16-55:p50:en:s14",
+      "source_version": "grundzuege-050-v1",
+      "target_version": "revision-text-ae8ac67a-b6b1-52ee-a41b-19e4df2c22c1",
+      "source_body_sha256": "7fa2a179f05ee34a1a2c3cf87797a92731efe8e53760f85713cff51eac8ef1ba",
+      "target_body_sha256": "f4174488cf834e035971e6e96ad96b862769e674cf508ef799012c3c9ad94b7e"
+    },
+    {
+      "id": "nature-physiological",
+      "source_id": "p51:s2",
+      "text": "“Physiological” describes language’s inherited power over its users; “dynamic” describes their power to act upon it. Humboldt expressly marks the physiological term as an analogy applied to mental powers, not a claim about a measured bodily mechanism.",
+      "reason": "Resolve the demonstratives and explain the historically specific contrast.",
+      "evidence": [],
+      "attribution": "Trans.",
+      "source_ids": [
+        "p51:s2"
+      ],
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p51:de:s2",
+      "target_unit": "nature-revision-16-55:p51:en:s2",
+      "source_version": "grundzuege-051-v1",
+      "target_version": "revision-text-b9b81844-ab35-5e04-ad52-2de9321bfff8",
+      "source_body_sha256": "ea1e52c7ba8c79710f6187f67f704088b1347c49d80a80504dbb2adb92b32e6a",
+      "target_body_sha256": "54e84a9be6bfd01387ac253ae3e0390ebd8a373aa6a6c31f2defb539a8f0102a",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 307
+      },
+      "authorship": "translator"
+    },
+    {
+      "id": "nature-latitude",
+      "source_id": "p51:s4",
+      "source_ids": [
+        "p51:s4",
+        "p52:s8"
+      ],
+      "text": "The English takes “within a certain latitude” to qualify how far freedom’s limits can be recognized. It may instead describe the latitude within which freedom itself operates;52 uses the same word for the scope left to an individual.",
+      "reason": "Expose the consequential scope ambiguity instead of hiding it in a literal English comma frame.",
+      "evidence": [],
+      "attribution": "Trans.",
+      "status": "provisional; English and annotation review pending",
+      "source_unit": "p51:de:s4",
+      "target_unit": "nature-revision-16-55:p51:en:s4",
+      "source_version": "grundzuege-051-v1",
+      "target_version": "revision-text-b9b81844-ab35-5e04-ad52-2de9321bfff8",
+      "source_body_sha256": "ea1e52c7ba8c79710f6187f67f704088b1347c49d80a80504dbb2adb92b32e6a",
+      "target_body_sha256": "54e84a9be6bfd01387ac253ae3e0390ebd8a373aa6a6c31f2defb539a8f0102a",
+      "anchor": {
+        "after": "complete rendering block",
+        "offset_in_rendering": 325
+      },
+      "authorship": "translator"
+    }
+  ]
+}

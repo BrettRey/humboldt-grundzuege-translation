@@ -108,12 +108,12 @@
     ["“So-called savages”", "*So-called savages*"]
   ],
   "ENature.note:nature-abschliesst": [
-    ["“Brings much to a close”", "*Brings much to a close*"],
-    ["“Wears much away”", "‘Wears much away’"]
+    ["“Wears much away”", "*Wears much away*"]
   ],
   "ENature.note:nature-inclusive-we": [
     ["“we, including you”", "‘we, including you’"],
-    ["“we, excluding you”", "‘we, excluding you’"]
+    ["“we, excluding you”", "‘we, excluding you’"],
+    ["“In some languages”", "*In some languages*"]
   ],
   "ENature.note:nature-origin-parenthesis": [
     ["“not just … but also”", "*not just … but also*"],
@@ -128,7 +128,8 @@
   ],
   "ENature.note:nature-physiological": [
     ["“Physiological”", "*Physiological*"],
-    ["“dynamic”", "*dynamic*"]
+    ["“dynamic”", "*dynamic*"],
+    ["“The regularity of language”", "*The regularity of language*"]
   ],
   "ENature.note:nature-latitude": [
     ["“within a certain latitude”", "*within a certain latitude*"]
@@ -265,5 +266,24 @@
   "ESound.guide:sound-geltung": [
     ["Geltung varies", "*Geltung* varies"],
     ["Lautgeltung concerns", "*Lautgeltung* concerns"]
+  ],
+  "ENature.note:reading-revised-21-8": [
+    ["“The inner sense of hearing certainly operates in them”", "*The inner sense of hearing certainly operates in them*"]
+  ],
+  "ENature.note:reading-revised-30-2": [
+    ["“The concept of humanity”", "*The concept of humanity*"],
+    ["“modification”", "*modification*"]
+  ],
+  "ENature.note:reading-revised-36-1": [
+    ["“For this unity of human nature in the diversity of individuals”", "*For this unity of human nature in the diversity of individuals*"]
+  ],
+  "ENature.note:reading-revised-36-6": [
+    ["“The indeterminate”", "*The indeterminate*"]
+  ],
+  "ENature.note:reading-revised-39-14": [
+    ["“Should therefore be”", "*Should therefore be*"]
+  ],
+  "ENature.note:reading-revised-50-15": [
+    ["“The same words”", "*The same words*"]
   ]
 }

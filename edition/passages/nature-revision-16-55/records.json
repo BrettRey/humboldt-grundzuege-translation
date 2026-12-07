@@ -1,0 +1,2234 @@
+{
+  "format": "humboldt.passage",
+  "schema_version": 1,
+  "id": "nature-revision-16-55",
+  "requires_versions": [
+    "revision-text-9100601e-42eb-5e40-b05c-06702f6cd852",
+    "revision-text-816a4cad-2a08-562d-9934-abd21088a673",
+    "revision-text-7e51f927-b5d7-5c0b-bed4-cd1ceba7d837",
+    "revision-text-ac7689ff-6612-5c0a-96d0-1079a353a8d2",
+    "revision-text-aaae6e9d-9d55-505e-a5d1-b23df4ecaa74",
+    "revision-text-59032c08-274b-5ee1-ab90-64168d65f415",
+    "revision-text-cbd32d2b-fbcd-531f-82ef-f1fb5f128668",
+    "revision-text-a4b96bf7-81ff-5b55-9ec8-c9c4c039d8ce",
+    "revision-text-9bad6634-02b0-509b-bcd6-a4d828d287d4",
+    "revision-text-a1594d5c-a547-5282-a8a9-227f60af1287",
+    "revision-text-67f71c7b-0c0a-5798-bc01-8212131896d9",
+    "revision-text-072b0b1e-e615-5e33-be1e-11ba3e518d1b",
+    "revision-text-edda4fc0-f42c-54a0-b2f4-33d07f0e3a26",
+    "revision-text-04a517bd-6741-5dd7-8e98-4d89c1cd55d9",
+    "revision-text-ba325439-5718-5e5c-8e53-9b3c05e6f7a6",
+    "revision-text-795171e7-ced5-5527-9f07-052d671da5a5",
+    "revision-text-4fa75f34-f2b4-5f67-8a65-0ebb24ba35f1",
+    "revision-text-0936117b-d34a-5b08-a548-9e937e6c7614",
+    "revision-text-f0f8db3f-10c6-5825-b004-6508c0ee61c4",
+    "revision-text-74cd4ea6-361b-5484-a45c-7aa2d2e6eefe",
+    "revision-text-73d3772b-c7d8-5994-9398-6c16b75d14a1",
+    "revision-text-0ef8d9e2-6495-5bc1-b718-fc6e2e919dc5",
+    "revision-text-87d15f5a-f082-5c8e-97aa-eb9842392612",
+    "revision-text-b73e9d40-84c6-5c1b-b22e-8733587d19c8",
+    "revision-text-ae8ac67a-b6b1-52ee-a41b-19e4df2c22c1",
+    "revision-text-b9b81844-ab35-5e04-ad52-2de9321bfff8"
+  ],
+  "layouts": [
+    {
+      "analysis_id": "nature-revision-16-55:p18:en:layout",
+      "label": "§18",
+      "paragraph_id": "nature-revision-16-55:p18:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p18:en:s1",
+          "kind": "rendering",
+          "label": "§18 rendering 1",
+          "source_units": [
+            "p18:de:s1"
+          ],
+          "text": "Our first task must therefore be to sketch the general type of language, at least in its basic features, and then to examine what division of all the material to be treated in this chapter might follow from it."
+        }
+      ],
+      "source_version": "grundzuege-018-v1",
+      "version_id": "revision-text-9100601e-42eb-5e40-b05c-06702f6cd852"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p19:en:layout",
+      "label": "§19",
+      "paragraph_id": "nature-revision-16-55:p19:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p19:en:s1",
+          "kind": "rendering",
+          "label": "§19 rendering 1",
+          "source_units": [
+            "p19:de:s1"
+          ],
+          "text": "I take here the mental process of language in its widest scope, considering language not only in relation to discourse and its stock of word elements, as its immediate product, but also in relation to its influence on the capacity for thought and feeling."
+        },
+        {
+          "id": "nature-revision-16-55:p19:en:s2",
+          "kind": "rendering",
+          "label": "§19 rendering 2",
+          "source_units": [
+            "p19:de:s2"
+          ],
+          "text": "We consider the whole course by which language, proceeding from the mind, acts back upon the mind."
+        }
+      ],
+      "source_version": "grundzuege-019-v1",
+      "version_id": "revision-text-816a4cad-2a08-562d-9934-abd21088a673"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p21:en:layout",
+      "label": "§21",
+      "paragraph_id": "nature-revision-16-55:p21:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p21:en:s1",
+          "kind": "rendering",
+          "label": "§21 rendering 1",
+          "source_units": [
+            "p21:de:s2"
+          ],
+          "text": "Articulation rests on the mind's power over the organs of speech, compelling them to treat sound in a way that corresponds to the form of the mind's own operation."
+        },
+        {
+          "id": "nature-revision-16-55:p21:en:s2",
+          "kind": "rendering",
+          "label": "§21 rendering 2",
+          "source_units": [
+            "p21:de:s3"
+          ],
+          "text": "What brings this form and articulation together, as though in a connecting medium, is that both divide their domains into elementary parts whose combination invariably produces wholes that carry within themselves the striving to become parts of new wholes."
+        },
+        {
+          "id": "nature-revision-16-55:p21:en:s3",
+          "kind": "rendering",
+          "label": "§21 rendering 3",
+          "source_units": [
+            "p21:de:s4"
+          ],
+          "text": "Besides this power, however, the mind also contains an urge to make such use of the organs of speech, an urge communicated to those organs themselves; and the production of language rests on this power and this urge even independently of noise audible to the ear."
+        },
+        {
+          "id": "nature-revision-16-55:p21:en:s4",
+          "kind": "rendering",
+          "label": "§21 rendering 4",
+          "source_units": [
+            "p21:de:s5"
+          ],
+          "text": "The example of deaf-mutes teaches us that language remains possible even without perceived sound, and is therefore wholly inward."
+        },
+        {
+          "id": "nature-revision-16-55:p21:en:s5",
+          "kind": "rendering",
+          "label": "§21 rendering 5",
+          "source_units": [
+            "p21:de:s6"
+          ],
+          "text": "Every avenue of access to them through the ear is closed, yet they learn to understand what is spoken from the movements of the speaker's organs of speech and then from writing; they themselves speak when the position and movement of their organs of speech are guided."
+        },
+        {
+          "id": "nature-revision-16-55:p21:en:s6",
+          "kind": "rendering",
+          "label": "§21 rendering 6",
+          "source_units": [
+            "p21:de:s7"
+          ],
+          "text": "This can happen only through the faculty of articulation that they too possess: through the connection between their thinking and their organs of speech, they learn to guess, in another person, one member of this connection—the person's thinking—from the other, the movement of that person's organs of speech."
+        },
+        {
+          "id": "nature-revision-16-55:p21:en:s7",
+          "kind": "rendering",
+          "label": "§21 rendering 7",
+          "source_units": [
+            "p21:de:s8",
+            "p21:de:s9"
+          ],
+          "text": "The sound we hear reveals itself to them through the position and movement of the organs; they perceive its articulation without its noise. However, the inner sense of hearing certainly operates in them, even if the outer ear is closed; perhaps even in their mode of conception, inaccessible to us, something else sensory is placed before their imagination in place of the missing noise; but in any event, a remarkable division of articulated sound takes place in them."
+        },
+        {
+          "id": "nature-revision-16-55:p21:en:s8",
+          "kind": "rendering",
+          "label": "§21 rendering 8",
+          "source_units": [
+            "p21:de:s10"
+          ],
+          "text": "They really do understand language, since they learn to read and write alphabetically and even to speak themselves, rather than merely understanding thought through signs or pictures."
+        },
+        {
+          "id": "nature-revision-16-55:p21:en:s9",
+          "kind": "rendering",
+          "label": "§21 rendering 9",
+          "source_units": [
+            "p21:de:s11"
+          ],
+          "text": "They learn to speak, not merely because they possess reason like other human beings, but specifically because they also possess a capacity for language: an accord between their thinking and their organs of speech, and an urge to make the two act together, both essentially grounded in their human nature, though it is mutilated in one respect."
+        }
+      ],
+      "source_version": "grundzuege-021-v1",
+      "version_id": "revision-text-7e51f927-b5d7-5c0b-bed4-cd1ceba7d837"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p24:en:layout",
+      "label": "§24",
+      "paragraph_id": "nature-revision-16-55:p24:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p24:en:s1",
+          "kind": "rendering",
+          "label": "§24 rendering 1",
+          "source_units": [
+            "p24:de:s1"
+          ],
+          "text": "Thinking is a mental act, but through its need for language it becomes an impulse towards a bodily act."
+        },
+        {
+          "id": "nature-revision-16-55:p24:en:s2",
+          "kind": "rendering",
+          "label": "§24 rendering 2",
+          "source_units": [
+            "p24:de:s2"
+          ],
+          "text": "It is a progressive unfolding, a purely inward movement in which nothing lasting, steady or at rest can be assumed, but at the same time a longing to pass from darkness into light, from limitation into infinity."
+        },
+        {
+          "id": "nature-revision-16-55:p24:en:s3",
+          "kind": "rendering",
+          "label": "§24 rendering 3",
+          "source_units": [
+            "p24:de:s3"
+          ],
+          "text": "In the human being, whose twofold nature is fused into one, this striving naturally turns outwards. Through the mediation of the organs of speech, it finds in air—the finest and most easily moved of all the elements, whose apparent incorporeality corresponds to the mind even at the sensory level—a material wonderfully suited to it: a material in which, given the upright human posture, discourse flows freely and calmly from lips to ear, which carries to us the light of the heavenly bodies, and which extends into infinity without visible bounds."
+        }
+      ],
+      "source_version": "grundzuege-024-v1",
+      "version_id": "revision-text-ac7689ff-6612-5c0a-96d0-1079a353a8d2"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p25:en:layout",
+      "label": "§25",
+      "paragraph_id": "nature-revision-16-55:p25:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p25:en:s1",
+          "kind": "rendering",
+          "label": "§25 rendering 1",
+          "source_units": [
+            "p25:de:s3"
+          ],
+          "text": "For no kind of representation can be regarded as the mere contemplation of an object already present."
+        },
+        {
+          "id": "nature-revision-16-55:p25:en:s2",
+          "kind": "rendering",
+          "label": "§25 rendering 2",
+          "source_units": [
+            "p25:de:s4"
+          ],
+          "text": "The activity of the senses must unite synthetically with the mind's inner act; the representation breaks free from this union, becomes an object confronting the subjective power, and, perceived anew as such, returns into that power. But for this, language is indispensable. For in it, as the mental striving forces its way through the lips, the product of it returns to one's own ear. The representation is thus transferred into actual objectivity, without thereby being withdrawn from subjectivity. Only language can accomplish this, and without it, where language operates, the always silently proceeding transfer is the formation of the concept, and hence all true thinking is impossible."
+        },
+        {
+          "id": "nature-revision-16-55:p25:en:s3",
+          "kind": "rendering",
+          "label": "§25 rendering 3",
+          "source_units": [
+            "p25:de:s5"
+          ],
+          "text": "Thus, quite apart from communication between human beings, speaking is a necessary condition of the individual's thinking in secluded solitude."
+        },
+        {
+          "id": "nature-revision-16-55:p25:en:s4",
+          "kind": "rendering",
+          "label": "§25 rendering 4",
+          "source_units": [
+            "p25:de:s6",
+            "p25:de:s7"
+          ],
+          "text": "In its actual manifestation, however, language develops only socially; and a human being understands himself only by having tried and tested the intelligibility of his words on others."
+        }
+      ],
+      "source_version": "grundzuege-025-v1",
+      "version_id": "revision-text-aaae6e9d-9d55-505e-a5d1-b23df4ecaa74"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p26:de:layout",
+      "label": "§26",
+      "paragraph_id": "nature-revision-16-55:p26:de:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p26:de:s1",
+          "kind": "sentence",
+          "label": "§26, de source block1",
+          "text": "Wenn der unarticulirte Laut, wie immer bei den Thieren, und bisweilen beim Menschen, die Stelle der Sprache vertritt, so entpresst ihn entweder, wie bei widrigen Empfindungen, die Noth, oder es liegt ihm Absicht zum Grunde, indem er lockt, warnt, zur Hülfe herbeiruft, oder er entströmt, ohne Noth und Absicht, dem frohen Gefühle des Daseyns, dem Gefallen am Schmettern der Töne."
+        },
+        {
+          "id": "nature-revision-16-55:p26:de:s2",
+          "kind": "sentence",
+          "label": "§26, de source block2",
+          "text": "Das Letzte ist das Poëtische, ein aufglimmender Funke in der thierischen Dumpfheit."
+        },
+        {
+          "id": "nature-revision-16-55:p26:de:s3",
+          "kind": "sentence",
+          "label": "§26, de source block3",
+          "text": "Diese verschiedenen Arten der Laute sind unter den mehr oder minder stummen und klangreichen Geschlechtern der Thiere sehr ungleich vertheilt, und verhältnissmässig wenigen ist die höhere und freudigere Gattung geworden."
+        },
+        {
+          "id": "nature-revision-16-55:p26:de:s4",
+          "kind": "sentence",
+          "label": "§26, de source block4",
+          "text": "Es wäre auch für die Sprache belehrend, aber vielleicht unmöglich, zu ergründen, woher diese Verschiedenheit stammt."
+        },
+        {
+          "id": "nature-revision-16-55:p26:de:s5",
+          "kind": "sentence",
+          "label": "§26, de source block5",
+          "text": "Dass die Vögel allein den Gesang besitzen, liesse sich vielleicht daraus erklären, dass sie freier, als alle andre Thiere, in dem Elemente des Tons, und in seinen reineren Regionen leben, wenn nicht so viele Gattungen derselben, gleich den auf der Erde wandelnden Thieren, an wenige einförmige Laute gebunden wären."
+        }
+      ],
+      "version_id": "revision-text-a7205cf9-31b2-519d-a54e-0e39ae767012"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p26:en:layout",
+      "label": "§26",
+      "paragraph_id": "nature-revision-16-55:p26:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p26:en:s1",
+          "kind": "rendering",
+          "label": "§26 rendering 1",
+          "source_units": [
+            "nature-revision-16-55:p26:de:s1"
+          ],
+          "text": "When unarticulated sound takes the place of language, as it always does in animals and sometimes in human beings, it is either wrung out by distress, as with unpleasant sensations, or prompted by an intention, as when it entices, warns or calls for help; or else it flows, without distress or intention, from the joyful feeling of existence, from delight in the ringing out of sounds."
+        },
+        {
+          "id": "nature-revision-16-55:p26:en:s2",
+          "kind": "rendering",
+          "label": "§26 rendering 2",
+          "source_units": [
+            "nature-revision-16-55:p26:de:s2"
+          ],
+          "text": "This last is the poetic element, a spark beginning to glow in animal dullness."
+        },
+        {
+          "id": "nature-revision-16-55:p26:en:s3",
+          "kind": "rendering",
+          "label": "§26 rendering 3",
+          "source_units": [
+            "nature-revision-16-55:p26:de:s3"
+          ],
+          "text": "These different kinds of sounds are distributed very unevenly among the more or less mute or richly voiced kinds of animals, and the higher and more joyful kind has fallen to comparatively few."
+        },
+        {
+          "id": "nature-revision-16-55:p26:en:s4",
+          "kind": "rendering",
+          "label": "§26 rendering 4",
+          "source_units": [
+            "nature-revision-16-55:p26:de:s4"
+          ],
+          "text": "Discovering the source of this difference would also be instructive for language, but perhaps remains always impossible."
+        },
+        {
+          "id": "nature-revision-16-55:p26:en:s5",
+          "kind": "rendering",
+          "label": "§26 rendering 5",
+          "source_units": [
+            "nature-revision-16-55:p26:de:s5"
+          ],
+          "text": "The fact that birds alone possess song might perhaps be explained by their living more freely than all other animals in the element of sound, and in its purer regions, were it not that so many kinds of birds, like the animals that walk upon the earth, are confined to a few monotonous sounds."
+        }
+      ],
+      "source_version": "revision-text-a7205cf9-31b2-519d-a54e-0e39ae767012",
+      "version_id": "revision-text-59032c08-274b-5ee1-ab90-64168d65f415"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p27:en:layout",
+      "label": "§27",
+      "paragraph_id": "nature-revision-16-55:p27:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p27:en:s1",
+          "kind": "rendering",
+          "label": "§27 rendering 1",
+          "source_units": [
+            "p27:de:s3"
+          ],
+          "text": "It is surely among the most erroneous claims to attribute the emergence of languages principally to the need for mutual assistance, and what flows immediately from this, to prescribe to them a definite circle of expressions in an imagined state of nature."
+        },
+        {
+          "id": "nature-revision-16-55:p27:en:s2",
+          "kind": "rendering",
+          "label": "§27 rendering 2",
+          "source_units": [
+            "p27:de:s4"
+          ],
+          "text": "Human beings are not so needy, and unarticulated sounds would have sufficed for that purpose, as we see in animals."
+        },
+        {
+          "id": "nature-revision-16-55:p27:en:s3",
+          "kind": "rendering",
+          "label": "§27 rendering 3",
+          "source_units": [
+            "p27:de:s5"
+          ],
+          "text": "Language is wholly human, even in its beginnings, and extends purposelessly to all objects of sensory perception and inner processing."
+        },
+        {
+          "id": "nature-revision-16-55:p27:en:s4",
+          "kind": "rendering",
+          "label": "§27 rendering 4",
+          "source_units": [
+            "p27:de:s6"
+          ],
+          "text": "Even the languages of the so-called savages, and precisely those languages, display an abundance and variety of expressions that everywhere exceed need. Words flow forth willingly, without necessity or intention, from the breast, and there is probably no wandering family in any wilderness that does not already have its songs. For the human being, considered as an animal species, is essentially a singing creature, only one that joins ideas to its tones."
+        },
+        {
+          "id": "nature-revision-16-55:p27:en:s5",
+          "kind": "rendering",
+          "label": "§27 rendering 5",
+          "source_units": [
+            "p27:de:s7"
+          ],
+          "text": "The far more essential sensible cause of the emergence of language, since one is here seeking such a cause, is delight in speaking, and hence the degree to which a people is taciturn or talkative has such an important influence on the formation of languages."
+        }
+      ],
+      "source_version": "grundzuege-027-v1",
+      "version_id": "revision-text-cbd32d2b-fbcd-531f-82ef-f1fb5f128668"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p28:en:layout",
+      "label": "§28",
+      "paragraph_id": "nature-revision-16-55:p28:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p28:en:s1",
+          "kind": "rendering",
+          "label": "§28 rendering 1",
+          "source_units": [
+            "p28:de:s1"
+          ],
+          "text": "Even in their noblest strivings, human beings must always be considered in their whole nature, one side of which they share with animality; hence in language too we must not overlook the mere sounding through which, as it were, animal sound passes into articulated sound."
+        },
+        {
+          "id": "nature-revision-16-55:p28:en:s2",
+          "kind": "rendering",
+          "label": "§28 rendering 2",
+          "source_units": [
+            "p28:de:s2"
+          ],
+          "text": "The first thing to observe here is the relation of this sounding to the designation of ideas."
+        },
+        {
+          "id": "nature-revision-16-55:p28:en:s3",
+          "kind": "rendering",
+          "label": "§28 rendering 3",
+          "source_units": [
+            "p28:de:s3"
+          ],
+          "text": "It may be compared with colouring in painting."
+        },
+        {
+          "id": "nature-revision-16-55:p28:en:s4",
+          "kind": "rendering",
+          "label": "§28 rendering 4",
+          "source_units": [
+            "p28:de:s4"
+          ],
+          "text": "Languages are sometimes richer in it, sometimes poorer, sometimes freer of resounding noise, sometimes more overloaded with it."
+        },
+        {
+          "id": "nature-revision-16-55:p28:en:s5",
+          "kind": "rendering",
+          "label": "§28 rendering 5",
+          "source_units": [
+            "p28:de:s5"
+          ],
+          "text": "It also happens, however, that languages, either generally or at certain stages of development, mix into actual language a greater or lesser amount of ringing out devoid of ideas, using syllables and even words without any definite effect on the sense, almost solely to fill out the sound."
+        },
+        {
+          "id": "nature-revision-16-55:p28:en:s6",
+          "kind": "rendering",
+          "label": "§28 rendering 6",
+          "source_units": [
+            "p28:de:s6"
+          ],
+          "text": "A certain feeling may admittedly attach to all expressions of this kind, but that is also possible with unarticulated sound."
+        },
+        {
+          "id": "nature-revision-16-55:p28:en:s7",
+          "kind": "rendering",
+          "label": "§28 rendering 7",
+          "source_units": [
+            "p28:de:s7"
+          ],
+          "text": "Through the cultivation of language, these mere filler words either disappear or, in the more favourable case, become, through more artful elaboration, signs of finer nuances of ideas or of their connections."
+        }
+      ],
+      "source_version": "grundzuege-028-v1",
+      "version_id": "revision-text-a4b96bf7-81ff-5b55-9ec8-c9c4c039d8ce"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p29:en:layout",
+      "label": "§29",
+      "paragraph_id": "nature-revision-16-55:p29:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p29:en:s1",
+          "kind": "rendering",
+          "label": "§29 rendering 1",
+          "source_units": [
+            "p29:de:s3"
+          ],
+          "text": "Although the alphabet of all humanity is enclosed within certain limits that are not even very wide, every people with a language of its own nevertheless also has its own sound system: in the exclusion of certain sounds, the preference for others, the assignment of different sounds to designate different concepts, the treatment of sounds in their combinations, and so forth."
+        },
+        {
+          "id": "nature-revision-16-55:p29:en:s2",
+          "kind": "rendering",
+          "label": "§29 rendering 2",
+          "source_units": [
+            "p29:de:s4"
+          ],
+          "text": "This may be compared with the different cries and vocal modes of the kinds of animals."
+        },
+        {
+          "id": "nature-revision-16-55:p29:en:s3",
+          "kind": "rendering",
+          "label": "§29 rendering 3",
+          "source_units": [
+            "p29:de:s5"
+          ],
+          "text": "Even though progressive development wears much away, there is nevertheless something fixed in this, something characteristic of a stock, deeply grounded in modifications of the organs of speech and in the feeling for sound."
+        },
+        {
+          "id": "nature-revision-16-55:p29:en:s4",
+          "kind": "rendering",
+          "label": "§29 rendering 4",
+          "source_units": [
+            "p29:de:s7"
+          ],
+          "text": "The sound system therefore has the most significant influence on the most essential parts of every language; it is the first thing in which one must gain a thoroughly firm footing."
+        },
+        {
+          "id": "nature-revision-16-55:p29:en:s5",
+          "kind": "rendering",
+          "label": "§29 rendering 5",
+          "source_units": [
+            "p29:de:s8"
+          ],
+          "text": "Admittedly, this leads into a laborious investigation of elements, often descending into minutiae; yet the total impression of languages rests entirely on particulars that are minute in themselves, and nothing is so incompatible with studying languages as wanting to seek in them only what is great, intellectual and predominant."
+        },
+        {
+          "id": "nature-revision-16-55:p29:en:s6",
+          "kind": "rendering",
+          "label": "§29 rendering 6",
+          "source_units": [
+            "p29:de:s9"
+          ],
+          "text": "Close attention to every grammatical subtlety, and the splitting of words into their elements, are absolutely necessary if we are not to expose all our judgements about structure, and even about descent, to error."
+        }
+      ],
+      "source_version": "grundzuege-029-v1",
+      "version_id": "revision-text-9bad6634-02b0-509b-bcd6-a4d828d287d4"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p30:en:layout",
+      "label": "§30",
+      "paragraph_id": "nature-revision-16-55:p30:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p30:en:s1",
+          "kind": "rendering",
+          "label": "§30 rendering 1",
+          "source_units": [
+            "p30:de:s1"
+          ],
+          "text": "The most important reason why language needs to act outwards through sound is sociability, towards which human beings are unconditionally directed by their nature."
+        },
+        {
+          "id": "nature-revision-16-55:p30:en:s2",
+          "kind": "rendering",
+          "label": "§30 rendering 2",
+          "source_units": [
+            "p30:de:s2"
+          ],
+          "text": "Sociability contains two things, though joined in the concept of humanity: first, that all human powers develop fully only in society; and second, that there is something common to the entire human race, of which each individual possesses a particular modification carrying within it the desire for completion through the others."
+        },
+        {
+          "id": "nature-revision-16-55:p30:en:s3",
+          "kind": "rendering",
+          "label": "§30 rendering 3",
+          "source_units": [
+            "p30:de:s3"
+          ],
+          "text": "Both are especially important precisely in the case of language."
+        },
+        {
+          "id": "nature-revision-16-55:p30:en:s4",
+          "kind": "rendering",
+          "label": "§30 rendering 4",
+          "source_units": [
+            "p30:de:s4"
+          ],
+          "text": "For the greater and more animated the combined social action upon language, the more it gains, other things being equal; and the possibility of mutual understanding rests on the common element just mentioned, insofar as it contains the means for the mutual development of language."
+        }
+      ],
+      "source_version": "grundzuege-030-v1",
+      "version_id": "revision-text-a1594d5c-a547-5282-a8a9-227f60af1287"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p31:en:layout",
+      "label": "§31",
+      "paragraph_id": "nature-revision-16-55:p31:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p31:en:s1",
+          "kind": "rendering",
+          "label": "§31 rendering 1",
+          "source_units": [
+            "p31:de:s1"
+          ],
+          "text": "Sociability, too, cannot be derived from mere need without taking a one-sided view."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s2",
+          "kind": "rendering",
+          "label": "§31 rendering 2",
+          "source_units": [
+            "p31:de:s2"
+          ],
+          "text": "It does not rest on need even in animals."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s3",
+          "kind": "rendering",
+          "label": "§31 rendering 3",
+          "source_units": [
+            "p31:de:s3"
+          ],
+          "text": "Hardly any animal is so self-sufficient in its strength as the elephant, which nevertheless lives predominantly in herds."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s4",
+          "kind": "rendering",
+          "label": "§31 rendering 4",
+          "source_units": [
+            "p31:de:s4"
+          ],
+          "text": "Even in animals, therefore, the inclination towards sociability, greater in some kinds and lesser in others, arises from causes lying much deeper in their nature."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s5",
+          "kind": "rendering",
+          "label": "§31 rendering 5",
+          "source_units": [
+            "p31:de:s5"
+          ],
+          "text": "Yet it is impossible for us to fathom these causes, because we can form no conception of the animals' nevertheless undeniable ability to perceive, to feel and to connect perceptions."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s6",
+          "kind": "rendering",
+          "label": "§31 rendering 6",
+          "source_units": [
+            "p31:de:s6"
+          ],
+          "text": "In human beings, however, thinking is essentially bound to social existence; quite apart from all bodily relations and relations of feeling, a human being needs a 'you' corresponding to the 'I' merely in order to think. This has already been mentioned above (25), but requires further elaboration here. A concept attains its definiteness and clarity only by being reflected back from another power of thought."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s7",
+          "kind": "rendering",
+          "label": "§31 rendering 7",
+          "source_units": [
+            "p31:de:s7"
+          ],
+          "text": "The concept is produced, as we saw in the preceding section, by breaking free from the moving mass of the activity of representing and forming itself into an object confronting the subject."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s8",
+          "kind": "rendering",
+          "label": "§31 rendering 8",
+          "source_units": [
+            "p31:de:s8"
+          ],
+          "text": "It is not enough, however, for this division to occur within the subject alone; objectivity is completed only when the person forming representations actually beholds the thought outside himself, which is possible only in another being who, like himself, forms representations and thinks."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s9",
+          "kind": "rendering",
+          "label": "§31 rendering 9",
+          "source_units": [
+            "p31:de:s9"
+          ],
+          "text": "But language is the only mediator between one power of thought and another, and so here too its necessity for the completion of thought emerges."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s10",
+          "kind": "rendering",
+          "label": "§31 rendering 10",
+          "source_units": [
+            "p31:de:s10"
+          ],
+          "text": "There is also an unalterable dualism in language itself, and all speaking rests on address and reply."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s11",
+          "kind": "rendering",
+          "label": "§31 rendering 11",
+          "source_units": [
+            "p31:de:s11"
+          ],
+          "text": "The word is not a thing; rather, in relation to things, it is something subjective. Nevertheless, in the thinker's mind it is to become an object, produced by that mind and acting back upon it."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s12",
+          "kind": "rendering",
+          "label": "§31 rendering 12",
+          "source_units": [
+            "p31:de:s12"
+          ],
+          "text": "There remains so disconcerting a chasm between the word and its object; the word, born only in the individual, so closely resembles a merely apparent object; and language can be brought into reality only in such a way that a new attempt links itself to a daring one. The word must therefore acquire reality in someone who hears and replies."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s13",
+          "kind": "rendering",
+          "label": "§31 rendering 13",
+          "source_units": [
+            "p31:de:s13"
+          ],
+          "text": "The pronoun expresses this original type of all languages by distinguishing the second person from the third."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s14",
+          "kind": "rendering",
+          "label": "§31 rendering 14",
+          "source_units": [
+            "p31:de:s14"
+          ],
+          "text": "'I' and 'he' are, in and of themselves, as one thinks of either, necessarily opposed to one another, different objects, and with them everything is also exhausted, for in other words they mean 'I' and 'not-I'."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s15",
+          "kind": "rendering",
+          "label": "§31 rendering 15",
+          "source_units": [
+            "p31:de:s15"
+          ],
+          "text": "'You', however, is a 'he' set opposite the 'I'."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s16",
+          "kind": "rendering",
+          "label": "§31 rendering 16",
+          "source_units": [
+            "p31:de:s16"
+          ],
+          "text": "Whereas 'I' and 'he' rest on inner and outer perception, 'you' contains spontaneity of choice."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s17",
+          "kind": "rendering",
+          "label": "§31 rendering 17",
+          "source_units": [
+            "p31:de:s17"
+          ],
+          "text": "It too is a 'not-I', but not, like 'he', in the sphere of all beings; it belongs to another sphere, that of action shared through influence."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s18",
+          "kind": "rendering",
+          "label": "§31 rendering 18",
+          "source_units": [
+            "p31:de:s18"
+          ],
+          "text": "As a result, 'he' itself now contains, besides the 'not-I', a 'not-you' as well, and stands opposed not merely to one of them but to both."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s19",
+          "kind": "rendering",
+          "label": "§31 rendering 19",
+          "source_units": [
+            "p31:de:s19"
+          ],
+          "text": "The fact that the same pronominal form runs through all languages shows that, according to the feeling of all peoples, speaking essentially presupposes that the speaker distinguishes, opposite himself, one addressee from everyone else."
+        },
+        {
+          "id": "nature-revision-16-55:p31:en:s20",
+          "kind": "rendering",
+          "label": "§31 rendering 20",
+          "source_units": [
+            "p31:de:s20"
+          ],
+          "text": "In some languages, particular care is even shown in singling out the second person by using different forms in the first person plural as well to indicate whether the addressee is included or excluded."
+        }
+      ],
+      "source_version": "grundzuege-031-v1",
+      "version_id": "revision-text-67f71c7b-0c0a-5798-bc01-8212131896d9"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p32:en:layout",
+      "label": "§32",
+      "paragraph_id": "nature-revision-16-55:p32:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p32:en:s1",
+          "kind": "rendering",
+          "label": "§32 rendering 1",
+          "source_units": [
+            "p32:de:s1"
+          ],
+          "text": "We have seen that the concept of sociability cannot be dispensed with when we try to analyse the simple act of thinking. The same recurs incessantly in human mental life; social communication provides human beings with conviction and stimulation."
+        },
+        {
+          "id": "nature-revision-16-55:p32:en:s2",
+          "kind": "rendering",
+          "label": "§32 rendering 2",
+          "source_units": [
+            "p32:de:s2"
+          ],
+          "text": "The power of thought needs something like itself and yet separate from it."
+        },
+        {
+          "id": "nature-revision-16-55:p32:en:s3",
+          "kind": "rendering",
+          "label": "§32 rendering 3",
+          "source_units": [
+            "p32:de:s3"
+          ],
+          "text": "What is like it kindles it; what is separate from it gives it a touchstone for the reality of its inner productions."
+        },
+        {
+          "id": "nature-revision-16-55:p32:en:s4",
+          "kind": "rendering",
+          "label": "§32 rendering 4",
+          "source_units": [
+            "p32:de:s4"
+          ],
+          "text": "Although the source of truth, of what is unconditionally fixed, can lie for human beings only within themselves, the struggle of their mental striving towards it is always beset by dangers of deception. Feeling clearly and immediately only their changeable limitation, they must even regard truth as something lying outside themselves, and the most powerful means of approaching it and measuring their distance from it is social union with others."
+        },
+        {
+          "id": "nature-revision-16-55:p32:en:s5",
+          "kind": "rendering",
+          "label": "§32 rendering 5",
+          "source_units": [
+            "p32:de:s5"
+          ],
+          "text": "Language is thus a necessary requirement both for the initial production of thought and for the progressive development of the mind."
+        }
+      ],
+      "source_version": "grundzuege-032-v1",
+      "version_id": "revision-text-072b0b1e-e615-5e33-be1e-11ba3e518d1b"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p33:en:layout",
+      "label": "§33",
+      "paragraph_id": "nature-revision-16-55:p33:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p33:en:s1",
+          "kind": "rendering",
+          "label": "§33 rendering 1",
+          "source_units": [
+            "p33:de:s1"
+          ],
+          "text": "Mental communication, in passing from one person to another, presupposes in the latter something common to both."
+        },
+        {
+          "id": "nature-revision-16-55:p33:en:s2",
+          "kind": "rendering",
+          "label": "§33 rendering 2",
+          "source_units": [
+            "p33:de:s2"
+          ],
+          "text": "We understand a word we hear only because we could have said it ourselves."
+        },
+        {
+          "id": "nature-revision-16-55:p33:en:s3",
+          "kind": "rendering",
+          "label": "§33 rendering 3",
+          "source_units": [
+            "p33:de:s3"
+          ],
+          "text": "Nothing can be present in the soul except through its own activity, and understanding, just as much as speaking, is a stimulation of the power of language: in its inward receptivity in the former case, as in its outward activity in the latter. Hence it is also so natural for a person immediately to say again what has just been understood."
+        },
+        {
+          "id": "nature-revision-16-55:p33:en:s4",
+          "kind": "rendering",
+          "label": "§33 rendering 4",
+          "source_units": [
+            "p33:de:s4"
+          ],
+          "text": "Language therefore lies within every human being in its full extent; but this means only that everyone possesses a striving, regulated through the impulse and limitation supplied by a power modified in a particular way, gradually to produce the whole language, or to understand it when produced, as external or internal occasions call for it."
+        },
+        {
+          "id": "nature-revision-16-55:p33:en:s5",
+          "kind": "rendering",
+          "label": "§33 rendering 5",
+          "source_units": [
+            "p33:de:s5"
+          ],
+          "text": "This modifying power, like every power, is an individual one, but it is individualized according to all those generic concepts by virtue of which each genus can be taken as an individual in relation to a higher, more general genus."
+        },
+        {
+          "id": "nature-revision-16-55:p33:en:s6",
+          "kind": "rendering",
+          "label": "§33 rendering 6",
+          "source_units": [
+            "p33:de:s6"
+          ],
+          "text": "It is thus the general power of language, determined by the ethnic stock, the nation and the dialect; then, with its sound signs established, further determined in its manner of use by all the inner qualities and external contingencies that seize the inner life powerfully enough to make their effect perceptible in language; and finally determined by the individuality that can no longer be brought under any more general category."
+        },
+        {
+          "id": "nature-revision-16-55:p33:en:s7",
+          "kind": "rendering",
+          "label": "§33 rendering 7",
+          "source_units": [
+            "p33:de:s7"
+          ],
+          "text": "Each of these levels, ascending to the most general, forms a linguistic sphere bounded by what is common to everything included within it and by what differs from everything outside it."
+        },
+        {
+          "id": "nature-revision-16-55:p33:en:s8",
+          "kind": "rendering",
+          "label": "§33 rendering 8",
+          "source_units": [
+            "p33:de:s8"
+          ],
+          "text": "Every general investigation of language must therefore, for each of the various points under consideration—for example, the alphabet—delineate the limits of human language in general as they factually arise, distinguish within this broad domain the smaller, mutually subordinate classes of languages, and everywhere examine whether and how the peculiarities of each of these can be subsumed under a concept. For it is the purpose of every historically philosophical investigation, and above all of the investigation of language, to seek out how the particular, in its historical existence, forms a whole given by the idea."
+        }
+      ],
+      "source_version": "grundzuege-033-v1",
+      "version_id": "revision-text-edda4fc0-f42c-54a0-b2f4-33d07f0e3a26"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p34:en:layout",
+      "label": "§34",
+      "paragraph_id": "nature-revision-16-55:p34:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p34:en:s1",
+          "kind": "rendering",
+          "label": "§34 rendering 1",
+          "source_units": [
+            "p34:de:s1"
+          ],
+          "text": "Every multiplicity of things alike in kind brings this task with it, and it becomes a doubly urgent necessity where the investigation, as in the case of language, is not merely to lead to recognizing and presenting, but at the same time and chiefly to act back in a formative way."
+        },
+        {
+          "id": "nature-revision-16-55:p34:en:s2",
+          "kind": "rendering",
+          "label": "§34 rendering 2",
+          "source_units": [
+            "p34:de:s2"
+          ],
+          "text": "The general interconnectedness of languages is indeed explained by the similarity in kind of human nature, in which similar powers operate according to the same laws."
+        },
+        {
+          "id": "nature-revision-16-55:p34:en:s3",
+          "kind": "rendering",
+          "label": "§34 rendering 3",
+          "source_units": [
+            "p34:de:s3"
+          ],
+          "text": "But a deeper investigation and fuller appreciation of language seem to me to lead much further, to a point towards which I have so far sought to prepare the way only through less demanding reflections, and at which no further explanation is possible; just as, indeed, no metaphysical investigation—that is, one directed toward an inquiry into being in itself—can lead further than the endpoint of what is to be explained."
+        },
+        {
+          "id": "nature-revision-16-55:p34:en:s4",
+          "kind": "rendering",
+          "label": "§34 rendering 4",
+          "source_units": [
+            "p34:de:s4"
+          ],
+          "text": "To me, then—for I prefer to express this in the tone of inner conviction rather than with the assurance of a general assertion—it seems that the essence of language is misconceived, the mental process of its emergence only apparently explained—not just its emergence as such, but also its emergence in each act of speaking and understanding—and its powerful influence on the inner life wrongly assessed, if humanity is regarded as countless natures belonging to one species, rather than as one nature divided into countless individuals. This latter view is also reached in contexts quite different from language, and from entirely different starting points."
+        },
+        {
+          "id": "nature-revision-16-55:p34:en:s5",
+          "kind": "rendering",
+          "label": "§34 rendering 5",
+          "source_units": [
+            "p34:de:s5"
+          ],
+          "text": "The difference between these two opposed assertions is evident: according to the latter, humanity's inner kinship rests on the unity of its essence; according to the former, it rests only on the unity of the idea that comprehends humanity, whether in creation or in contemplation."
+        }
+      ],
+      "source_version": "grundzuege-034-v1",
+      "version_id": "revision-text-04a517bd-6741-5dd7-8e98-4d89c1cd55d9"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p35:en:layout",
+      "label": "§35",
+      "paragraph_id": "nature-revision-16-55:p35:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p35:en:s1",
+          "kind": "rendering",
+          "label": "§35 rendering 1",
+          "source_units": [
+            "p35:de:s1"
+          ],
+          "text": "The secret of human individuality, which may also be regarded as the secret of human existence, lies enclosed in the nature of this kinship."
+        },
+        {
+          "id": "nature-revision-16-55:p35:en:s2",
+          "kind": "rendering",
+          "label": "§35 rendering 2",
+          "source_units": [
+            "p35:de:s2"
+          ],
+          "text": "This is the point at which a difference might especially be expected in a state following the earthly one, a difference that, if consciousness connected the two states, would also bring about a thorough transformation of all previous views."
+        },
+        {
+          "id": "nature-revision-16-55:p35:en:s3",
+          "kind": "rendering",
+          "label": "§35 rendering 3",
+          "source_units": [
+            "p35:de:s3"
+          ],
+          "text": "This secret cannot be explained or fathomed; but to explain appearances and give direction to intellectual striving, we must take care not to misconceive the true nature of that kinship of human individuality, not to wish to derive it from logical and discursive concepts, but rather to grasp it in the depths of inner feeling and through reflection that pursues the investigation to its furthest limits."
+        },
+        {
+          "id": "nature-revision-16-55:p35:en:s4",
+          "kind": "rendering",
+          "label": "§35 rendering 4",
+          "source_units": [
+            "p35:de:s4"
+          ],
+          "text": "It is therefore already a gain to leave standing, even in the form of an intuited possibility, the view indicated above as correct as a warning, and so avoid shutting oneself within the opposite view."
+        }
+      ],
+      "source_version": "grundzuege-035-v1",
+      "version_id": "revision-text-ba325439-5718-5e5c-8e53-9b3c05e6f7a6"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p36:en:layout",
+      "label": "§36",
+      "paragraph_id": "nature-revision-16-55:p36:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p36:en:s1",
+          "kind": "rendering",
+          "label": "§36 rendering 1",
+          "source_units": [
+            "p36:de:s1"
+          ],
+          "text": "What speaks most convincingly for this unity of human nature in the diversity of individuals is what was said above: that understanding too rests entirely on inward activity of one's own, and that speaking is only a mutual awakening of the power of language of the listener."
+        },
+        {
+          "id": "nature-revision-16-55:p36:en:s2",
+          "kind": "rendering",
+          "label": "§36 rendering 2",
+          "source_units": [
+            "p36:de:s2"
+          ],
+          "text": "Grasping words is something entirely different from understanding unarticulated sounds, and encompasses far more than the mere reciprocal evocation of the sound and the object indicated."
+        },
+        {
+          "id": "nature-revision-16-55:p36:en:s3",
+          "kind": "rendering",
+          "label": "§36 rendering 3",
+          "source_units": [
+            "p36:de:s3"
+          ],
+          "text": "A word can certainly also be taken as an indivisible whole, just as even in writing one may recognize the sense of a group of words without yet being sure of its alphabetic composition; and it might be that the child's soul proceeds in this way at the earliest beginnings of understanding."
+        },
+        {
+          "id": "nature-revision-16-55:p36:en:s4",
+          "kind": "rendering",
+          "label": "§36 rendering 4",
+          "source_units": [
+            "p36:de:s4"
+          ],
+          "text": "But as soon as not merely the animal faculty of sensation but the human power of language is activated—and it is much more likely that there is no moment even in the child when this does not occur, however faintly—the word is also perceived as articulated."
+        },
+        {
+          "id": "nature-revision-16-55:p36:en:s5",
+          "kind": "rendering",
+          "label": "§36 rendering 5",
+          "source_units": [
+            "p36:de:s5"
+          ],
+          "text": "What articulation adds to the mere evocation of a meaning—which it naturally also accomplishes more perfectly—is that it presents the word immediately, through its form, as part of an infinite whole, a language."
+        },
+        {
+          "id": "nature-revision-16-55:p36:en:s6",
+          "kind": "rendering",
+          "label": "§36 rendering 6",
+          "source_units": [
+            "p36:de:s6"
+          ],
+          "text": "For through articulation, even individual words offer the possibility of forming from their elements a number of other words that truly extends to the indeterminate, according to determining feelings and rules, and thereby establishing among all words a kinship corresponding to the kinship of concepts."
+        },
+        {
+          "id": "nature-revision-16-55:p36:en:s7",
+          "kind": "rendering",
+          "label": "§36 rendering 7",
+          "source_units": [
+            "p36:de:s7"
+          ],
+          "text": "The soul would have no inkling of this artfully constructed mechanism, and would understand articulation no more than a blind person understands colour, if it did not possess a power to turn that possibility into reality. For language cannot be regarded as a substance lying there, comprehensible in its entirety, or communicable step by step, but must be viewed as something eternally generating itself, where the laws of generation are determined, but the scope and, in a sense, the nature of the product remain entirely undetermined."
+        },
+        {
+          "id": "nature-revision-16-55:p36:en:s8",
+          "kind": "rendering",
+          "label": "§36 rendering 8",
+          "source_units": [
+            "p36:de:s8"
+          ],
+          "text": "Children's learning to speak is not a matter of words being meted out, deposited in memory and babbled back with the lips, but a growth of the capacity for language through age and practice."
+        },
+        {
+          "id": "nature-revision-16-55:p36:en:s9",
+          "kind": "rendering",
+          "label": "§36 rendering 9",
+          "source_units": [
+            "p36:de:s9"
+          ],
+          "text": "What is heard does more than merely communicate itself: it prepares the soul to understand more readily what has not yet been heard; it clarifies what was heard long ago but was then only half understood or not understood at all, as its similarity in kind to what has just been heard suddenly becomes evident to a power that has since grown sharper; and it sharpens the urge and the ability to draw ever more of what is heard, ever more quickly, into understanding, letting ever less of it rush past as mere sound."
+        },
+        {
+          "id": "nature-revision-16-55:p36:en:s10",
+          "kind": "rendering",
+          "label": "§36 rendering 10",
+          "source_units": [
+            "p36:de:s10"
+          ],
+          "text": "Progress therefore does not occur at an even rate that increases only through greater exercise of memory, as it might in learning vocabulary, but at a rate that continually accelerates itself, since the enhancement of the power and the acquisition of material mutually strengthen and extend one another."
+        },
+        {
+          "id": "nature-revision-16-55:p36:en:s11",
+          "kind": "rendering",
+          "label": "§36 rendering 11",
+          "source_units": [
+            "p36:de:s11"
+          ],
+          "text": "That children undergo a development of the power of language rather than a mechanical learning of language is also demonstrated by the fact that all human powers are assigned a certain time of life for their development, and that under the most varied circumstances all children speak and understand at approximately the same age, varying only within a short span."
+        },
+        {
+          "id": "nature-revision-16-55:p36:en:s12",
+          "kind": "rendering",
+          "label": "§36 rendering 12",
+          "source_units": [
+            "p36:de:s12"
+          ],
+          "text": "But how could the listener, merely through the growth of his own power, developing in him in isolation, master what is spoken, unless the same essence existed in speaker and listener, divided only into individuals suited to one another, so that a sign as delicate as articulated sound, yet drawn precisely from the deepest and fullest nature of that essence, suffices as a mediator to activate both in corresponding ways?"
+        }
+      ],
+      "source_version": "grundzuege-036-v1",
+      "version_id": "revision-text-795171e7-ced5-5527-9f07-052d671da5a5"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p37:en:layout",
+      "label": "§37",
+      "paragraph_id": "nature-revision-16-55:p37:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p37:en:s1",
+          "kind": "rendering",
+          "label": "§37 rendering 1",
+          "source_units": [
+            "p37:de:s1"
+          ],
+          "text": "If this is correct, it now also becomes clear how the separation and mixture of nations become the cause of differences between their languages."
+        },
+        {
+          "id": "nature-revision-16-55:p37:en:s2",
+          "kind": "rendering",
+          "label": "§37 rendering 2",
+          "source_units": [
+            "p37:de:s2"
+          ],
+          "text": "For the further human beings diverge through these processes, the more the separation of individuality stands opposed to the unity of essence; although the unity of human nature in general is also demonstrated by the fact that children of any people, taken from their mother's lap and placed among any foreign people, develop their capacity for language in that people's language."
+        },
+        {
+          "id": "nature-revision-16-55:p37:en:s3",
+          "kind": "rendering",
+          "label": "§37 rendering 3",
+          "source_units": [
+            "p37:de:s3"
+          ],
+          "text": "This phenomenon can admittedly also be cited in support of precisely the opposite view: that speaking is merely a reproduction of what has been heard and depends on social contact, irrespective of unity or difference of essence."
+        },
+        {
+          "id": "nature-revision-16-55:p37:en:s4",
+          "kind": "rendering",
+          "label": "§37 rendering 4",
+          "source_units": [
+            "p37:de:s4"
+          ],
+          "text": "But however much must be attributed to the power—indeed, the predominant power—of the surrounding sounds, it would be arbitrary to deny the influence of descent, which is merely suppressed in these exceptional cases."
+        },
+        {
+          "id": "nature-revision-16-55:p37:en:s5",
+          "kind": "rendering",
+          "label": "§37 rendering 5",
+          "source_units": [
+            "p37:de:s5"
+          ],
+          "text": "Descent already exerts an undeniable influence on the vocal organs, which must be individually modified, naturally in accordance with the language of the fathers, and which now, in appropriation and resistance, mingle this modification with every influence exerted upon them."
+        },
+        {
+          "id": "nature-revision-16-55:p37:en:s6",
+          "kind": "rendering",
+          "label": "§37 rendering 6",
+          "source_units": [
+            "p37:de:s6"
+          ],
+          "text": "Nothing in a human being stands so isolated, however, and the intellectual capacity for language certainly also possesses a similar disposition characteristic of a stock."
+        },
+        {
+          "id": "nature-revision-16-55:p37:en:s7",
+          "kind": "rendering",
+          "label": "§37 rendering 7",
+          "source_units": [
+            "p37:de:s7"
+          ],
+          "text": "The fact that the language of one's homeland has far greater force and intimacy for educated and uneducated alike than a foreign language; that after a long deprivation it greets the ear with a kind of sudden enchantment, and touches it with longing when one is far away; and that this rests not at all on its mental content, the thought or feeling expressed, but precisely on what is inexplicable and most individual, its sound—this too might well speak for that real unity of essence."
+        },
+        {
+          "id": "nature-revision-16-55:p37:en:s8",
+          "kind": "rendering",
+          "label": "§37 rendering 8",
+          "source_units": [
+            "p37:de:s8"
+          ],
+          "text": "It is as though, in the native sound, one heard a part of oneself coming from the other person."
+        },
+        {
+          "id": "nature-revision-16-55:p37:en:s9",
+          "kind": "rendering",
+          "label": "§37 rendering 9",
+          "source_units": [
+            "p37:de:s9"
+          ],
+          "text": "If sufficient attention is paid to phenomena of this kind, individuals can also be identified in the finest and most intellectual use of language, in the literature of nations, who were estranged from childhood from their own language, which they never learned, yet always mixed something into their use of the language they acquired which showed that they had originally been destined for another language, but that this destiny had been accidentally altered, contrary to the nature of their being."
+        }
+      ],
+      "source_version": "grundzuege-037-v1",
+      "version_id": "revision-text-4fa75f34-f2b4-5f67-8a65-0ebb24ba35f1"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p39:en:layout",
+      "label": "§39",
+      "paragraph_id": "nature-revision-16-55:p39:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p39:en:s1",
+          "kind": "rendering",
+          "label": "§39 rendering 1",
+          "source_units": [
+            "p39:de:s1",
+            "p39:de:s2"
+          ],
+          "text": "In the preceding section (20–38), I presented language as an organ of thought and endeavored to follow it in the activity of its production. I now turn to what is produced through speaking, or rather through thinking in language. Here too, it is found that the view that language does no more than designate objects perceived in themselves falls far short of exhausting its deep and full content."
+        },
+        {
+          "id": "nature-revision-16-55:p39:en:s2",
+          "kind": "rendering",
+          "label": "§39 rendering 2",
+          "source_units": [
+            "p39:de:s3"
+          ],
+          "text": "Just as no concept is possible without language, neither can any object exist for the soul without it, since every external object acquires reality for the soul only through the concept."
+        },
+        {
+          "id": "nature-revision-16-55:p39:en:s3",
+          "kind": "rendering",
+          "label": "§39 rendering 3",
+          "source_units": [
+            "p39:de:s4"
+          ],
+          "text": "The entire manner of the subjective perception of objects necessarily passes into the formation and use of language."
+        },
+        {
+          "id": "nature-revision-16-55:p39:en:s4",
+          "kind": "rendering",
+          "label": "§39 rendering 4",
+          "source_units": [
+            "p39:de:s5"
+          ],
+          "text": "For the word arises from this perception and is an imprint not of the object in itself, but of the image that the object produces in the soul."
+        },
+        {
+          "id": "nature-revision-16-55:p39:en:s5",
+          "kind": "rendering",
+          "label": "§39 rendering 5",
+          "source_units": [
+            "p39:de:s6"
+          ],
+          "text": "Since subjectivity is inevitably mingled with all objective perception, each human individuality can be regarded, even independently of language, as a distinctive standpoint for a view of the world."
+        },
+        {
+          "id": "nature-revision-16-55:p39:en:s6",
+          "kind": "rendering",
+          "label": "§39 rendering 6",
+          "source_units": [
+            "p39:de:s7"
+          ],
+          "text": "It becomes such a standpoint still more through language, since the word in turn makes itself an object confronting the soul and adds a new distinctive character that separates itself from the subject. The concept now therefore contains three things: the impression of the external object, the manner in which the subject receives it, and the effect of the word as a speech sound."
+        },
+        {
+          "id": "nature-revision-16-55:p39:en:s7",
+          "kind": "rendering",
+          "label": "§39 rendering 7",
+          "source_units": [
+            "p39:de:s8"
+          ],
+          "text": "An analogy running throughout the same language necessarily governs this latter effect; and since a subjectivity alike in kind also acts upon language within the same nation, each language contains a distinctive view of the world."
+        },
+        {
+          "id": "nature-revision-16-55:p39:en:s8",
+          "kind": "rendering",
+          "label": "§39 rendering 8",
+          "source_units": [
+            "p39:de:s9"
+          ],
+          "text": "This expression in no way exceeds the measure of plain truth."
+        },
+        {
+          "id": "nature-revision-16-55:p39:en:s9",
+          "kind": "rendering",
+          "label": "§39 rendering 9",
+          "source_units": [
+            "p39:de:s10"
+          ],
+          "text": "For the connection among all the parts of language, and between the whole language and the nation, is so close that once this interaction establishes a definite direction, a distinctive character extending throughout must necessarily result."
+        },
+        {
+          "id": "nature-revision-16-55:p39:en:s10",
+          "kind": "rendering",
+          "label": "§39 rendering 10",
+          "source_units": [
+            "p39:de:s11"
+          ],
+          "text": "Language is a view of the world not merely because, since every concept is to be graspable through it, it must equal the world in extent, but also because only the transformation it performs upon objects enables the mind to discern the interconnectedness inseparable from the concept of the world. For only by transferring the impression of reality upon the senses and the feeling into the domain of articulated sounds, which is specifically prepared as the organ of thought, does the connection of objects with the clear and pure ideas become possible, in which the interconnectedness of the world comes to light."
+        },
+        {
+          "id": "nature-revision-16-55:p39:en:s11",
+          "kind": "rendering",
+          "label": "§39 rendering 11",
+          "source_units": [
+            "p39:de:s12"
+          ],
+          "text": "Human beings also live principally with objects as language presents those objects to them—and, since their feeling and action depend on their representations, indeed exclusively in this way."
+        },
+        {
+          "id": "nature-revision-16-55:p39:en:s12",
+          "kind": "rendering",
+          "label": "§39 rendering 12",
+          "source_units": [
+            "p39:de:s13"
+          ],
+          "text": "In the very act by which human beings spin language out of themselves, they spin themselves into it; and every language draws around the nation to which it belongs a circle that can be left only insofar as one simultaneously passes into the circle of another language."
+        },
+        {
+          "id": "nature-revision-16-55:p39:en:s13",
+          "kind": "rendering",
+          "label": "§39 rendering 13",
+          "source_units": [
+            "p39:de:s14"
+          ],
+          "text": "Learning a foreign language should therefore be the acquisition of a new standpoint within one's previous view of the world, since every language contains the entire fabric of the concepts and manner of representation of a part of humanity. But since one always carries more or less of one's own world – indeed one's own view of language – into a foreign language, this result is never felt purely and completely."
+        }
+      ],
+      "source_version": "grundzuege-039-v1",
+      "version_id": "revision-text-0936117b-d34a-5b08-a548-9e937e6c7614"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p40:en:layout",
+      "label": "§40",
+      "paragraph_id": "nature-revision-16-55:p40:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p40:en:s1",
+          "kind": "rendering",
+          "label": "§40 rendering 1",
+          "source_units": [
+            "p40:de:s1"
+          ],
+          "text": "So far I have discussed speaking more than language."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s2",
+          "kind": "rendering",
+          "label": "§40 rendering 2",
+          "source_units": [
+            "p40:de:s2"
+          ],
+          "text": "But from speaking there arises language—a stock of words and a system of rules—which, winding its way through the succession of millennia, grows into a power in some sense independent of the speaker of the moment, the generation of the moment, the nation, and ultimately even humanity itself."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s3",
+          "kind": "rendering",
+          "label": "§40 rendering 3",
+          "source_units": [
+            "p40:de:s3"
+          ],
+          "text": "We have noted above that thought taken up into language becomes an object for the soul, and in this respect exerts an effect upon it that is foreign to it."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s4",
+          "kind": "rendering",
+          "label": "§40 rendering 4",
+          "source_units": [
+            "p40:de:s4"
+          ],
+          "text": "But we have chiefly considered the object as arising from the subject, and the effect as proceeding from that upon which it acts back."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s5",
+          "kind": "rendering",
+          "label": "§40 rendering 5",
+          "source_units": [
+            "p40:de:s5"
+          ],
+          "text": "Now the opposite view comes into play, according to which language really is a foreign object, and its effect really does proceed from something other than that upon which it acts."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s6",
+          "kind": "rendering",
+          "label": "§40 rendering 6",
+          "source_units": [
+            "p40:de:s6"
+          ],
+          "text": "For language must necessarily belong to two people (31), and in fact belongs to the whole human race. And since writing also preserves slumbering thought so that the mind can awaken it, language forms an existence of its own, which can admittedly acquire validity only in each particular act of thinking, but which in its totality is independent of that act."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s7",
+          "kind": "rendering",
+          "label": "§40 rendering 7",
+          "source_units": [
+            "p40:de:s7"
+          ],
+          "text": "The two opposed views introduced here—that language is foreign to the soul and belongs to it, is independent of it and dependent upon it—are actually united in language and constitute the distinctive character of its essence."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s8",
+          "kind": "rendering",
+          "label": "§40 rendering 8",
+          "source_units": [
+            "p40:de:s8"
+          ],
+          "text": "Nor must this conflict be resolved by saying that language is partly foreign and independent, and partly neither."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s9",
+          "kind": "rendering",
+          "label": "§40 rendering 9",
+          "source_units": [
+            "p40:de:s9"
+          ],
+          "text": "Language is an object and independent precisely insofar as it is a subject and dependent."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s10",
+          "kind": "rendering",
+          "label": "§40 rendering 10",
+          "source_units": [
+            "p40:de:s10"
+          ],
+          "text": "For it has no permanent abode anywhere, not even in writing, but must always be produced anew in thinking, and must therefore pass wholly into the subject; yet the act of producing it entails making it just as much an object. Along this path it experiences the individual's full influence each time, but this influence is already inherently constrained by what language does and has done."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s11",
+          "kind": "rendering",
+          "label": "§40 rendering 11",
+          "source_units": [
+            "p40:de:s11"
+          ],
+          "text": "The true resolution of that opposition lies in the unity of human nature mentioned above (34)."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s12",
+          "kind": "rendering",
+          "label": "§40 rendering 12",
+          "source_units": [
+            "p40:de:s12"
+          ],
+          "text": "In what springs from that which is in truth one with me, the concepts of subject and object, dependence and independence, pass into one another."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s13",
+          "kind": "rendering",
+          "label": "§40 rendering 13",
+          "source_units": [
+            "p40:de:s13"
+          ],
+          "text": "Language belongs to me because I produce it."
+        },
+        {
+          "id": "nature-revision-16-55:p40:en:s14",
+          "kind": "rendering",
+          "label": "§40 rendering 14",
+          "source_units": [
+            "p40:de:s14"
+          ],
+          "text": "It does not belong to me because I cannot produce it otherwise than I do; and since the reason for this lies in the speaking, present and past, of all human generations, insofar as linguistic communication may have continued uninterrupted among them, it is language itself that imposes this restriction upon me. However, what restricts and determines me in it has come into it from a human nature internally connected with me, and the foreign in it is therefore only foreign to my momentary individual, not to my original true nature."
+        }
+      ],
+      "source_version": "grundzuege-040-v1",
+      "version_id": "revision-text-f0f8db3f-10c6-5825-b004-6508c0ee61c4"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p41:en:layout",
+      "label": "§41",
+      "paragraph_id": "nature-revision-16-55:p41:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p41:en:s1",
+          "kind": "rendering",
+          "label": "§41 rendering 1",
+          "source_units": [
+            "p41:de:s1"
+          ],
+          "text": "Yet the foreign influence to which human beings are subject in using language includes, besides that which language itself exerts, the influence that descent, surrounding circumstances and the manner of shared life exert upon the rest of their being, given language's close connection with that being as a whole."
+        },
+        {
+          "id": "nature-revision-16-55:p41:en:s2",
+          "kind": "rendering",
+          "label": "§41 rendering 2",
+          "source_units": [
+            "p41:de:s2"
+          ],
+          "text": "Therefore, while we must guard against explaining a language entirely through the circumstances acting upon the nation, we must not forget that even a language undeniably inherited in historical terms can undergo changes through the nation that seem incredible."
+        },
+        {
+          "id": "nature-revision-16-55:p41:en:s3",
+          "kind": "rendering",
+          "label": "§41 rendering 3",
+          "source_units": [
+            "p41:de:s3"
+          ],
+          "text": "Investigations of language everywhere deal with this twofold series of linked effects."
+        },
+        {
+          "id": "nature-revision-16-55:p41:en:s4",
+          "kind": "rendering",
+          "label": "§41 rendering 4",
+          "source_units": [
+            "p41:de:s4"
+          ],
+          "text": "For, like all investigations concerning humanity historically, they always place us only in the midst of things; attempting to conceive a beginning, let alone explain one, would lead to empty suppositions."
+        },
+        {
+          "id": "nature-revision-16-55:p41:en:s5",
+          "kind": "rendering",
+          "label": "§41 rendering 5",
+          "source_units": [
+            "p41:de:s5"
+          ],
+          "text": "Even where neither history nor tradition gives knowledge of an earlier state or reveals a more general connection, finding some such connection must therefore always remain a task for attention directed on every side."
+        }
+      ],
+      "source_version": "grundzuege-041-v1",
+      "version_id": "revision-text-74cd4ea6-361b-5484-a45c-7aa2d2e6eefe"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p42:en:layout",
+      "label": "§42",
+      "paragraph_id": "nature-revision-16-55:p42:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p42:en:s1",
+          "kind": "rendering",
+          "label": "§42 rendering 1",
+          "source_units": [
+            "p42:de:s1"
+          ],
+          "text": "Consider how everything a people's language has undergone throughout all preceding centuries acts as a constraint upon the generation living at any given time, and how only the power of that single generation comes into contact with it—and not even that power in isolation, since the rising and departing generations live intermingled alongside one another. It then becomes clear how slight the individual's power really is beside the power of language."
+        },
+        {
+          "id": "nature-revision-16-55:p42:en:s2",
+          "kind": "rendering",
+          "label": "§42 rendering 2",
+          "source_units": [
+            "p42:de:s2"
+          ],
+          "text": "The balance is restored to some extent only through the extraordinary malleability of the latter, through the possibility, which I shall discuss below, of taking up its forms in very different ways without impairing general understanding, and through the power that everything mentally alive exerts over the lifeless legacy handed down."
+        },
+        {
+          "id": "nature-revision-16-55:p42:en:s3",
+          "kind": "rendering",
+          "label": "§42 rendering 3",
+          "source_units": [
+            "p42:de:s3"
+          ],
+          "text": "Yet it is always in language that every individual feels most vividly that he is nothing but an outflow of the whole human race."
+        },
+        {
+          "id": "nature-revision-16-55:p42:en:s4",
+          "kind": "rendering",
+          "label": "§42 rendering 4",
+          "source_units": [
+            "p42:de:s4"
+          ],
+          "text": "Nevertheless, because everyone individually and unceasingly acts back upon language, each generation nevertheless produces a change in it, though in many cases this often escapes observation."
+        },
+        {
+          "id": "nature-revision-16-55:p42:en:s5",
+          "kind": "rendering",
+          "label": "§42 rendering 5",
+          "source_units": [
+            "p42:de:s5"
+          ],
+          "text": "For the change does not always lie in the words and forms themselves, but sometimes only in their differently modified use; where writing and literature are absent, this latter change is harder to perceive."
+        }
+      ],
+      "source_version": "grundzuege-042-v1",
+      "version_id": "revision-text-73d3772b-c7d8-5994-9398-6c16b75d14a1"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p43:en:layout",
+      "label": "§43",
+      "paragraph_id": "nature-revision-16-55:p43:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p43:en:s1",
+          "kind": "rendering",
+          "label": "§43 rendering 1",
+          "source_units": [
+            "p43:de:s1"
+          ],
+          "text": "Since it is always only what already exists that is changed, and always only by an individual power struggling against an infinite mass, it follows of itself that every change in language, and also the emergence of new languages, takes place only gradually."
+        },
+        {
+          "id": "nature-revision-16-55:p43:en:s2",
+          "kind": "rendering",
+          "label": "§43 rendering 2",
+          "source_units": [
+            "p43:de:s2"
+          ],
+          "text": "Nations too, which go hand in hand with languages through the changing centuries, arise in no other way; and the means by which all new languages are formed, so far as we can discern them, are estrangement and admixture."
+        },
+        {
+          "id": "nature-revision-16-55:p43:en:s3",
+          "kind": "rendering",
+          "label": "§43 rendering 3",
+          "source_units": [
+            "p43:de:s3"
+          ],
+          "text": "A band branches off from a stock and settles where it either encounters no one as yet or mixes with another stock."
+        },
+        {
+          "id": "nature-revision-16-55:p43:en:s4",
+          "kind": "rendering",
+          "label": "§43 rendering 4",
+          "source_units": [
+            "p43:de:s4"
+          ],
+          "text": "There can be no question of the invention of a language within the domain of historical investigation of language; and expressions such as that a people creates its language, that language proceeds from its individuality, or even that it belongs exclusively to that people, require caution if they are to be used correctly."
+        },
+        {
+          "id": "nature-revision-16-55:p43:en:s5",
+          "kind": "rendering",
+          "label": "§43 rendering 5",
+          "source_units": [
+            "p43:de:s5"
+          ],
+          "text": "The same applies to the use of the concept of descent for languages: it must never be understood as meaning that one language could emerge in its totality from another, but only that the supposed mother language has changed into a daughter language in the mouths of generations that separated themselves and mixed with foreign ones."
+        },
+        {
+          "id": "nature-revision-16-55:p43:en:s6",
+          "kind": "rendering",
+          "label": "§43 rendering 6",
+          "source_units": [
+            "p43:de:s6"
+          ],
+          "text": "But since several languages pass into a new one in this way, applying this concept is already misleading in that it prompts a search for a single ancestral language, whereas all the different materials of the language under investigation should be distinguished."
+        },
+        {
+          "id": "nature-revision-16-55:p43:en:s7",
+          "kind": "rendering",
+          "label": "§43 rendering 7",
+          "source_units": [
+            "p43:de:s7"
+          ],
+          "text": "Nations themselves are no more purely separated from one another: they too flow into one another and form gradually through the jointly operating principle of separation and cohesion; the distinctive character arising in this way, however, becomes visible at a certain point only after formation is complete."
+        }
+      ],
+      "source_version": "grundzuege-043-v1",
+      "version_id": "revision-text-0ef8d9e2-6495-5bc1-b718-fc6e2e919dc5"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p44:en:layout",
+      "label": "§44",
+      "paragraph_id": "nature-revision-16-55:p44:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p44:en:s1",
+          "kind": "rendering",
+          "label": "§44 rendering 1",
+          "source_units": [
+            "p44:de:s1"
+          ],
+          "text": "All the languages of peoples between whom any connection has ever existed must therefore be regarded as one language, transformed into manifold subtypes only through estrangement and mixture."
+        },
+        {
+          "id": "nature-revision-16-55:p44:en:s2",
+          "kind": "rendering",
+          "label": "§44 rendering 2",
+          "source_units": [
+            "p44:de:s2"
+          ],
+          "text": "This is a fundamental principle of every investigation of language, equally important for examining the similarity in kind of languages etymologically and for presenting philosophically the manner in which language spreads throughout humanity."
+        },
+        {
+          "id": "nature-revision-16-55:p44:en:s3",
+          "kind": "rendering",
+          "label": "§44 rendering 3",
+          "source_units": [
+            "p44:de:s3"
+          ],
+          "text": "It rests on the simple and undeniable fact that when people who have hitherto lived wholly apart visit or join one another, they gradually alter their original speech and transform it into a new speech on which they agree: usually both parties do so, though sometimes only one, overpowered by the other first physically and then mentally."
+        },
+        {
+          "id": "nature-revision-16-55:p44:en:s4",
+          "kind": "rendering",
+          "label": "§44 rendering 4",
+          "source_units": [
+            "p44:de:s4"
+          ],
+          "text": "Even when their original speech remains separate, individual words and forms nevertheless pass from one to the other."
+        },
+        {
+          "id": "nature-revision-16-55:p44:en:s5",
+          "kind": "rendering",
+          "label": "§44 rendering 5",
+          "source_units": [
+            "p44:de:s5"
+          ],
+          "text": "We must therefore seek out, etymologically, the different elements of a language and their relations."
+        },
+        {
+          "id": "nature-revision-16-55:p44:en:s6",
+          "kind": "rendering",
+          "label": "§44 rendering 6",
+          "source_units": [
+            "p44:de:s6"
+          ],
+          "text": "Only if all its elements were alike in kind and corresponded to the language of another people—that is, if the language had arisen solely through branching off, without any mixture—could the concept of descent fit."
+        },
+        {
+          "id": "nature-revision-16-55:p44:en:s7",
+          "kind": "rendering",
+          "label": "§44 rendering 7",
+          "source_units": [
+            "p44:de:s7"
+          ],
+          "text": "But since this concept always also entails earlier and later existence, the question of descent can almost never be decided from language alone."
+        },
+        {
+          "id": "nature-revision-16-55:p44:en:s8",
+          "kind": "rendering",
+          "label": "§44 rendering 8",
+          "source_units": [
+            "p44:de:s8"
+          ],
+          "text": "Philosophically, the task is now to investigate what human beings hold to most firmly in language, and what kinds of difference they enter into more readily or with greater difficulty."
+        }
+      ],
+      "source_version": "grundzuege-044-v1",
+      "version_id": "revision-text-87d15f5a-f082-5c8e-97aa-eb9842392612"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p49:en:layout",
+      "label": "§49",
+      "paragraph_id": "nature-revision-16-55:p49:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p49:en:s1",
+          "kind": "rendering",
+          "label": "§49 rendering 1",
+          "source_units": [
+            "p49:de:s1"
+          ],
+          "text": "It follows of itself from the foregoing that, although the individual speech sound is the ultimate actual manifestation, the individuality of a language must not be sought solely in its sound, with similarity in kind assigned, perhaps, to the realm of ideas."
+        },
+        {
+          "id": "nature-revision-16-55:p49:en:s2",
+          "kind": "rendering",
+          "label": "§49 rendering 2",
+          "source_units": [
+            "p49:de:s2"
+          ],
+          "text": "Rather, individuality shows itself in everything, and is one and the same throughout the totality of language, from the alphabet to the representation of the world (39)."
+        },
+        {
+          "id": "nature-revision-16-55:p49:en:s3",
+          "kind": "rendering",
+          "label": "§49 rendering 3",
+          "source_units": [
+            "p49:de:s3"
+          ],
+          "text": "If those basic sounds were differently constituted, this way of viewing would be different too, and conversely."
+        },
+        {
+          "id": "nature-revision-16-55:p49:en:s4",
+          "kind": "rendering",
+          "label": "§49 rendering 4",
+          "source_units": [
+            "p49:de:s4"
+          ],
+          "text": "No one will demand that this actually be demonstrated in any particular language."
+        },
+        {
+          "id": "nature-revision-16-55:p49:en:s5",
+          "kind": "rendering",
+          "label": "§49 rendering 5",
+          "source_units": [
+            "p49:de:s5"
+          ],
+          "text": "That is admittedly impossible, but the matter remains true and important nonetheless: true because it follows necessarily from the nature of speaking and language developed above; important because, if we depart from the two fundamental truths of all investigation of language—that language forms a unity with the whole of human thinking and feeling, and that it exists nowhere except in the act of speaking and thinking in language, which perpetually produce one another—if, I say, we depart from these truths, we also overlook what can in fact be known in actual languages."
+        },
+        {
+          "id": "nature-revision-16-55:p49:en:s6",
+          "kind": "rendering",
+          "label": "§49 rendering 6",
+          "source_units": [
+            "p49:de:s6"
+          ],
+          "text": "Above all, a proper broadening of our perspective on languages is necessary to treat them correctly."
+        },
+        {
+          "id": "nature-revision-16-55:p49:en:s7",
+          "kind": "rendering",
+          "label": "§49 rendering 7",
+          "source_units": [
+            "p49:de:s7"
+          ],
+          "text": "Since everything in language is mental, the strength and fullness of its effect upon thinking and feeling depend on the energy and the intelligence that employ it; and every more accurate insight into language comes alive in the whole human being through the purer influence of its individuality."
+        },
+        {
+          "id": "nature-revision-16-55:p49:en:s8",
+          "kind": "rendering",
+          "label": "§49 rendering 8",
+          "source_units": [
+            "p49:de:s8"
+          ],
+          "text": "In one's own use of language, however, everything that can never be presented by the analysing understanding also enters feeling, and thus knowledge; so use guided by a broader overview also gives rise to broader insight."
+        },
+        {
+          "id": "nature-revision-16-55:p49:en:s9",
+          "kind": "rendering",
+          "label": "§49 rendering 9",
+          "source_units": [
+            "p49:de:s9"
+          ],
+          "text": "What one has felt in one's own language, however deep and subtle it may be, one more readily intuits in a foreign one."
+        },
+        {
+          "id": "nature-revision-16-55:p49:en:s10",
+          "kind": "rendering",
+          "label": "§49 rendering 10",
+          "source_units": [
+            "p49:de:s10"
+          ],
+          "text": "Thus it is surely undeniable that, since the principal nations of Europe began writing in their mother tongues, an entirely different insight from that previously available has arisen into the connections within each of these languages and between each language and its nation."
+        },
+        {
+          "id": "nature-revision-16-55:p49:en:s11",
+          "kind": "rendering",
+          "label": "§49 rendering 11",
+          "source_units": [
+            "p49:de:s11"
+          ],
+          "text": "This too distinguishes that epoch, which I regard as the most important in the treatment of language, and which exerts a much more powerful influence in our time than the same phenomenon did among the ancients: among them only two languages came into contact, whereas among us several did, and in much livelier rivalry."
+        }
+      ],
+      "source_version": "grundzuege-049-v1",
+      "version_id": "revision-text-b73e9d40-84c6-5c1b-b22e-8733587d19c8"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p50:en:layout",
+      "label": "§50",
+      "paragraph_id": "nature-revision-16-55:p50:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p50:en:s1",
+          "kind": "rendering",
+          "label": "§50 rendering 1",
+          "source_units": [
+            "p50:de:s1",
+            "p50:de:s2"
+          ],
+          "text": "The reaction of the individual on the language becomes even more evident when one considers, as must not be left out for the precise delimitation of the concepts, that the individuality of a language (as the word is usually taken) is also only such in relative terms, but that true individuality lies only in the person speaking on each occasion. Only in the individual does the language receive its final determination, and this alone completes the concept."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s2",
+          "kind": "rendering",
+          "label": "§50 rendering 2",
+          "source_units": [
+            "p50:de:s3"
+          ],
+          "text": "A nation admittedly has, on the whole, the same language; yet not all individuals in it, as we shall see immediately below, have quite the same one (38), and if we proceed still further into the finest detail, every human being possesses a language of his own."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s3",
+          "kind": "rendering",
+          "label": "§50 rendering 3",
+          "source_units": [
+            "p50:de:s4"
+          ],
+          "text": "No one thinks, in using a word, exactly what another does, and the difference, however small, trembles through the whole language, if we may compare language with the most mobile of all the elements."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s4",
+          "kind": "rendering",
+          "label": "§50 rendering 4",
+          "source_units": [
+            "p50:de:s5"
+          ],
+          "text": "By virtue of the sameness of the individuality, the same difference recurs in every act of thinking and feeling, and forms a mass out of things individually imperceptible."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s5",
+          "kind": "rendering",
+          "label": "§50 rendering 5",
+          "source_units": [
+            "p50:de:s6"
+          ],
+          "text": "All understanding is therefore always at the same time a not-understanding—a truth that can also be put to excellent use in practical life—and all agreement in thoughts and feelings is at the same time a divergence."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s6",
+          "kind": "rendering",
+          "label": "§50 rendering 6",
+          "source_units": [
+            "p50:de:s7"
+          ],
+          "text": "This remains invisible only where it hides beneath the generality of concept and feeling; but where heightened power breaks through that generality and individualizes more sharply even for consciousness, it comes clearly to light."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s7",
+          "kind": "rendering",
+          "label": "§50 rendering 7",
+          "source_units": [
+            "p50:de:s8"
+          ],
+          "text": "Thus no one will deny that every significant writer possesses a language of his own."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s8",
+          "kind": "rendering",
+          "label": "§50 rendering 8",
+          "source_units": [
+            "p50:de:s9"
+          ],
+          "text": "One may admittedly object that by language we mean only that generality of forms, words and rules which precisely allows room for diverse individualities; and this definition of the concept is certainly useful in many respects. But where its influence is discussed, it is its true, effective power that matters, and there it must be taken in the full individuality of its reality."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s9",
+          "kind": "rendering",
+          "label": "§50 rendering 9",
+          "source_units": [
+            "p50:de:s10"
+          ],
+          "text": "Therefore, the view proposed here cannot be banished even from the domain of the most general investigation of language."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s10",
+          "kind": "rendering",
+          "label": "§50 rendering 10",
+          "source_units": [
+            "p50:de:s11"
+          ],
+          "text": "There are several levels at which the generality of linguistic forms individualizes itself in this way, and the individualizing principle is the same: thinking and speaking within a particular individuality."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s11",
+          "kind": "rendering",
+          "label": "§50 rendering 11",
+          "source_units": [
+            "p50:de:s12"
+          ],
+          "text": "This produces differences in the language of individuals just as it does in that of nations."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s12",
+          "kind": "rendering",
+          "label": "§50 rendering 12",
+          "source_units": [
+            "p50:de:s13"
+          ],
+          "text": "Everywhere it is only a matter of more or less."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s13",
+          "kind": "rendering",
+          "label": "§50 rendering 13",
+          "source_units": [
+            "p50:de:s14"
+          ],
+          "text": "We must therefore descend to the final level."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s14",
+          "kind": "rendering",
+          "label": "§50 rendering 14",
+          "source_units": [
+            "p50:de:s15"
+          ],
+          "text": "One might indeed seek to find the boundary where language, though individually nuanced, still uses the same words."
+        },
+        {
+          "id": "nature-revision-16-55:p50:en:s15",
+          "kind": "rendering",
+          "label": "§50 rendering 15",
+          "source_units": [
+            "p50:de:s16"
+          ],
+          "text": "But this is already not entirely the case among the different classes of a nation; and even the individual uses some sounds by preference, employs others as though they were foreign to him, excludes still others altogether, and thereby forms his own dictionary, even apart from differences in meaning."
+        }
+      ],
+      "source_version": "grundzuege-050-v1",
+      "version_id": "revision-text-ae8ac67a-b6b1-52ee-a41b-19e4df2c22c1"
+    },
+    {
+      "analysis_id": "nature-revision-16-55:p51:en:layout",
+      "label": "§51",
+      "paragraph_id": "nature-revision-16-55:p51:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p51:en:s1",
+          "kind": "rendering",
+          "label": "§51 rendering 1",
+          "source_units": [
+            "p51:de:s1"
+          ],
+          "text": "The modification of language in each individual shows human power over language, just as we have presented its power over human beings above (42)."
+        },
+        {
+          "id": "nature-revision-16-55:p51:en:s2",
+          "kind": "rendering",
+          "label": "§51 rendering 2",
+          "source_units": [
+            "p51:de:s2"
+          ],
+          "text": "This latter can be regarded—if one is willing to apply the expression to mental powers—as a physiological operation; that former, proceeding from it, is purely dynamic. In the influence exerted on it by the former lies the regularity of language, in the reaction coming from it the principle of its freedom."
+        },
+        {
+          "id": "nature-revision-16-55:p51:en:s3",
+          "kind": "rendering",
+          "label": "§51 rendering 3",
+          "source_units": [
+            "p51:de:s3"
+          ],
+          "text": "For something can arise within a human being whose ground no understanding can discover in the preceding states; and we would misconceive the nature of language, and violate precisely the historical truth of its emergence and transformation, if we sought to exclude from it the possibility of such inexplicable phenomena."
+        },
+        {
+          "id": "nature-revision-16-55:p51:en:s4",
+          "kind": "rendering",
+          "label": "§51 rendering 4",
+          "source_units": [
+            "p51:de:s4"
+          ],
+          "text": "But although freedom in itself cannot be determined or explained, its limits can be found within a certain latitude; and the investigation of language must recognize and honour the manifestation of freedom, while carefully tracing its limits, so as not to regard as possible through freedom in languages what is not possible."
+        }
+      ],
+      "source_version": "grundzuege-051-v1",
+      "version_id": "revision-text-b9b81844-ab35-5e04-ad52-2de9321bfff8"
+    }
+  ],
+  "tables": {
+    "evidence": [
+      {
+        "id": "ENature.note:reading-revised-19-2",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/0",
+        "excerpt": "The 1906 edition, shown beside the English, ends the sentence by saying where this course runs: ‘in the individual, in the generation living at any given time, and in the nation across several generations’. The manuscript, as Lindorfer and Trabant (2017: 162) print it, lacks the phrase.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-struck-21-1",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/3",
+        "excerpt": "Humboldt struck the first sentence of this passage when he revised the manuscript. The 1906 edition prints it: ‘What thinking requires in language is not, strictly speaking, what is actually audible to the ear; or, to put it differently, if articulated sound is divided into articulation and noise, thinking requires only the former, not the latter.’ A reworded version appears in §36 of his later treatise *Über die Verschiedenheiten des menschlichen Sprachbaues* (GS VI). Source: Lindorfer and Trabant (2017: 163, apparatus).",
+        "statement": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-21-5",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/4",
+        "excerpt": "The 1906 edition, shown beside the English, says that language is wholly inward and remains possible without either producing or perceiving sound (*ohne Lauthervorbringung und Vernehmung*). The manuscript, as Lindorfer and Trabant (2017: 163) print it, mentions only perceived sound, and the English follows it.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-21-8",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/5",
+        "excerpt": "“The inner sense of hearing certainly operates in them” follows the manuscript as Lindorfer and Trabant (2017: 164) print it. The 1906 edition, shown beside the English, is more tentative: there may be something sensory in them that corresponds to the noise, perhaps something their imagination supplies in place of what is missing, ‘of which we have no conception’.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-struck-25-1",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/7",
+        "excerpt": "Humboldt struck the first two sentences of this passage when he revised the manuscript. He reworked the first into a sentence later in the passage (‘For in it, as the mental striving forces its way through the lips …’). The 1906 edition prints the second: ‘Language thereby shares and advances the innermost nature of thinking: the continual passage of subject and object into one another.’ Source: Lindorfer and Trabant (2017: 165, apparatus).",
+        "statement": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-struck-27-1",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/10",
+        "excerpt": "Humboldt struck the first two sentences of this passage when he revised the manuscript. The 1906 edition prints them: ‘The same impelling causes pass into language: distress, intention and delight in discourse. But in language the last also, and chiefly, concerns thought, and this adds a fourth cause: the need to communicate and develop ideas and feelings through conversation.’ A reworded form of the first opens §43 of *Über die Verschiedenheiten des menschlichen Sprachbaues* (GS VI). Source: Lindorfer and Trabant (2017: 166, apparatus).",
+        "statement": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-struck-29-1",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/12",
+        "excerpt": "Humboldt struck the first two sentences of this passage when he revised the manuscript. The 1906 edition prints them: ‘Finally, the true individuality of each language lies solely in the nature of sound as such. Whatever one may do or attempt in describing its distinctive features, one only determines more and more closely the class to which it belongs; only the language itself, sounding before the ear, can express itself as this language and no other.’ Source: Lindorfer and Trabant (2017: 167, apparatus).",
+        "statement": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-struck-29-6",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/13",
+        "excerpt": "Humboldt struck a sentence here when he revised the manuscript. The 1906 edition prints it: ‘It distinguishes stocks even more than languages, since within the same language individual stocks have sounds that differ entirely from those of all the others, as the Florentines, for example, have their breathy guttural sound.’ Source: Lindorfer and Trabant (2017: 168, apparatus).",
+        "statement": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-29-7",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/14",
+        "excerpt": "The 1906 edition, shown beside the English, opens the sentence with a qualification: ‘But apart from such particulars, which seem contingent for language itself’. The manuscript, as Lindorfer and Trabant (2017: 168) print it, lacks the qualification and states the point as a conclusion from what precedes.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-30-2",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/15",
+        "excerpt": "“The concept of humanity” and “modification” follow the manuscript as Lindorfer and Trabant (2017: 169) print it. The 1906 edition, shown beside the English, joins the two things ‘in a third, higher one’ (*in einem dritten Höheren*) and calls each individual’s share a *Bestimmung*, ‘determination’.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-33-8",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/17",
+        "excerpt": "The English follows the manuscript as Lindorfer and Trabant (2017: 172–73) print it. The 1906 edition, shown beside the English, asks instead whether these classes ‘fulfil the concept from which the division proceeds, and thus form in their historical existence a whole given by the idea’, and has no sentence on the purpose of historically philosophical investigation.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-34-1",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/19",
+        "excerpt": "The 1906 edition, shown beside the English, says that such investigations are meant to act back ‘teleologically’ (*teleologisch*) and ‘upon language and human beings’. The manuscript, as Lindorfer and Trabant (2017: 173) print it, has neither phrase.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-36-1",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/21",
+        "excerpt": "“For this unity of human nature in the diversity of individuals” follows the manuscript as Lindorfer and Trabant (2017: 174) print it. The 1906 edition, shown beside the English, says instead that this speaks most convincingly against (*gegen*) the opposite view set aside at the end of 35. Both make the same point.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-36-6",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/22",
+        "excerpt": "“The indeterminate” follows the manuscript as Lindorfer and Trabant (2017: 175) print it. The 1906 edition, shown beside the English, has *ins Unendliche*, ‘to infinity’.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-39-1",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/24",
+        "excerpt": "The English follows the manuscript as Lindorfer and Trabant (2017: 178) print it. The 1906 edition, shown beside the English, sums up the preceding passages differently: they considered articulated sound, which constitutes the essence of language, in its twofold nature, as articulation (21) and as sound (22–38).",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-39-14",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/25",
+        "excerpt": "“Should therefore be” follows the manuscript as Lindorfer and Trabant (2017: 179–80) print it. The 1906 edition, shown beside the English, says that learning a foreign language, ‘when put to the right use’, *is* the acquisition of a new standpoint, and lacks the sentence that follows, on why the result is never felt purely.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-40-1",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/26",
+        "excerpt": "The 1906 edition, shown beside the English, goes on: ‘chiefly describing the production and understanding of discourse and the influence it exerts upon the soul’. The manuscript, as Lindorfer and Trabant (2017: 180) print it, lacks the clause.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-41-2",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/27",
+        "excerpt": "The 1906 edition, shown beside the English, opens: ‘This is especially important in historical investigations of language’. The manuscript, as Lindorfer and Trabant (2017: 181) print it, lacks the clause.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-42-5",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/28",
+        "excerpt": "The English follows the manuscript as Lindorfer and Trabant (2017: 182) print it. The 1906 edition, shown beside the English, says that the change ‘can be twofold’, in the words and forms themselves and in their use, and that the second kind is ‘in part smaller, in part harder to perceive’.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:reading-revised-50-15",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
+        "locator": "/notes/32",
+        "excerpt": "“The same words” follows the manuscript as Lindorfer and Trabant (2017: 190) print it. The 1906 edition, shown beside the English, has *derselben Laute*, ‘the same sounds’.",
+        "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      }
+    ]
+  }
+}

@@ -169,14 +169,18 @@ def passage_list(labels):
 
 
 def manuscript_notice_text(labels):
-    # D056: scoped to the passages revised so far; the full-section wording under D055
-    # replaces it once passages 16–55 are done.
+    # D055/D056: scoped to the passages that follow the last revision (all of 16–55 once done).
+    # Every sentence must stay true: most revised sentences carry no note of their own.
     if not labels:
         return ''
     return ('In ' + passage_list(labels)
             + ' the English follows Humboldt’s manuscript as he last revised it, as Lindorfer and Trabant (2017) print it.'
-            + ' The German beside it is the 1906 edition, edited by Albert Leitzmann, which does not always print his revisions.'
-            + ' Notes mark where the English departs in substance from the German shown.')
+            + ' The German beside it is the 1906 edition, edited by Albert Leitzmann, which in many places prints'
+            + ' his earlier wording, so the two often differ.'
+            + ' Many of the revised sentences recur in his later treatise'
+            + ' Über die Verschiedenheiten des menschlichen Sprachbaues, and where a revised sentence cites that treatise'
+            + ' by paragraph, the English gives the corresponding passage number here.'
+            + ' Notes mark the sentences he struck and some other differences.')
 
 
 def manuscript_notice(labels):
@@ -213,6 +217,8 @@ def model():
             if update.get('basis') == 'last manuscript revision':
                 # D055/D056: these passages follow Humboldt's last revision, not the German shown.
                 manuscript.update(update.get('paragraphs', {}))
+                # A completed section declares every passage it covers, revised or not.
+                manuscript.update(update.get('manuscript_passages', []))
             paragraphs = [update.get('paragraphs', {}).get(str(p['number']), p) for p in paragraphs]
             update_notes = dict(update.get('notes', {}))
             for folder_notes in (read(ROOT / path).get(spec['annotations'], {}).get('notes', {}),):
@@ -345,16 +351,16 @@ def search_form():
 <p id="search-status" class="meta" role="status"></p><ol id="search-results"></ol></form>'''
 
 
-def shell(title, content, slug='', description='A developing English translation of Humboldt’s Grundzüge des allgemeinen Sprachtypus, with German text and attributed notes.'):
+def shell(title, content, slug='', description='An English translation of Humboldt’s Grundzüge des allgemeinen Sprachtypus made by AI language models, in progress, with the German text and attributed notes.'):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)} · Humboldt · Brett Reynolds</title><meta name="description" content="{escape(description, quote=True)}">
+<title>{escape(title)} · Humboldt in AI translation · Brett Reynolds</title><meta name="description" content="{escape(description, quote=True)}">
 <link rel="canonical" href="{BASE + slug}"><script src="/theme.js"></script><link rel="stylesheet" href="/style-v3.css">
 <link rel="stylesheet" href="/humboldt/reader.css"><script type="module" src="/humboldt/reader.js"></script></head>
 <body class="humboldt" data-section-slugs="{SECTION_SLUGS}"><a class="skip" href="#main">Skip to reading</a>
 <header class="site-header"><a href="/">Brett Reynolds</a><span aria-hidden="true"> / </span><a href="/humboldt/">Humboldt</a></header>
 {content}
-<footer class="edition-footer"><p>AI-assisted research translation in development. English-reading review does not certify German fidelity.</p>
+<footer class="edition-footer"><p>Translated by AI language models, not by a human translator, and still in development. A human review of the English does not certify that it’s faithful to the German.</p>
 <p>Translation and original commentary: <a href="/humboldt/content-license.txt">CC BY 4.0</a>. Reader software: <a href="/humboldt/code-license.txt">MIT</a>. Historical source and third-party material retain their own status; see the <a href="{REPO}/blob/{SOURCE_COMMIT}/NOTICE.md">attribution notice</a>.</p>
 <p><a href="/humboldt/#about">About the edition</a> · <a href="{REPO}/tree/{SOURCE_COMMIT}">Source and editorial record</a> · <a href="/humboldt/snapshot.json">Edition snapshot</a></p></footer>
 <dialog id="note-dialog" aria-labelledby="note-heading"><div class="dialog-head"><h2 id="note-heading">Note</h2><button type="button" id="close-note">Close</button></div><div id="note-body"></div><a id="note-original">Go to the endnote</a></dialog>
@@ -365,7 +371,7 @@ def section_page(section, sections):
     slug = section['slug']
     title_notes = ''.join(note_ref(n) for n in section['notes'] if n.get('display_at') == 'work_title')
     status = escape(section['status'])
-    intro = f'''<div class="reading-top"><p class="eyebrow">Wilhelm von Humboldt · developing translation</p>
+    intro = f'''<div class="reading-top"><p class="eyebrow">Wilhelm von Humboldt · AI translation in progress</p>
 <p class="work-name"><cite>Outlines of the General Type of Language</cite>{title_notes}</p><h1>{escape(section['title'])}</h1>
 <p class="meta">Passages {escape(section['range'])} · {status}</p><p>{escape(section['description'])}</p></div>
 <details class="section-menu"><summary>Contents and search</summary>{navigation(sections, slug)}<nav class="passage-index" aria-label="Passages in this section"><span class="meta">Jump to passage</span><div>{' '.join('<a href="#p' + p['number'] + '">' + p['number'] + '</a>' for p in section['paragraphs'])}</div></nav>{search_form()}</details>
@@ -428,20 +434,21 @@ def home_page(sections):
     rows = ''.join(f'<li><a href="{s["slug"]}/"><span class="contents-title">{escape(s["title"])}</span><span class="meta">{escape(s["range"])}</span></a><p>{escape(s["description"])}</p><p class="review-status">{escape(s["status"])}</p></li>' for s in sections if not s.get('sample'))
     sample = next(s for s in sections if s.get('sample'))
     text = f'''<main id="main"><div class="reading-top"><p class="eyebrow">Wilhelm von Humboldt</p><h1>Outlines of the General Type of Language</h1>
-<p class="original-title" lang="de"><cite>Grundzüge des allgemeinen Sprachtypus</cite></p><p class="edition-deck">A developing English translation</p>
+<p class="original-title" lang="de"><cite>Grundzüge des allgemeinen Sprachtypus</cite></p><p class="edition-deck">An English translation by AI language models, in progress</p>
 <p>Read Humboldt’s account of language, with the German available alongside the English, explanatory notes and a record of consequential translation choices.</p>
 <p class="meta">Complete surviving text: passages 1–149, including 62a and 62b.</p><a class="start-reading" href="introduction/">Begin with the Introduction →</a><a class="resume-reading" hidden>Resume reading →</a></div>
 <section class="edition-contents"><h2>Read the translation</h2><ol>{rows}</ol><p class="sample-link">The <a href="{sample['slug']}/">earlier translation pilot for passage 147</a> has its own reading and notes.</p></section>
 <section><h2>Find a passage or term</h2><p><a href="/humboldt/indexes/">Browse the name, language and subject indexes</a></p>{search_form()}</section>
 <section id="about"><h2>About this developing edition</h2>
 <p>The base text is Albert Leitzmann’s 1906 edition, <cite>Gesammelte Schriften</cite>, volume V, pages 364–473. This is a provisional research translation, not a critical edition. Collation against the 2017 critical edition by Bettina Lindorfer and Jürgen Trabant is under way; the manuscript itself has not been inspected.</p>
-<p>The translation uses independent model candidates, source-based synthesis, fresh model audits and an explicit record of the resulting decisions. English-reading review concerns clarity and editorial usefulness; it is not specialist certification of German fidelity. Each section shows its own review status.</p>
+<p>The English was written by AI language models, not by a human translator. A language model is a computer program trained on large amounts of text to produce text of its own; it’s the kind of program behind ChatGPT and Claude. For each part of the text, several models drafted an English version separately. Others then compared the drafts with the German and combined them, and each starting afresh, checked the result against the German. The decisions that followed are recorded with their reasons.</p>
+<p>I then read each section’s English for clarity and usefulness; each section shows whether this English-reading review is done. No one with expert knowledge of Humboldt’s German has yet checked the translation against the original.</p>
 <p>Humboldt struck through the first seven passages in the manuscript; the Introduction explains how this reading treats them. Historical assertions and evaluations remain in the translation, with focused qualifications in the notes. Unresolved readings remain visible.</p>
 <p>Note labels identify the author: <strong>(Humboldt)</strong>, <strong>(1906 Ed.)</strong> and <strong>(Trans.)</strong>. The German preserves historical spelling. The English follows Oxford spelling and uses local terminology guides to explain consequential distinctions.</p>
 <p>This website is generated from the edition records. Permanent paragraph links and snapshot-specific citations make the current draft identifiable as it develops. Source versions, alternative translations, audit findings and correction history remain in the <a href="{REPO}">public repository</a>.</p>
 <p>Your reading position and choice of English or parallel text are remembered on this device.</p>
 <p>Suggestions are welcome through the correction link on each passage, or by <a href="mailto:brett.reynolds@humber.ca?subject=Humboldt%20translation">email</a>. Please include the passage number and, where relevant, the German wording.</p></section></main>'''
-    return shell('Developing translation', text)
+    return shell('Outlines of the General Type of Language', text)
 
 
 def index_page():
@@ -454,7 +461,7 @@ def index_page():
 
 
 def download(section):
-    lines = ['# ' + section['title'], '', 'Wilhelm von Humboldt · developing English translation', '', section['status'] + '; German fidelity remains provisional.', '', 'Edition snapshot: ' + SOURCE_COMMIT, '', 'Source: GS V, Leitzmann 1906. ' + REPO, '']
+    lines = ['# ' + section['title'], '', 'Wilhelm von Humboldt · English translation by AI language models, in progress', '', section['status'] + '; German fidelity remains provisional.', '', 'Edition snapshot: ' + SOURCE_COMMIT, '', 'Source: GS V, Leitzmann 1906. ' + REPO, '']
     if notice := manuscript_notice_text(section.get('manuscript_passages', [])):
         lines += [notice, '']
     title_notes = [n for n in section['notes'] if n.get('display_at') == 'work_title']
