@@ -94,7 +94,11 @@
     },
     {
       "path": "passages/nature-revision-16-55/records.json",
-      "sha256": "58c525916bf9a4c4781029f1c10fec018d7f9d19f1ff487f4cfb90886a594430"
+      "sha256": "48e540fc334cc91dd7d73f93be3c5fab2a70de654a7758dec0164db6c30185c4"
+    },
+    {
+      "path": "passages/style-pilot-introduction/records.json",
+      "sha256": "2382ca91be619da06fdb9210a7dc68e2e6a4eeea3eeef38db0f8c4f84b40eb20"
     }
   ],
   "format": "humboldt.edition",
@@ -103,37 +107,37 @@
     {
       "section": "1",
       "source_id": "grundzuege-001-v1",
-      "target_id": "revision-text-933d4f42-f708-5542-9ca6-a11ee25ecdf5"
+      "target_id": "revision-text-ddad176d-9528-568a-9603-6d1fc8524bc5"
     },
     {
       "section": "2",
       "source_id": "grundzuege-002-v1",
-      "target_id": "en2-revised-v2"
+      "target_id": "revision-text-6c4ba8c2-a519-552c-882d-089203d468b7"
     },
     {
       "section": "3",
       "source_id": "grundzuege-003-v1",
-      "target_id": "en3-revised-v2"
+      "target_id": "revision-text-9926038a-4360-5e33-bc1a-b3794a4ff9b1"
     },
     {
       "section": "4",
       "source_id": "grundzuege-004-v1",
-      "target_id": "revision-text-5508d194-4f71-5864-ab79-1eb6cac6d1bc"
+      "target_id": "revision-text-5ddc9e0c-2f17-5478-9045-41ab94ae2e91"
     },
     {
       "section": "5",
       "source_id": "grundzuege-005-v1",
-      "target_id": "en5-revised-v2"
+      "target_id": "revision-text-391e7e56-2997-53de-a734-97ccea957174"
     },
     {
       "section": "6",
       "source_id": "grundzuege-006-v1",
-      "target_id": "en6-revised-v2"
+      "target_id": "revision-text-e37b5d4f-7cf9-551d-9056-cd62b8e2c2f6"
     },
     {
       "section": "7",
       "source_id": "grundzuege-007-v1",
-      "target_id": "en7-revised-v2"
+      "target_id": "revision-text-a28965c7-1976-58d8-bcb1-48587c5aaa09"
     },
     {
       "section": "8",
@@ -183,7 +187,7 @@
     {
       "section": "17",
       "source_id": "grundzuege-017-v1",
-      "target_id": "en17-revised-v2"
+      "target_id": "revision-text-398a7eb4-e3e9-594f-aae6-0a5c66707eb9"
     },
     {
       "section": "18",

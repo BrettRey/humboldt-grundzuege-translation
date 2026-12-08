@@ -1,0 +1,530 @@
+{
+  "introduction": {
+    "paragraphs": {
+      "1": {
+        "number": 1,
+        "new_translation": false,
+        "sentences": [
+          {
+            "source_id": "p1:s1",
+            "english": "If it seems strange to make the languages of a particular continent the subject of an inquiry, this approach, at first sight merely geographical, is justified in the case of America by the continent’s isolated position and the distinctive character of its languages."
+          },
+          {
+            "source_id": "p1:s2",
+            "english": "In Europe, Asia, and Africa, such diverse languages have come together that the study of language, at least, can see no reason to examine them within the continental grouping where, more or less by chance, they now find themselves."
+          },
+          {
+            "source_id": "p1:s3",
+            "english": "The language stocks of each of these continents also show very considerable differences, both in their structure and in the stages of development they have attained."
+          },
+          {
+            "source_id": "p1:s4",
+            "english": "America, by contrast, has experienced either no immigration at all or only immigration that has left scarcely a trace that could be called historical; the exception is the most recent European immigration, which has affected the continent’s inner national distinctiveness only through its destructive influence."
+          },
+          {
+            "source_id": "p1:s5",
+            "english": "Whatever the origin of the American peoples and languages, their fortunes have therefore been shaped for many centuries solely from within and by contact with one another."
+          },
+          {
+            "source_id": "p1:s6",
+            "english": "Throughout the known history of this vast continent, down to subjugation by Europeans, its countless tribes, hordes, and families, from the farthest north to the farthest south, free from foreign influence, fell into a ferment of their powers through themselves alone and imparted only their own distinctive traits to one another."
+          },
+          {
+            "source_id": "p1:s7",
+            "english": "Whatever foreign elements may have been introduced at a still earlier time were therefore subject for centuries afterwards to this wearing-down influence of self-contained native interaction."
+          }
+        ],
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        "source_version": "grundzuege-001-v1"
+      },
+      "2": {
+        "number": 2,
+        "new_translation": false,
+        "sentences": [
+          {
+            "source_id": "p2:s1",
+            "english": "Further support for this comes from the striking similarity of the American languages."
+          },
+          {
+            "source_id": "p2:s2",
+            "english": "The nations to which these languages belong certainly showed substantial differences in their development, differences unmistakable in the languages themselves as well. But the lack of alphabetic writing, and hence of literature in the proper sense, places them all, without exception, on the same lower level."
+          },
+          {
+            "source_id": "p2:s3",
+            "english": "The sameness of their structure, which has sometimes been wrongly asserted, disappears under deeper investigation, and so does their deviation from the structure of all other languages, which has also been asserted. Yet all the languages of America do in fact show broad similarities, and even in this respect the north and south of the continent allow no boundary to be drawn that truly separates them."
+          }
+        ],
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "source_version": "grundzuege-002-v1"
+      },
+      "3": {
+        "number": 3,
+        "new_translation": false,
+        "sentences": [
+          {
+            "source_id": "p3:s1",
+            "english": "There is therefore good reason to say that the general study of language needs the American languages to be considered in their interconnection, and their structure to be investigated, described, and compared with that of the languages of the other continents."
+          },
+          {
+            "source_id": "p3:s2",
+            "english": "In this work I intend to do this to the best of my ability, with due completeness, but above all through inquiry that goes as deeply as possible into the essential character of these languages."
+          },
+          {
+            "source_id": "p3:s3",
+            "english": "To that end, I have spent a number of years not merely studying the individual languages but preparing my own treatments of them, and for even longer collecting materials, chiefly in manuscript."
+          },
+          {
+            "source_id": "p3:s4",
+            "english": "By the very nature of the matter, collecting of this kind can never attain completeness."
+          },
+          {
+            "source_id": "p3:s5",
+            "english": "But the resources at my disposal, which are to be regarded as sources for this investigation, together with the very useful groundwork already laid in several other works, provide ample material for a treatment covering the whole field of this investigation, and enough for a reliable assessment."
+          }
+        ],
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "source_version": "grundzuege-003-v1"
+      },
+      "4": {
+        "number": 4,
+        "new_translation": false,
+        "sentences": [
+          {
+            "source_id": "p4:s1",
+            "english": "For a time I wavered between two plans: publishing the individual grammars and dictionaries first, or first presenting the general conclusions drawn from the research into the individual languages."
+          },
+          {
+            "source_id": "p4:s2",
+            "english": "The latter procedure has the drawback that readers can verify the general claims only to a very limited extent, since resources for studying the individual languages must first be created for them: those that exist are rare and often very awkwardly arranged."
+          },
+          {
+            "source_id": "p4:s3",
+            "english": "But I was put off the former procedure by how protracted it would be and by the time it would necessarily have taken, given the difficulty of publishing such works."
+          }
+        ],
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "source_version": "grundzuege-004-v1"
+      },
+      "5": {
+        "number": 5,
+        "new_translation": false,
+        "sentences": [
+          {
+            "source_id": "p5:s1",
+            "english": "I therefore begin with the general presentation of the structure of the American languages. In it, I shall try to set out fully, in every respect in which languages are to be assessed, both the distinctive characteristics of the American languages in general and the differences among the individual languages."
+          },
+          {
+            "source_id": "p5:s2",
+            "english": "In this way, the most important parts of the presentation of the structure of the individual languages are woven into the general presentation. Only the less essential matters and what constitutes the true individuality of each language, its specific designation by sounds, are left out."
+          },
+          {
+            "source_id": "p5:s3",
+            "english": "On the other hand, this procedure admittedly breaks up the description of the individual languages and makes a complete overview of the structure of each one impossible."
+          },
+          {
+            "source_id": "p5:s4",
+            "english": "Yet one also gains the advantage of seeing every distinctive characteristic of each individual language in the general picture, just where it can be compared with those of the other languages and appraised."
+          },
+          {
+            "source_id": "p5:s5",
+            "english": "Anyone accustomed to investigating the structure of many languages, however, can hardly overrate this particular advantage."
+          },
+          {
+            "source_id": "p5:s6",
+            "english": "For it is one of the most disheartening experiences, though no less common for that, to have worked one’s way with great effort into the structure of a language and still be unsure where it belongs within the domain of the study of language as a whole, or how to judge its worth by weighing its various merits and shortcomings against one another."
+          },
+          {
+            "source_id": "p5:s7",
+            "english": "The overview we have just found lacking in this procedure can nevertheless be recovered to some extent through an index that brings the material together."
+          }
+        ],
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        "source_version": "grundzuege-005-v1"
+      },
+      "6": {
+        "number": 6,
+        "new_translation": true,
+        "sentences": [
+          {
+            "source_id": "p6:s1",
+            "english": "Another possibility, however, is to follow the general presentation of the American languages at a later stage with grammars and dictionaries of the individual languages. These could then be all the more concise, since the general part would allow one simply to refer briefly to the particulars already covered there."
+          },
+          {
+            "source_id": "p6:s2",
+            "english": "But I shall take care to weave a great many particulars into the general part, so that there will be no unduly large gap even if I am unable to make the separate treatments of the various languages available myself."
+          },
+          {
+            "source_id": "p6:s3",
+            "english": "For these treatments, by their nature, must take time and involve several people undertaking such work for the same purpose and from the same points of view."
+          },
+          {
+            "source_id": "p6:s4",
+            "english": "If the general study of language is ever to become a field of study open to more than those whose sole vocation it is, there must be grammars and dictionaries of all known languages drawn up according to the same principles. As a continuing body of material for new research, they must be corrected and expanded in step with the ever-advancing knowledge of languages."
+          }
+        ],
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "source_version": "grundzuege-006-v1"
+      },
+      "7": {
+        "number": 7,
+        "new_translation": true,
+        "sentences": [
+          {
+            "source_id": "p7:s1",
+            "english": "There are two main ways to present the languages of a region, differing in purpose and treatment. One considers the languages in themselves, as idioms classed under human language in general, much as species are classed under a genus. The other considers their relation to the place and people to which they belong, in their geographical and historical context."
+          },
+          {
+            "source_id": "p7:s2",
+            "english": "One does the same with the products of nature, such as plants and kinds of stone."
+          },
+          {
+            "source_id": "p7:s3",
+            "english": "One characterizes, identifies, and names each of them and assigns it its place in the system, regardless of where it is found. But one also describes a region’s entire vegetation cover and all its rock deposits."
+          },
+          {
+            "source_id": "p7:s4",
+            "english": "In both cases, the first way presents the languages or the natural objects themselves, while the second presents not so much these as the region in terms of them."
+          },
+          {
+            "source_id": "p7:s5",
+            "english": "The general study of language as a whole must be pursued in both these directions. So far, though, the second, geographical and historical direction has predominated."
+          },
+          {
+            "source_id": "p7:s6",
+            "english": "The two perspectives cannot, however, be completely separated. For every language, even when regarded merely as a new genus, must still be investigated and examined together with all the circumstances that influence it, and so in its local and historical constitution; and describing a region in terms of its languages presupposes knowledge of their distinctive character."
+          },
+          {
+            "source_id": "p7:s7",
+            "english": "Yet the two modes of presentation turn out to differ entirely in content and method. All inquiries into the descent and relatedness of languages, for example, belong primarily to the second."
+          },
+          {
+            "source_id": "p7:s8",
+            "english": "I begin with the presentation of the languages in themselves, since knowledge of these must always come first, and this treatment is also by far the more important for the study of language."
+          },
+          {
+            "source_id": "p7:s9",
+            "english": "When I mention individual American languages, I shall therefore always take them up in the order appropriate to the subject under discussion at the time. Where the purpose at hand leaves the order open, however, I shall follow the geographical order and, in keeping with the configuration of America, go from south to north and from west to east. In this way, and by every other means that does not interfere with the main purpose, I shall keep the two ways of presenting languages distinguished above connected with each other."
+          }
+        ],
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "source_version": "grundzuege-007-v1"
+      }
+    },
+    "notes": {
+      "source-manuscript": {
+        "id": "source-manuscript",
+        "source_id": "p1:s1",
+        "source_unit": "g:s1",
+        "target_unit": "style-pilot-introduction:p1:en:s1",
+        "source_version": "grundzuege-001-v1",
+        "target_version": "revision-text-ddad176d-9528-568a-9603-6d1fc8524bc5",
+        "target_body_sha256": "ef652987401e38c2a18ed5de4e953193bbd42f4c90f8cf314b7a97d2964ddeeb",
+        "anchor": {
+          "after": "complete source rendering block",
+          "offset_in_rendering": 266
+        },
+        "authorship": "editor1906",
+        "attribution": "1906 Ed.",
+        "text": "[Summary of the 1906 editor’s note.] The editor reports a manuscript of 148 half-written folio pages in the Royal Library in Berlin and notes Steinthal’s use of selected passages in his edition of Humboldt’s language-philosophical works.",
+        "source_ids": [
+          "p1:s1"
+        ],
+        "evidence": [
+          "print"
+        ],
+        "reason": "Preserve the separately authored source note; its1906 location report is historical.",
+        "status": "provisional reader note; English review pending",
+        "display_at": "work_title",
+        "original_marker": "*)",
+        "original_anchor": "Title of the work, printed364",
+        "source_text": "Handschrift (148 halbbeschriebene Folioseiten) in der Königlichen Bibliothek in Berlin. Einzelne Abschnitte und Sätze hat Steinthal in seiner Ausgabe der sprachphilosophischen Werke in die erläuternden Vorbemerkungen zu den einzelnen Paragraphen eingefügt, worauf hier nur im allgemeinen hingewiesen wird."
+      },
+      "subjugation-scope": {
+        "id": "subjugation-scope",
+        "source_id": "p1:s6",
+        "source_unit": "g:s6",
+        "target_unit": "style-pilot-introduction:p1:en:s6",
+        "source_version": "grundzuege-001-v1",
+        "target_version": "revision-text-ddad176d-9528-568a-9603-6d1fc8524bc5",
+        "target_body_sha256": "ef652987401e38c2a18ed5de4e953193bbd42f4c90f8cf314b7a97d2964ddeeb",
+        "anchor": {
+          "after": "down to subjugation by Europeans",
+          "offset_in_rendering": 85
+        },
+        "authorship": "translator",
+        "attribution": "Trans.",
+        "text": "“Down to subjugation by Europeans” adopts the temporal reading of German bis auf. “Except for subjugation by Europeans” remains possible; that reading would make subjugation an exception to the claim of freedom from foreign influence.",
+        "source_ids": [
+          "p1:s6"
+        ],
+        "evidence": [
+          "print"
+        ],
+        "reason": "Expose the consequential temporal/exceptive alternative already recorded in the opening audit.",
+        "status": "provisional reader note; English review pending"
+      },
+      "american-contact": {
+        "id": "american-contact",
+        "source_id": "p1:s6",
+        "source_unit": "g:s6",
+        "target_unit": "style-pilot-introduction:p1:en:s6",
+        "source_version": "grundzuege-001-v1",
+        "target_version": "revision-text-ddad176d-9528-568a-9603-6d1fc8524bc5",
+        "target_body_sha256": "ef652987401e38c2a18ed5de4e953193bbd42f4c90f8cf314b7a97d2964ddeeb",
+        "anchor": {
+          "after": "complete source rendering block",
+          "offset_in_rendering": 330
+        },
+        "authorship": "translator",
+        "attribution": "Trans.",
+        "text": "The Norse settlement at L’Anse aux Meadows, dating from around 1000 and discovered in 1960, supplies archaeological evidence of pre-Columbian European presence. This qualifies the picture of isolation; it does not by itself establish an influence on American languages. See [Parks Canada](https://www.parcs.canada.ca/lhn-nhs/nl/meadows/culture).",
+        "source_ids": [
+          "p1:s6"
+        ],
+        "evidence": [
+          "parks",
+          "print"
+        ],
+        "reason": "Qualify an overbroad picture of isolation without turning settlement evidence into a linguistic-contact claim.",
+        "status": "provisional reader note; English review pending"
+      },
+      "nations-or-languages": {
+        "id": "nations-or-languages",
+        "source_id": "p2:s2",
+        "source_unit": "g2:s2",
+        "target_unit": "style-pilot-introduction:p2:en:s2",
+        "source_version": "grundzuege-002-v1",
+        "target_version": "revision-text-6c4ba8c2-a519-552c-882d-089203d468b7",
+        "target_body_sha256": "221507677357344b556724035ae6ba52c8475b312ed7fb99dfa1a8c0dcb493e3",
+        "anchor": {
+          "after": "in the languages themselves as well",
+          "offset_in_rendering": 167
+        },
+        "authorship": "translator",
+        "attribution": "Trans.",
+        "text": "“In the languages themselves” interprets a German pronoun that can also refer to the nations. The later “them all” likewise leaves open whether nations or languages are placed on the asserted scale.",
+        "source_ids": [
+          "p2:s2"
+        ],
+        "evidence": [
+          "print"
+        ],
+        "reason": "Do not let the English completion silently settle a consequential source antecedent.",
+        "status": "provisional reader note; English review pending"
+      },
+      "writing-and-literature": {
+        "id": "writing-and-literature",
+        "source_id": "p2:s2",
+        "source_unit": "g2:s2",
+        "target_unit": "style-pilot-introduction:p2:en:s2",
+        "source_version": "grundzuege-002-v1",
+        "target_version": "revision-text-6c4ba8c2-a519-552c-882d-089203d468b7",
+        "target_body_sha256": "221507677357344b556724035ae6ba52c8475b312ed7fb99dfa1a8c0dcb493e3",
+        "anchor": {
+          "after": "complete source rendering block",
+          "offset_in_rendering": 310
+        },
+        "authorship": "translator",
+        "attribution": "Trans.",
+        "text": "Alphabetic writing is only one kind of writing. Maya script combines word signs and syllable signs; absence of an alphabet therefore does not establish absence of writing. “Literature in the proper sense” and the scale of a “lower level” express Humboldt’s evaluative criterion. See [SLUB Dresden](https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex/deciphering).",
+        "source_ids": [
+          "p2:s2"
+        ],
+        "evidence": [
+          "maya",
+          "print"
+        ],
+        "reason": "Distinguish the alphabetic claim from an absence-of-writing inference and identify the author’s evaluation.",
+        "status": "provisional reader note; English review pending"
+      },
+      "parts-of-presentation": {
+        "id": "parts-of-presentation",
+        "source_id": "p5:s2",
+        "source_unit": "p5:de:s2",
+        "target_unit": "style-pilot-introduction:p5:en:s2",
+        "source_version": "grundzuege-005-v1",
+        "target_version": "revision-text-391e7e56-2997-53de-a734-97ccea957174",
+        "target_body_sha256": "913eb2b35c7e64fbaae43a8dac06bf5a59c33bc9353a4ef581cb8563be055ec2",
+        "anchor": {
+          "after": "the structure of the individual languages",
+          "offset_in_rendering": 102
+        },
+        "authorship": "translator",
+        "attribution": "Trans.",
+        "text": "“The most important parts” is taken to mean parts of the presentation. The German possessive also permits parts of the individual languages; its form does not settle the reference.",
+        "source_ids": [
+          "p5:s2"
+        ],
+        "evidence": [
+          "print"
+        ],
+        "reason": "Retain the consequential alternative omitted from the aggregate reader notes.",
+        "status": "provisional reader note; English review pending"
+      },
+      "sound-designation": {
+        "id": "sound-designation",
+        "source_id": "p5:s2",
+        "source_unit": "p5:de:s2",
+        "target_unit": "style-pilot-introduction:p5:en:s2",
+        "source_version": "grundzuege-005-v1",
+        "target_version": "revision-text-391e7e56-2997-53de-a734-97ccea957174",
+        "target_body_sha256": "913eb2b35c7e64fbaae43a8dac06bf5a59c33bc9353a4ef581cb8563be055ec2",
+        "anchor": {
+          "after": "complete source rendering block",
+          "offset_in_rendering": 287
+        },
+        "authorship": "translator",
+        "attribution": "Trans.",
+        "text": "The German Lautbezeichnung can concern designation through sounds or the specification of those sounds. The present rendering follows the former reading; the latter remains possible.",
+        "source_ids": [
+          "p5:s2"
+        ],
+        "evidence": [
+          "print",
+          "termbase"
+        ],
+        "reason": "The alternative affects what is omitted from the proposed general presentation.",
+        "status": "provisional reader note; English review pending"
+      },
+      "american-publication": {
+        "id": "american-publication",
+        "source_id": "p6:s2",
+        "source_unit": "p6:de:s2",
+        "target_unit": "style-pilot-introduction:p6:en:s2",
+        "source_version": "grundzuege-006-v1",
+        "target_version": "revision-text-e37b5d4f-7cf9-551d-9056-cd62b8e2c2f6",
+        "target_body_sha256": "81061c7aea3b8a15af68f274c347770d24946259cc6a04922b1770351c529796",
+        "anchor": {
+          "after": "complete source rendering block",
+          "offset_in_rendering": 215
+        },
+        "authorship": "translator",
+        "attribution": "Trans.",
+        "text": "Humboldt’s larger American project remained unfinished, although he left substantial grammatical studies, including a Nahuatl grammar (modern manuscript-based edition, 1994). The Nahuatl dictionary, published in 2000, was conceived by Humboldt but compiled and revised chiefly by Eduard Buschmann, who continued the work after Humboldt’s death. See [Drechsel 2024, chapters 7–8](https://doi.org/10.1017/9781108966801) and [Trabant 2002, §4.2](https://shesl.org/trabant-legs-intempestif/).",
+        "source_ids": [
+          "p6:s2"
+        ],
+        "evidence": [
+          "publication"
+        ],
+        "reason": "Retain the already approved substantive historical footnote.",
+        "status": "provisional reader note; English review pending",
+        "previous_note": "translations/introduction/historical-footnote.json",
+        "previous_decision": "D023.historical-publication"
+      },
+      "idiom": {
+        "id": "idiom",
+        "source_id": "p7:s1",
+        "source_unit": "p7:de:s1",
+        "target_unit": "style-pilot-introduction:p7:en:s1",
+        "source_version": "grundzuege-007-v1",
+        "target_version": "revision-text-a28965c7-1976-58d8-bcb1-48587c5aaa09",
+        "target_body_sha256": "10901fd741557003067e33b22cd265c38b24676fc3063820c9757d22e9efed73",
+        "anchor": {
+          "after": "idioms",
+          "offset_in_rendering": 150
+        },
+        "authorship": "translator",
+        "attribution": "Trans.",
+        "text": "“Idioms” here means individual languages or varieties, rather than idiomatic expressions.",
+        "source_ids": [
+          "p7:s1"
+        ],
+        "evidence": [
+          "print",
+          "termbase"
+        ],
+        "reason": "Explain a historically unfamiliar use at its first occurrence.",
+        "status": "provisional reader note; English review pending"
+      },
+      "genus-shift": {
+        "id": "genus-shift",
+        "source_id": "p7:s6",
+        "source_unit": "p7:de:s6",
+        "target_unit": "style-pilot-introduction:p7:en:s6",
+        "source_version": "grundzuege-007-v1",
+        "target_version": "revision-text-a28965c7-1976-58d8-bcb1-48587c5aaa09",
+        "target_body_sha256": "10901fd741557003067e33b22cd265c38b24676fc3063820c9757d22e9efed73",
+        "anchor": {
+          "after": "new genus",
+          "offset_in_rendering": 123
+        },
+        "authorship": "translator",
+        "attribution": "Trans.",
+        "text": "The earlier analogy makes individual languages species under the genus of human language. Here each language is itself called a “new genus”: the German repeats Gattung. This apparent shift in classificatory level is retained; “new kind” is another possible reading.",
+        "source_ids": [
+          "p7:s6",
+          "p7:s1",
+          "p8:s1"
+        ],
+        "evidence": [
+          "print",
+          "termbase"
+        ],
+        "reason": "Expose an apparent source terminological shift instead of silently harmonizing it.",
+        "status": "provisional reader note; English review pending"
+      }
+    }
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "format": "humboldt.passage",
+  "schema_version": 1,
+  "id": "style-pilot-introduction",
+  "requires_versions": [
+    "revision-text-ddad176d-9528-568a-9603-6d1fc8524bc5",
+    "revision-text-6c4ba8c2-a519-552c-882d-089203d468b7",
+    "revision-text-9926038a-4360-5e33-bc1a-b3794a4ff9b1",
+    "revision-text-5ddc9e0c-2f17-5478-9045-41ab94ae2e91",
+    "revision-text-391e7e56-2997-53de-a734-97ccea957174",
+    "revision-text-e37b5d4f-7cf9-551d-9056-cd62b8e2c2f6",
+    "revision-text-a28965c7-1976-58d8-bcb1-48587c5aaa09"
+  ],
+  "layouts": [
+    {
+      "analysis_id": "style-pilot-introduction:p1:en:layout",
+      "label": "§1",
+      "paragraph_id": "style-pilot-introduction:p1:en:p",
+      "segments": [
+        {
+          "id": "style-pilot-introduction:p1:en:s1",
+          "kind": "rendering",
+          "label": "§1 rendering 1",
+          "source_units": [
+            "g:s1"
+          ],
+          "text": "If it seems strange to make the languages of a particular continent the subject of an inquiry, this approach, at first sight merely geographical, is justified in the case of America by the continent’s isolated position and the distinctive character of its languages."
+        },
+        {
+          "id": "style-pilot-introduction:p1:en:s2",
+          "kind": "rendering",
+          "label": "§1 rendering 2",
+          "source_units": [
+            "g:s2"
+          ],
+          "text": "In Europe, Asia, and Africa, such diverse languages have come together that the study of language, at least, can see no reason to examine them within the continental grouping where, more or less by chance, they now find themselves."
+        },
+        {
+          "id": "style-pilot-introduction:p1:en:s3",
+          "kind": "rendering",
+          "label": "§1 rendering 3",
+          "source_units": [
+            "g:s3"
+          ],
+          "text": "The language stocks of each of these continents also show very considerable differences, both in their structure and in the stages of development they have attained."
+        },
+        {
+          "id": "style-pilot-introduction:p1:en:s4",
+          "kind": "rendering",
+          "label": "§1 rendering 4",
+          "source_units": [
+            "g:s4"
+          ],
+          "text": "America, by contrast, has experienced either no immigration at all or only immigration that has left scarcely a trace that could be called historical; the exception is the most recent European immigration, which has affected the continent’s inner national distinctiveness only through its destructive influence."
+        },
+        {
+          "id": "style-pilot-introduction:p1:en:s5",
+          "kind": "rendering",
+          "label": "§1 rendering 5",
+          "source_units": [
+            "g:s5"
+          ],
+          "text": "Whatever the origin of the American peoples and languages, their fortunes have therefore been shaped for many centuries solely from within and by contact with one another."
+        },
+        {
+          "id": "style-pilot-introduction:p1:en:s6",
+          "kind": "rendering",
+          "label": "§1 rendering 6",
+          "source_units": [
+            "g:s6"
+          ],
+          "text": "Throughout the known history of this vast continent, down to subjugation by Europeans, its countless tribes, hordes, and families, from the farthest north to the farthest south, free from foreign influence, fell into a ferment of their powers through themselves alone and imparted only their own distinctive traits to one another."
+        },
+        {
+          "id": "style-pilot-introduction:p1:en:s7",
+          "kind": "rendering",
+          "label": "§1 rendering 7",
+          "source_units": [
+            "g:s7"
+          ],
+          "text": "Whatever foreign elements may have been introduced at a still earlier time were therefore subject for centuries afterwards to this wearing-down influence of self-contained native interaction."
+        }
+      ],
+      "source_version": "grundzuege-001-v1",
+      "version_id": "revision-text-ddad176d-9528-568a-9603-6d1fc8524bc5"
+    },
+    {
+      "analysis_id": "style-pilot-introduction:p2:en:layout",
+      "label": "§2",
+      "paragraph_id": "style-pilot-introduction:p2:en:p",
+      "segments": [
+        {
+          "id": "style-pilot-introduction:p2:en:s1",
+          "kind": "rendering",
+          "label": "§2 rendering 1",
+          "source_units": [
+            "g2:s1"
+          ],
+          "text": "Further support for this comes from the striking similarity of the American languages."
+        },
+        {
+          "id": "style-pilot-introduction:p2:en:s2",
+          "kind": "rendering",
+          "label": "§2 rendering 2",
+          "source_units": [
+            "g2:s2"
+          ],
+          "text": "The nations to which these languages belong certainly showed substantial differences in their development, differences unmistakable in the languages themselves as well. But the lack of alphabetic writing, and hence of literature in the proper sense, places them all, without exception, on the same lower level."
+        },
+        {
+          "id": "style-pilot-introduction:p2:en:s3",
+          "kind": "rendering",
+          "label": "§2 rendering 3",
+          "source_units": [
+            "g2:s3"
+          ],
+          "text": "The sameness of their structure, which has sometimes been wrongly asserted, disappears under deeper investigation, and so does their deviation from the structure of all other languages, which has also been asserted. Yet all the languages of America do in fact show broad similarities, and even in this respect the north and south of the continent allow no boundary to be drawn that truly separates them."
+        }
+      ],
+      "source_version": "grundzuege-002-v1",
+      "version_id": "revision-text-6c4ba8c2-a519-552c-882d-089203d468b7"
+    },
+    {
+      "analysis_id": "style-pilot-introduction:p3:en:layout",
+      "label": "§3",
+      "paragraph_id": "style-pilot-introduction:p3:en:p",
+      "segments": [
+        {
+          "id": "style-pilot-introduction:p3:en:s1",
+          "kind": "rendering",
+          "label": "§3 rendering 1",
+          "source_units": [
+            "p3:de:s1"
+          ],
+          "text": "There is therefore good reason to say that the general study of language needs the American languages to be considered in their interconnection, and their structure to be investigated, described, and compared with that of the languages of the other continents."
+        },
+        {
+          "id": "style-pilot-introduction:p3:en:s2",
+          "kind": "rendering",
+          "label": "§3 rendering 2",
+          "source_units": [
+            "p3:de:s2"
+          ],
+          "text": "In this work I intend to do this to the best of my ability, with due completeness, but above all through inquiry that goes as deeply as possible into the essential character of these languages."
+        },
+        {
+          "id": "style-pilot-introduction:p3:en:s3",
+          "kind": "rendering",
+          "label": "§3 rendering 3",
+          "source_units": [
+            "p3:de:s3"
+          ],
+          "text": "To that end, I have spent a number of years not merely studying the individual languages but preparing my own treatments of them, and for even longer collecting materials, chiefly in manuscript."
+        },
+        {
+          "id": "style-pilot-introduction:p3:en:s4",
+          "kind": "rendering",
+          "label": "§3 rendering 4",
+          "source_units": [
+            "p3:de:s4"
+          ],
+          "text": "By the very nature of the matter, collecting of this kind can never attain completeness."
+        },
+        {
+          "id": "style-pilot-introduction:p3:en:s5",
+          "kind": "rendering",
+          "label": "§3 rendering 5",
+          "source_units": [
+            "p3:de:s5"
+          ],
+          "text": "But the resources at my disposal, which are to be regarded as sources for this investigation, together with the very useful groundwork already laid in several other works, provide ample material for a treatment covering the whole field of this investigation, and enough for a reliable assessment."
+        }
+      ],
+      "source_version": "grundzuege-003-v1",
+      "version_id": "revision-text-9926038a-4360-5e33-bc1a-b3794a4ff9b1"
+    },
+    {
+      "analysis_id": "style-pilot-introduction:p4:en:layout",
+      "label": "§4",
+      "paragraph_id": "style-pilot-introduction:p4:en:p",
+      "segments": [
+        {
+          "id": "style-pilot-introduction:p4:en:s1",
+          "kind": "rendering",
+          "label": "§4 rendering 1",
+          "source_units": [
+            "p4:de:s1"
+          ],
+          "text": "For a time I wavered between two plans: publishing the individual grammars and dictionaries first, or first presenting the general conclusions drawn from the research into the individual languages."
+        },
+        {
+          "id": "style-pilot-introduction:p4:en:s2",
+          "kind": "rendering",
+          "label": "§4 rendering 2",
+          "source_units": [
+            "p4:de:s2"
+          ],
+          "text": "The latter procedure has the drawback that readers can verify the general claims only to a very limited extent, since resources for studying the individual languages must first be created for them: those that exist are rare and often very awkwardly arranged."
+        },
+        {
+          "id": "style-pilot-introduction:p4:en:s3",
+          "kind": "rendering",
+          "label": "§4 rendering 3",
+          "source_units": [
+            "p4:de:s3"
+          ],
+          "text": "But I was put off the former procedure by how protracted it would be and by the time it would necessarily have taken, given the difficulty of publishing such works."
+        }
+      ],
+      "source_version": "grundzuege-004-v1",
+      "version_id": "revision-text-5ddc9e0c-2f17-5478-9045-41ab94ae2e91"
+    },
+    {
+      "analysis_id": "style-pilot-introduction:p5:en:layout",
+      "label": "§5",
+      "paragraph_id": "style-pilot-introduction:p5:en:p",
+      "segments": [
+        {
+          "id": "style-pilot-introduction:p5:en:s1",
+          "kind": "rendering",
+          "label": "§5 rendering 1",
+          "source_units": [
+            "p5:de:s1"
+          ],
+          "text": "I therefore begin with the general presentation of the structure of the American languages. In it, I shall try to set out fully, in every respect in which languages are to be assessed, both the distinctive characteristics of the American languages in general and the differences among the individual languages."
+        },
+        {
+          "id": "style-pilot-introduction:p5:en:s2",
+          "kind": "rendering",
+          "label": "§5 rendering 2",
+          "source_units": [
+            "p5:de:s2"
+          ],
+          "text": "In this way, the most important parts of the presentation of the structure of the individual languages are woven into the general presentation. Only the less essential matters and what constitutes the true individuality of each language, its specific designation by sounds, are left out."
+        },
+        {
+          "id": "style-pilot-introduction:p5:en:s3",
+          "kind": "rendering",
+          "label": "§5 rendering 3",
+          "source_units": [
+            "p5:de:s3"
+          ],
+          "text": "On the other hand, this procedure admittedly breaks up the description of the individual languages and makes a complete overview of the structure of each one impossible."
+        },
+        {
+          "id": "style-pilot-introduction:p5:en:s4",
+          "kind": "rendering",
+          "label": "§5 rendering 4",
+          "source_units": [
+            "p5:de:s4"
+          ],
+          "text": "Yet one also gains the advantage of seeing every distinctive characteristic of each individual language in the general picture, just where it can be compared with those of the other languages and appraised."
+        },
+        {
+          "id": "style-pilot-introduction:p5:en:s5",
+          "kind": "rendering",
+          "label": "§5 rendering 5",
+          "source_units": [
+            "p5:de:s5"
+          ],
+          "text": "Anyone accustomed to investigating the structure of many languages, however, can hardly overrate this particular advantage."
+        },
+        {
+          "id": "style-pilot-introduction:p5:en:s6",
+          "kind": "rendering",
+          "label": "§5 rendering 6",
+          "source_units": [
+            "p5:de:s6"
+          ],
+          "text": "For it is one of the most disheartening experiences, though no less common for that, to have worked one’s way with great effort into the structure of a language and still be unsure where it belongs within the domain of the study of language as a whole, or how to judge its worth by weighing its various merits and shortcomings against one another."
+        },
+        {
+          "id": "style-pilot-introduction:p5:en:s7",
+          "kind": "rendering",
+          "label": "§5 rendering 7",
+          "source_units": [
+            "p5:de:s7"
+          ],
+          "text": "The overview we have just found lacking in this procedure can nevertheless be recovered to some extent through an index that brings the material together."
+        }
+      ],
+      "source_version": "grundzuege-005-v1",
+      "version_id": "revision-text-391e7e56-2997-53de-a734-97ccea957174"
+    },
+    {
+      "analysis_id": "style-pilot-introduction:p6:en:layout",
+      "label": "§6",
+      "paragraph_id": "style-pilot-introduction:p6:en:p",
+      "segments": [
+        {
+          "id": "style-pilot-introduction:p6:en:s1",
+          "kind": "rendering",
+          "label": "§6 rendering 1",
+          "source_units": [
+            "p6:de:s1"
+          ],
+          "text": "Another possibility, however, is to follow the general presentation of the American languages at a later stage with grammars and dictionaries of the individual languages. These could then be all the more concise, since the general part would allow one simply to refer briefly to the particulars already covered there."
+        },
+        {
+          "id": "style-pilot-introduction:p6:en:s2",
+          "kind": "rendering",
+          "label": "§6 rendering 2",
+          "source_units": [
+            "p6:de:s2"
+          ],
+          "text": "But I shall take care to weave a great many particulars into the general part, so that there will be no unduly large gap even if I am unable to make the separate treatments of the various languages available myself."
+        },
+        {
+          "id": "style-pilot-introduction:p6:en:s3",
+          "kind": "rendering",
+          "label": "§6 rendering 3",
+          "source_units": [
+            "p6:de:s3"
+          ],
+          "text": "For these treatments, by their nature, must take time and involve several people undertaking such work for the same purpose and from the same points of view."
+        },
+        {
+          "id": "style-pilot-introduction:p6:en:s4",
+          "kind": "rendering",
+          "label": "§6 rendering 4",
+          "source_units": [
+            "p6:de:s4"
+          ],
+          "text": "If the general study of language is ever to become a field of study open to more than those whose sole vocation it is, there must be grammars and dictionaries of all known languages drawn up according to the same principles. As a continuing body of material for new research, they must be corrected and expanded in step with the ever-advancing knowledge of languages."
+        }
+      ],
+      "source_version": "grundzuege-006-v1",
+      "version_id": "revision-text-e37b5d4f-7cf9-551d-9056-cd62b8e2c2f6"
+    },
+    {
+      "analysis_id": "style-pilot-introduction:p7:en:layout",
+      "label": "§7",
+      "paragraph_id": "style-pilot-introduction:p7:en:p",
+      "segments": [
+        {
+          "id": "style-pilot-introduction:p7:en:s1",
+          "kind": "rendering",
+          "label": "§7 rendering 1",
+          "source_units": [
+            "p7:de:s1"
+          ],
+          "text": "There are two main ways to present the languages of a region, differing in purpose and treatment. One considers the languages in themselves, as idioms classed under human language in general, much as species are classed under a genus. The other considers their relation to the place and people to which they belong, in their geographical and historical context."
+        },
+        {
+          "id": "style-pilot-introduction:p7:en:s2",
+          "kind": "rendering",
+          "label": "§7 rendering 2",
+          "source_units": [
+            "p7:de:s2"
+          ],
+          "text": "One does the same with the products of nature, such as plants and kinds of stone."
+        },
+        {
+          "id": "style-pilot-introduction:p7:en:s3",
+          "kind": "rendering",
+          "label": "§7 rendering 3",
+          "source_units": [
+            "p7:de:s3"
+          ],
+          "text": "One characterizes, identifies, and names each of them and assigns it its place in the system, regardless of where it is found. But one also describes a region’s entire vegetation cover and all its rock deposits."
+        },
+        {
+          "id": "style-pilot-introduction:p7:en:s4",
+          "kind": "rendering",
+          "label": "§7 rendering 4",
+          "source_units": [
+            "p7:de:s4"
+          ],
+          "text": "In both cases, the first way presents the languages or the natural objects themselves, while the second presents not so much these as the region in terms of them."
+        },
+        {
+          "id": "style-pilot-introduction:p7:en:s5",
+          "kind": "rendering",
+          "label": "§7 rendering 5",
+          "source_units": [
+            "p7:de:s5"
+          ],
+          "text": "The general study of language as a whole must be pursued in both these directions. So far, though, the second, geographical and historical direction has predominated."
+        },
+        {
+          "id": "style-pilot-introduction:p7:en:s6",
+          "kind": "rendering",
+          "label": "§7 rendering 6",
+          "source_units": [
+            "p7:de:s6"
+          ],
+          "text": "The two perspectives cannot, however, be completely separated. For every language, even when regarded merely as a new genus, must still be investigated and examined together with all the circumstances that influence it, and so in its local and historical constitution; and describing a region in terms of its languages presupposes knowledge of their distinctive character."
+        },
+        {
+          "id": "style-pilot-introduction:p7:en:s7",
+          "kind": "rendering",
+          "label": "§7 rendering 7",
+          "source_units": [
+            "p7:de:s7"
+          ],
+          "text": "Yet the two modes of presentation turn out to differ entirely in content and method. All inquiries into the descent and relatedness of languages, for example, belong primarily to the second."
+        },
+        {
+          "id": "style-pilot-introduction:p7:en:s8",
+          "kind": "rendering",
+          "label": "§7 rendering 8",
+          "source_units": [
+            "p7:de:s8"
+          ],
+          "text": "I begin with the presentation of the languages in themselves, since knowledge of these must always come first, and this treatment is also by far the more important for the study of language."
+        },
+        {
+          "id": "style-pilot-introduction:p7:en:s9",
+          "kind": "rendering",
+          "label": "§7 rendering 9",
+          "source_units": [
+            "p7:de:s9"
+          ],
+          "text": "When I mention individual American languages, I shall therefore always take them up in the order appropriate to the subject under discussion at the time. Where the purpose at hand leaves the order open, however, I shall follow the geographical order and, in keeping with the configuration of America, go from south to north and from west to east. In this way, and by every other means that does not interfere with the main purpose, I shall keep the two ways of presenting languages distinguished above connected with each other."
+        }
+      ],
+      "source_version": "grundzuege-007-v1",
+      "version_id": "revision-text-a28965c7-1976-58d8-bcb1-48587c5aaa09"
+    }
+  ],
+  "tables": {}
+}

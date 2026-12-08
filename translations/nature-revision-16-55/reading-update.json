@@ -44,6 +44,36 @@
       "55"
     ],
     "paragraphs": {
+      "17": {
+        "number": 17,
+        "sentences": [
+          {
+            "source_id": "p17:s1",
+            "english": "What has so far been developed in this sense under the name of general grammar falls far short of exhausting the concept, and stops at only a small part of it."
+          },
+          {
+            "source_id": "p17:s2",
+            "english": "Unfortunately, we do not yet know whether this science had already made progress among the Indian grammarians; the Greek grammarians, however, had brought certain aspects of it to a perfection that left little to add. It is actually concerned only with the logical analysis of discourse and the examination of the word forms needed to connect thoughts within it: thus, in the first instance, with a product of language, and consequently with only a part of language."
+          },
+          {
+            "source_id": "p17:s3",
+            "english": "Here and there, the concept of general grammar has indeed been given a wider scope; but nowhere, so far as I know, has anyone attempted what is required here: an analysis of the procedure of language in its combined operation as a whole."
+          },
+          {
+            "source_id": "p17:s4",
+            "english": "Since general grammar is also chiefly concerned with examining grammatical forms individually as the components of discourse, it falls largely within the following section, according to the quite different division of linguistic analysis attempted here. It can therefore in no way relieve us of the task of establishing anew, through the development of our own ideas, the general principles needed to compare particulars, however much better it would be, when describing a class of particular languages, to refer to a general theoretical system of language already constructed and tested elsewhere."
+          }
+        ],
+        "typographic_groups": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "source_version": "grundzuege-017-v1"
+      },
       "18": {
         "number": 18,
         "sentences": [
@@ -1261,6 +1291,31 @@
       }
     },
     "notes": {
+      "nature-indian-grammar": {
+        "id": "nature-indian-grammar",
+        "source_id": "p17:s2",
+        "text": "Humboldt is describing the limits of his knowledge, not denying that India had a grammatical tradition. Pāṇini’s *Aṣṭādhyāyī* is a Sanskrit grammatical text; see its [opening rules](https://sanskritdocuments.org/doc_z_misc_major_works/aShTAdhyAyI.html?lang=iast).",
+        "reason": "Prevent the qualification about knowledge from becoming a claim of an absent tradition.",
+        "evidence": [
+          "panini"
+        ],
+        "attribution": "Trans.",
+        "source_ids": [
+          "p17:s2"
+        ],
+        "status": "provisional; English and annotation review pending",
+        "source_unit": "p17:de:s2",
+        "target_unit": "nature-revision-16-55:p17:en:s2",
+        "source_version": "grundzuege-017-v1",
+        "target_version": "revision-text-398a7eb4-e3e9-594f-aae6-0a5c66707eb9",
+        "source_body_sha256": "92850caab84d351b835ca79ba2da075e582f921c981287d7709285929cdeeed3",
+        "target_body_sha256": "ce729009703341d1710d0ab60ff93a965a5adeaf6d7b7d04e984544eea06c25e",
+        "anchor": {
+          "after": "complete rendering block",
+          "offset_in_rendering": 466
+        },
+        "authorship": "translator"
+      },
       "reading-revised-19-2": {
         "id": "reading-revised-19-2",
         "text": "The 1906 edition, shown beside the English, ends the sentence by saying where this course runs: ‘in the individual, in the generation living at any given time, and in the nation across several generations’. The manuscript, as Lindorfer and Trabant (2017: 162) print it, lacks the phrase.",
@@ -2096,6 +2151,29 @@
         "anchor": {
           "after": "complete rendering block",
           "offset_in_rendering": 325
+        },
+        "authorship": "translator"
+      },
+      "nature-ton-laut": {
+        "id": "nature-ton-laut",
+        "text": "Two German words lie behind ‘sound’ in this passage. *Ton* is sound as such, which the mind produces and shapes: it stands behind ‘through sound in discourse’, ‘a connection with sound’ and ‘produces sound’, and *Tonsystem* behind ‘system of sound’. *Laut* is the articulated speech sound: it stands behind ‘the sounds’ and ‘these sounds’, ‘the sounds and laws of that language’, ‘articulated sound’ and ‘such sounds’. Humboldt joins the two in the last sentence, where *Ton* becomes *articulirter Laut*. Neither word means ‘tone’ here, and *Laut* isn’t a phoneme in the modern sense.",
+        "attribution": "Trans.",
+        "evidence": [],
+        "reason": "Terminology: which German word stands behind 'sound' in §20 (D063).",
+        "status": "provisional; accepted in review nature-reader-points",
+        "source_id": "p20:s2",
+        "source_ids": [
+          "p20:s2"
+        ],
+        "source_unit": "p20:de:s2",
+        "target_unit": "nature-revision-p20:p20:en:s2",
+        "source_version": "grundzuege-020-v1",
+        "target_version": "revision-text-22820226-8158-5851-95fb-4d97e6bada27",
+        "source_body_sha256": "dce091628c15bc82762d7dc630ec9ac5066b2f64b5e85a1096b0d7e5c61d737c",
+        "target_body_sha256": "dfb8bdcbb9732cf03e2beb1c69ce06c955a5d0755863e3c945325c707a7bf7a4",
+        "anchor": {
+          "after": "complete rendering block",
+          "offset_in_rendering": 214
         },
         "authorship": "translator"
       }

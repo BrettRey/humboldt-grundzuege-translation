@@ -509,3 +509,55 @@ On 7 December 2026 Brett returned review `nature-notes-16-55` without comment. U
 - **Formatting:** `tools/website/note-typography.json` sets the italics for the English the new notes quote.
 
 **Changed after review.** The page in `nature-physiological` is 190, not 190–91 as sent. A check of the sentence's word sequences puts all of it on 190.
+
+## D063 — A reader's comments on §17 and §20
+
+2026-12-07. Following a reader's comments, review `nature-reader-points` made three changes to the nature-of-language section, and Brett accepted them.
+
+- **§17, *Wissenschaft*.** Sentence 2 had "this discipline". It now has "this science", the rendering the terminology list already gives for this sense.
+- **§17, the Indian and Greek grammarians.** The note on Pāṇini now gives the usual date of his grammar, the fourth century BCE (Mark Dingemanse, ‘Redrawing the Margins of Language’, *Glossa* 3(1), 2018, art. 4, p. 4). It also says that Humboldt writes *von den Griechischen*, an adjective with *Grammatikern* understood, so "Greek grammarians" supplies a noun the German leaves implicit.
+- **§20, *Ton* and *Laut*.** Both come out as "sound". A new note says which German word stands behind each "sound" in the passage. The English is unchanged.
+
+**Records.** §17's English is a body revision in the journal and joins the dataset `edition/passages/nature-revision-16-55`. The §17 note's new text is an excerpt revision in the journal. The §20 note, `nature-ton-laut`, is a record of the same dataset and points at the English of `nature-revision-p20`.
+
+## D064 — Introduction, §§1–7: English revised for idiom (pilot)
+
+2026-12-07. A reader's comment on idiom said the English read like a translation. The Introduction is the pilot for a section-by-section revision toward idiomatic English. Brett approved it in review `style-pilot-introduction`.
+
+**What changed.**
+- **The opening.** The first two sentences follow a reader's suggested rewording. *Wenigstens die Sprachkunde* is kept, as "the study of language, at least".
+- **§§1–7.** 31 of the 38 sentences changed:
+  - German stance particles that English doesn't need lost their separate English words (*vielleicht*, *gerade*, *immer*, *eben*, some *wohl*);
+  - long sentences were split at clause boundaries, so 41 English sentences became 52;
+  - modifiers moved after the noun;
+  - some passives became active.
+- **Unchanged sentences.** Seven sentences stayed as they were, where no revision was clearly better.
+
+**What was kept.**
+- **Claims and qualifiers:** every claim, every qualifier that changes what is claimed, and every causal or concessive link.
+- **Terms:** every term-list rendering. *Darstellung* stays "presentation", *Darstellungsart* "mode of presentation", *Verfahren* "procedure" (now also in §4, which §5 refers back to), and *Zusammenhang* "interconnection".
+- **Notes:** every phrase a note quotes. In 2.2, "them all" keeps its ambiguity between nations and languages, as the note there says.
+
+**Method.**
+- **Drafts:** gpt-6.2-sol and muse-wonder-full-1.0 each revised the passages separately from the 1906 German and the current English, with no access to files. The Sol draft was the base.
+- **Synthesis:** Claude amended and combined the drafts. Of the 31 changed sentences:
+  - 17 are Sol's amended;
+  - 11 are Claude's;
+  - 1 is Sol's as returned;
+  - 2 follow the reader's rewording.
+- **Audits against the 1906 German:** Muse audited the combined text, and Sol audited the sentences changed after that. Their material findings were fixed: a lost causal *da* in 7.6, "best suits" for *angemessen* in 7.9, a ferment made deliberate in 1.6, and erosion asserted in 1.7.
+- **Audit points overridden:**
+  - in 1.2, restoring *immer* and *Gränzen*, since the reader's wording drops them;
+  - in 5.2, rewording "specific designation by sounds", which is the edition's rendering and has a note.
+- **After review:** a full check of the term-list headwords in §§1–7 restored the listed rendering in 11 sentences (2.2, 2.3, 3.1, 3.2, 3.4, 4.2, 4.3, 5.6, 6.4, 7.7, 7.9).
+
+**Records.**
+- **Journal:** one body revision for each of §§1–7.
+- **Dataset:** `edition/passages/style-pilot-introduction` declares the new sentence units.
+- **Reading update:** `translations/style-pilot-introduction/reading-update.json` carries the passages and points the Introduction's ten notes at the new English.
+- **Website:** `tools/website/sections.json` gives the Introduction that reading update.
+- **Review label:** Brett's review included every changed sentence and the whole new text, so the label "English-reading review completed" still holds.
+
+**Next.** The same treatment goes through the rest of the translation, one review per section.
+
+**Pass registry.** No registered editing pass covered translation idiom. A provisional `translation-idiom` pass now sits in the portfolio's pass registry.

@@ -3,6 +3,7 @@
   "schema_version": 1,
   "id": "nature-revision-16-55",
   "requires_versions": [
+    "revision-text-398a7eb4-e3e9-594f-aae6-0a5c66707eb9",
     "revision-text-9100601e-42eb-5e40-b05c-06702f6cd852",
     "revision-text-816a4cad-2a08-562d-9934-abd21088a673",
     "revision-text-7e51f927-b5d7-5c0b-bed4-cd1ceba7d837",
@@ -31,6 +32,51 @@
     "revision-text-b9b81844-ab35-5e04-ad52-2de9321bfff8"
   ],
   "layouts": [
+    {
+      "analysis_id": "nature-revision-16-55:p17:en:layout",
+      "label": "§17",
+      "paragraph_id": "nature-revision-16-55:p17:en:p",
+      "segments": [
+        {
+          "id": "nature-revision-16-55:p17:en:s1",
+          "kind": "rendering",
+          "label": "§17 rendering 1",
+          "source_units": [
+            "p17:de:s1"
+          ],
+          "text": "What has so far been developed in this sense under the name of general grammar falls far short of exhausting the concept, and stops at only a small part of it."
+        },
+        {
+          "id": "nature-revision-16-55:p17:en:s2",
+          "kind": "rendering",
+          "label": "§17 rendering 2",
+          "source_units": [
+            "p17:de:s2"
+          ],
+          "text": "Unfortunately, we do not yet know whether this science had already made progress among the Indian grammarians; the Greek grammarians, however, had brought certain aspects of it to a perfection that left little to add. It is actually concerned only with the logical analysis of discourse and the examination of the word forms needed to connect thoughts within it: thus, in the first instance, with a product of language, and consequently with only a part of language."
+        },
+        {
+          "id": "nature-revision-16-55:p17:en:s3",
+          "kind": "rendering",
+          "label": "§17 rendering 3",
+          "source_units": [
+            "p17:de:s3"
+          ],
+          "text": "Here and there, the concept of general grammar has indeed been given a wider scope; but nowhere, so far as I know, has anyone attempted what is required here: an analysis of the procedure of language in its combined operation as a whole."
+        },
+        {
+          "id": "nature-revision-16-55:p17:en:s4",
+          "kind": "rendering",
+          "label": "§17 rendering 4",
+          "source_units": [
+            "p17:de:s4"
+          ],
+          "text": "Since general grammar is also chiefly concerned with examining grammatical forms individually as the components of discourse, it falls largely within the following section, according to the quite different division of linguistic analysis attempted here. It can therefore in no way relieve us of the task of establishing anew, through the development of our own ideas, the general principles needed to compare particulars, however much better it would be, when describing a class of particular languages, to refer to a general theoretical system of language already constructed and tested elsewhere."
+        }
+      ],
+      "source_version": "grundzuege-017-v1",
+      "version_id": "revision-text-398a7eb4-e3e9-594f-aae6-0a5c66707eb9"
+    },
     {
       "analysis_id": "nature-revision-16-55:p18:en:layout",
       "label": "§18",
@@ -2032,8 +2078,8 @@
       {
         "id": "ENature.note:reading-revised-19-2",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/0",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/1",
         "excerpt": "The 1906 edition, shown beside the English, ends the sentence by saying where this course runs: ‘in the individual, in the generation living at any given time, and in the nation across several generations’. The manuscript, as Lindorfer and Trabant (2017: 162) print it, lacks the phrase.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2042,8 +2088,8 @@
       {
         "id": "ENature.note:reading-struck-21-1",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/3",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/4",
         "excerpt": "Humboldt struck the first sentence of this passage when he revised the manuscript. The 1906 edition prints it: ‘What thinking requires in language is not, strictly speaking, what is actually audible to the ear; or, to put it differently, if articulated sound is divided into articulation and noise, thinking requires only the former, not the latter.’ A reworded version appears in §36 of his later treatise *Über die Verschiedenheiten des menschlichen Sprachbaues* (GS VI). Source: Lindorfer and Trabant (2017: 163, apparatus).",
         "statement": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2052,8 +2098,8 @@
       {
         "id": "ENature.note:reading-revised-21-5",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/4",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/5",
         "excerpt": "The 1906 edition, shown beside the English, says that language is wholly inward and remains possible without either producing or perceiving sound (*ohne Lauthervorbringung und Vernehmung*). The manuscript, as Lindorfer and Trabant (2017: 163) print it, mentions only perceived sound, and the English follows it.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2062,8 +2108,8 @@
       {
         "id": "ENature.note:reading-revised-21-8",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/5",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/6",
         "excerpt": "“The inner sense of hearing certainly operates in them” follows the manuscript as Lindorfer and Trabant (2017: 164) print it. The 1906 edition, shown beside the English, is more tentative: there may be something sensory in them that corresponds to the noise, perhaps something their imagination supplies in place of what is missing, ‘of which we have no conception’.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2072,8 +2118,8 @@
       {
         "id": "ENature.note:reading-struck-25-1",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/7",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/8",
         "excerpt": "Humboldt struck the first two sentences of this passage when he revised the manuscript. He reworked the first into a sentence later in the passage (‘For in it, as the mental striving forces its way through the lips …’). The 1906 edition prints the second: ‘Language thereby shares and advances the innermost nature of thinking: the continual passage of subject and object into one another.’ Source: Lindorfer and Trabant (2017: 165, apparatus).",
         "statement": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2082,8 +2128,8 @@
       {
         "id": "ENature.note:reading-struck-27-1",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/10",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/11",
         "excerpt": "Humboldt struck the first two sentences of this passage when he revised the manuscript. The 1906 edition prints them: ‘The same impelling causes pass into language: distress, intention and delight in discourse. But in language the last also, and chiefly, concerns thought, and this adds a fourth cause: the need to communicate and develop ideas and feelings through conversation.’ A reworded form of the first opens §43 of *Über die Verschiedenheiten des menschlichen Sprachbaues* (GS VI). Source: Lindorfer and Trabant (2017: 166, apparatus).",
         "statement": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2092,8 +2138,8 @@
       {
         "id": "ENature.note:reading-struck-29-1",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/12",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/13",
         "excerpt": "Humboldt struck the first two sentences of this passage when he revised the manuscript. The 1906 edition prints them: ‘Finally, the true individuality of each language lies solely in the nature of sound as such. Whatever one may do or attempt in describing its distinctive features, one only determines more and more closely the class to which it belongs; only the language itself, sounding before the ear, can express itself as this language and no other.’ Source: Lindorfer and Trabant (2017: 167, apparatus).",
         "statement": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2102,8 +2148,8 @@
       {
         "id": "ENature.note:reading-struck-29-6",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/13",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/14",
         "excerpt": "Humboldt struck a sentence here when he revised the manuscript. The 1906 edition prints it: ‘It distinguishes stocks even more than languages, since within the same language individual stocks have sounds that differ entirely from those of all the others, as the Florentines, for example, have their breathy guttural sound.’ Source: Lindorfer and Trabant (2017: 168, apparatus).",
         "statement": "Textual status: a sentence Humboldt struck in his last revision, dropped under D055 and D060.",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2112,8 +2158,8 @@
       {
         "id": "ENature.note:reading-revised-29-7",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/14",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/15",
         "excerpt": "The 1906 edition, shown beside the English, opens the sentence with a qualification: ‘But apart from such particulars, which seem contingent for language itself’. The manuscript, as Lindorfer and Trabant (2017: 168) print it, lacks the qualification and states the point as a conclusion from what precedes.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2122,8 +2168,8 @@
       {
         "id": "ENature.note:reading-revised-30-2",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/15",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/16",
         "excerpt": "“The concept of humanity” and “modification” follow the manuscript as Lindorfer and Trabant (2017: 169) print it. The 1906 edition, shown beside the English, joins the two things ‘in a third, higher one’ (*in einem dritten Höheren*) and calls each individual’s share a *Bestimmung*, ‘determination’.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2132,8 +2178,8 @@
       {
         "id": "ENature.note:reading-revised-33-8",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/17",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/18",
         "excerpt": "The English follows the manuscript as Lindorfer and Trabant (2017: 172–73) print it. The 1906 edition, shown beside the English, asks instead whether these classes ‘fulfil the concept from which the division proceeds, and thus form in their historical existence a whole given by the idea’, and has no sentence on the purpose of historically philosophical investigation.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2142,8 +2188,8 @@
       {
         "id": "ENature.note:reading-revised-34-1",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/19",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/20",
         "excerpt": "The 1906 edition, shown beside the English, says that such investigations are meant to act back ‘teleologically’ (*teleologisch*) and ‘upon language and human beings’. The manuscript, as Lindorfer and Trabant (2017: 173) print it, has neither phrase.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2152,8 +2198,8 @@
       {
         "id": "ENature.note:reading-revised-36-1",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/21",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/22",
         "excerpt": "“For this unity of human nature in the diversity of individuals” follows the manuscript as Lindorfer and Trabant (2017: 174) print it. The 1906 edition, shown beside the English, says instead that this speaks most convincingly against (*gegen*) the opposite view set aside at the end of 35. Both make the same point.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2162,8 +2208,8 @@
       {
         "id": "ENature.note:reading-revised-36-6",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/22",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/23",
         "excerpt": "“The indeterminate” follows the manuscript as Lindorfer and Trabant (2017: 175) print it. The 1906 edition, shown beside the English, has *ins Unendliche*, ‘to infinity’.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2172,8 +2218,8 @@
       {
         "id": "ENature.note:reading-revised-39-1",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/24",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/25",
         "excerpt": "The English follows the manuscript as Lindorfer and Trabant (2017: 178) print it. The 1906 edition, shown beside the English, sums up the preceding passages differently: they considered articulated sound, which constitutes the essence of language, in its twofold nature, as articulation (21) and as sound (22–38).",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2182,8 +2228,8 @@
       {
         "id": "ENature.note:reading-revised-39-14",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/25",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/26",
         "excerpt": "“Should therefore be” follows the manuscript as Lindorfer and Trabant (2017: 179–80) print it. The 1906 edition, shown beside the English, says that learning a foreign language, ‘when put to the right use’, *is* the acquisition of a new standpoint, and lacks the sentence that follows, on why the result is never felt purely.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2192,8 +2238,8 @@
       {
         "id": "ENature.note:reading-revised-40-1",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/26",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/27",
         "excerpt": "The 1906 edition, shown beside the English, goes on: ‘chiefly describing the production and understanding of discourse and the influence it exerts upon the soul’. The manuscript, as Lindorfer and Trabant (2017: 180) print it, lacks the clause.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2202,8 +2248,8 @@
       {
         "id": "ENature.note:reading-revised-41-2",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/27",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/28",
         "excerpt": "The 1906 edition, shown beside the English, opens: ‘This is especially important in historical investigations of language’. The manuscript, as Lindorfer and Trabant (2017: 181) print it, lacks the clause.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2212,8 +2258,8 @@
       {
         "id": "ENature.note:reading-revised-42-5",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/28",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/29",
         "excerpt": "The English follows the manuscript as Lindorfer and Trabant (2017: 182) print it. The 1906 edition, shown beside the English, says that the change ‘can be twofold’, in the words and forms themselves and in their use, and that the second kind is ‘in part smaller, in part harder to perceive’.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
@@ -2222,10 +2268,20 @@
       {
         "id": "ENature.note:reading-revised-50-15",
         "source_path": "translations/nature-revision-16-55/notes.json",
-        "source_sha256": "1f65a3a807b42f765cbd02d78fe4a5d03bd0d9c329d430afb885d77d2340d1f2",
-        "locator": "/notes/32",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/33",
         "excerpt": "“The same words” follows the manuscript as Lindorfer and Trabant (2017: 190) print it. The 1906 edition, shown beside the English, has *derselben Laute*, ‘the same sounds’.",
         "statement": "Textual status: the English follows Humboldt's last revision; the note gives the 1906 sense (D056, D062).",
+        "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
+        "claim_status": "provisional; nature-revision-16-55 accepted"
+      },
+      {
+        "id": "ENature.note:nature-ton-laut",
+        "source_path": "translations/nature-revision-16-55/notes.json",
+        "source_sha256": "e39e6332f75042a613b7aea96d45f1a1c07f716a67405fc8bc77c25ddcc0ed37",
+        "locator": "/notes/36",
+        "excerpt": "Two German words lie behind ‘sound’ in this passage. *Ton* is sound as such, which the mind produces and shapes: it stands behind ‘through sound in discourse’, ‘a connection with sound’ and ‘produces sound’, and *Tonsystem* behind ‘system of sound’. *Laut* is the articulated speech sound: it stands behind ‘the sounds’ and ‘these sounds’, ‘the sounds and laws of that language’, ‘articulated sound’ and ‘such sounds’. Humboldt joins the two in the last sentence, where *Ton* becomes *articulirter Laut*. Neither word means ‘tone’ here, and *Laut* isn’t a phoneme in the modern sense.",
+        "statement": "Terminology: which German word stands behind 'sound' in §20 (D063).",
         "quote_status": "translator_editorial_prose_not_Humboldt_quotation",
         "claim_status": "provisional; nature-revision-16-55 accepted"
       }
